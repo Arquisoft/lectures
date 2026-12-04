@@ -8,8 +8,8 @@
   { "id": "07", "file": "slides07.md", "en": "ArchitectureTechniques", "es": "TecnicasArquitectura" },
   { "id": "08", "file": "slides08.md", "en": "Construction", "es": "Construccion" },
   { "id": "09", "file": "slides09.md", "en": "Modularity", "es": "Modularidad" },
-  { "id": "10", "file": "slides10.md", "en": "Lecture10", "es": "Tema10" },
-  { "id": "11", "file": "slides11.md", "en": "Lecture11", "es": "Tema11" },
+  { "id": "10", "file": "slides10.md", "en": "Monolithic", "es": "Monolitico" },
+  { "id": "11", "file": "slides11.md", "en": "DistributedBigDataSystems", "es": "DistribuidosBigData" },
   { "id": "12", "file": "slides12.md", "en": "Lecture12", "es": "Tema12" },
   { "id": "13", "file": "slides13.md", "en": "Lecture13", "es": "Tema13" }
 ]
