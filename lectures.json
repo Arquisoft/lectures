@@ -1,6 +1,6 @@
 [
   { "id": "01", "file": "slides01.md", "en": "Presentation", "es": "Presentacion" },
-  { "id": "02", "file": "slides02.md", "en": "Lecture02", "es": "Tema02" },
+  { "id": "02", "file": "slides02.md", "en": "Definitions", "es": "Definiciones" },
   { "id": "03", "file": "slides03.md", "en": "Lecture03", "es": "Tema03" },
   { "id": "04", "file": "slides04.md", "en": "Lecture04", "es": "Tema04" },
   { "id": "05", "file": "slides05.md", "en": "Lecture05", "es": "Tema05" },
