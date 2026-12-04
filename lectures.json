@@ -1,0 +1,15 @@
+[
+  { "id": "01", "file": "slides01.md", "en": "Presentation", "es": "Presentacion" },
+  { "id": "02", "file": "slides02.md", "en": "Lecture02", "es": "Tema02" },
+  { "id": "03", "file": "slides03.md", "en": "Lecture03", "es": "Tema03" },
+  { "id": "04", "file": "slides04.md", "en": "Lecture04", "es": "Tema04" },
+  { "id": "05", "file": "slides05.md", "en": "Lecture05", "es": "Tema05" },
+  { "id": "06", "file": "slides06.md", "en": "Lecture06", "es": "Tema06" },
+  { "id": "07", "file": "slides07.md", "en": "Lecture07", "es": "Tema07" },
+  { "id": "08", "file": "slides08.md", "en": "Lecture08", "es": "Tema08" },
+  { "id": "09", "file": "slides09.md", "en": "Lecture09", "es": "Tema09" },
+  { "id": "10", "file": "slides10.md", "en": "Lecture10", "es": "Tema10" },
+  { "id": "11", "file": "slides11.md", "en": "Lecture11", "es": "Tema11" },
+  { "id": "12", "file": "slides12.md", "en": "Lecture12", "es": "Tema12" },
+  { "id": "13", "file": "slides13.md", "en": "Lecture13", "es": "Tema13" }
+]

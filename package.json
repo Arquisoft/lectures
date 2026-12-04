@@ -1,0 +1,24 @@
+{
+  "name": "asw-lectures",
+  "private": true,
+  "type": "module",
+  "description": "Bilingual (English/Spanish) Slidev lecture notes for the Software Architecture course",
+  "scripts": {
+    "dev": "slidev slides01.md --open",
+    "dev:es": "cross-env VITE_SLIDES_LANG=es slidev slides01.md --open",
+    "export": "node scripts/export.mjs",
+    "export:en": "node scripts/export.mjs --lang en",
+    "export:es": "node scripts/export.mjs --lang es",
+    "build": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "@slidev/cli": "^53.2.1",
+    "@slidev/theme-default": "^0.25.0",
+    "vue": "^3.5.25"
+  },
+  "devDependencies": {
+    "@slidev/types": "^53.2.1",
+    "cross-env": "^10.1.0",
+    "playwright-chromium": "^1.65.2"
+  }
+}
