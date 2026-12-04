@@ -1,9 +1,9 @@
 [
   { "id": "01", "file": "slides01.md", "en": "Presentation", "es": "Presentacion" },
   { "id": "02", "file": "slides02.md", "en": "Definitions", "es": "Definiciones" },
-  { "id": "03", "file": "slides03.md", "en": "Lecture03", "es": "Tema03" },
-  { "id": "04", "file": "slides04.md", "en": "Lecture04", "es": "Tema04" },
-  { "id": "05", "file": "slides05.md", "en": "Lecture05", "es": "Tema05" },
+  { "id": "03", "file": "slides03.md", "en": "Documentation", "es": "Documentacion" },
+  { "id": "04", "file": "slides04.md", "en": "Rol_SoftwareArchitect", "es": "RolArquitectoSoftware" },
+  { "id": "05", "file": "slides05.md", "en": "QualityAttributes", "es": "AtributosCalidad" },
   { "id": "06", "file": "slides06.md", "en": "Lecture06", "es": "Tema06" },
   { "id": "07", "file": "slides07.md", "en": "Lecture07", "es": "Tema07" },
   { "id": "08", "file": "slides08.md", "en": "Lecture08", "es": "Tema08" },
