@@ -10,6 +10,6 @@
   { "id": "09", "file": "slides09.md", "en": "Modularity", "es": "Modularidad" },
   { "id": "10", "file": "slides10.md", "en": "Monolithic", "es": "Monolitico" },
   { "id": "11", "file": "slides11.md", "en": "DistributedBigDataSystems", "es": "DistribuidosBigData" },
-  { "id": "12", "file": "slides12.md", "en": "Lecture12", "es": "Tema12" },
-  { "id": "13", "file": "slides13.md", "en": "Lecture13", "es": "Tema13" }
+  { "id": "12", "file": "slides12.md", "en": "Allocation", "es": "Disposicion" },
+  { "id": "13", "file": "slides13.md", "en": "Business", "es": "EntornoEmpresarial" }
 ]
