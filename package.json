@@ -9,7 +9,8 @@
     "export": "node scripts/export.mjs",
     "export:en": "node scripts/export.mjs --lang en",
     "export:es": "node scripts/export.mjs --lang es",
-    "build": "node scripts/build.mjs"
+    "build": "node scripts/build.mjs",
+    "prepare": "git config core.hooksPath .githooks || true"
   },
   "dependencies": {
     "@slidev/cli": "^53.2.1",

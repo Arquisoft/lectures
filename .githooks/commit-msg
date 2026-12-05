@@ -1,0 +1,22 @@
+#!/bin/sh
+# Keep commits attributed to their human author (see AGENTS.md).
+#  - rejects commits whose author or committer is an AI tool / bot identity
+#  - strips AI attribution lines from the commit message
+msg_file="$1"
+
+bot='(claude|anthropic|codex|openai|copilot|gemini|cursor|devin|\[bot\])'
+for who in GIT_AUTHOR_IDENT GIT_COMMITTER_IDENT; do
+  ident=$(git var "$who" 2>/dev/null | sed 's/>.*/>/')
+  if printf '%s' "$ident" | grep -Eiq "$bot"; then
+    echo "commit-msg: $who is '$ident'." >&2
+    echo "Commits must be authored by a person. Set your identity with:" >&2
+    echo "  git config user.name 'Your Name'; git config user.email 'you@example.com'" >&2
+    exit 1
+  fi
+done
+
+tmp="$msg_file.tmp.$$"
+grep -Eiv "^(co-authored-by:.*$bot|claude-session:|.*generated (with|by) .*(claude|codex|copilot|gemini|cursor|ai\b)|🤖)" "$msg_file" > "$tmp" || true
+# drop trailing blank lines left behind
+awk '{ lines[NR] = $0 } END { n = NR; while (n > 0 && lines[n] ~ /^[[:space:]]*$/) n--; for (i = 1; i <= n; i++) print lines[i] }' "$tmp" > "$msg_file"
+rm -f "$tmp"
