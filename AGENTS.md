@@ -61,7 +61,13 @@ npm install
 npx slidev TE05_QualityAttributes.md     # preview one lecture
 npm run export -- 05                     # PDFs (EN + ES) for lecture 05 → pdf/EN, pdf/ES
 npm run build                            # static web build in dist/
+npm test                                 # structural tests (fast)
+npm run test:e2e                         # browser tests of dist/ (after npm run build)
 ```
+
+Run `npm test` before committing. Run the browser tests too when you change
+components, layouts, the build or many slides. The tests must stay
+independent of the slides' content: test structure and behaviour, not text.
 
 After changing a lecture, re-export its PDFs. Check both languages before
 committing.

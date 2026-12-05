@@ -6,6 +6,7 @@
   >
     {{ $nav.currentPage }}
   </div>
+  <AutomationHooks />
 </template>
 
 <style>

@@ -1,0 +1,44 @@
+name: Export PDFs
+
+# Regenerates the EN/ES PDFs of the selected lectures and makes them available
+# as a downloadable artifact. Run it from the Actions tab ("Run workflow").
+# The published site uses the PDFs committed in pdf/; commit the new ones to
+# publish them.
+
+on:
+  workflow_dispatch:
+    inputs:
+      lectures:
+        description: 'Lecture ids separated by spaces (empty = all), e.g. "03 05"'
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Export PDFs (EN + ES)
+        env:
+          LECTURES: ${{ inputs.lectures }}   # passed via env, never pasted into the script
+        run: npm run export -- $LECTURES
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: slides-pdf
+          path: pdf/

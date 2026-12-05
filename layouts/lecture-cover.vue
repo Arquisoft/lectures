@@ -14,6 +14,9 @@
 import { computed } from 'vue'
 import { lang, t } from '../composables/useLang'
 
+// Paths built at runtime are not rewritten by Vite, so add the deploy base here.
+const schoolLogo = computed(() => `${import.meta.env.BASE_URL}images/school-logo-${lang.value}.png`)
+
 // Slidev passes the slide's frontmatter fields to the layout as props.
 const props = defineProps<{
   lecture?: number | string
@@ -31,7 +34,7 @@ const authors = computed<string[]>(() => {
   <div class="slidev-layout lecture-cover">
     <div class="logos">
       <img src="/images/uniovi-logo.png" alt="Universidad de Oviedo" class="uniovi">
-      <img :src="`/images/school-logo-${lang}.png`" :alt="t('School of Computer Science', 'Escuela de Ingeniería Informática')" class="school">
+      <img :src="schoolLogo" :alt="t('School of Computer Science', 'Escuela de Ingeniería Informática')" class="school">
     </div>
 
     <div class="center">

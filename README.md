@@ -51,9 +51,51 @@ The export needs Chromium (`npx playwright install chromium`). To use a Chromium
 you already have, set `CHROMIUM_PATH=/path/to/chrome`.
 PDF names come from `lectures.json`. Edit it when you give a lecture its real title.
 
-`npm run build` builds the web version of every lecture into `dist/` (set
-`BASE=/repo-name/` for GitHub Pages). The GitHub Actions workflow in
-`.github/workflows/slides.yml` exports all PDFs on every push to `main`.
+## Web version and GitHub Pages
+
+`npm run build` builds every lecture into `dist/` (one site per lecture, plus an
+index page with links to both languages and to the PDFs in `pdf/`). Set
+`BASE=/repo-name/` to build for a GitHub Pages project site. Decks use hash
+URLs (`…/05/#/12?lang=es`), so links to a slide work on any static host.
+
+`.github/workflows/pages.yml` runs the tests on every push and pull request. On
+`main` it publishes the site only if every test passes. One-time setup: Settings
+→ Pages → Source: **GitHub Actions**. The **Export PDFs** workflow (Actions tab →
+Run workflow) regenerates PDFs as a downloadable artifact.
+
+## Tests
+
+```bash
+npm test                 # structural checks (seconds, no browser)
+npm run build            # build the site...
+npm run test:e2e         # ...then test it in Chromium (about 1–2 minutes)
+npm run test:all         # all of the above
+DECKS=03,05 npm run test:e2e   # only some decks (after building them)
+```
+
+The tests check structure, never what the slides say, so adding or editing
+slides doesn't require changing them. New decks are picked up from
+`lectures.json`.
+
+- **Structural** (`tests/structure.test.mjs`):
+  - `lectures.json` ids, file names and decks match.
+  - Each deck has the lecture-cover headmatter.
+  - Layouts and components exist.
+  - `<En>`/`<Es>` blocks are balanced, not nested, come in pairs, and have the
+    blank lines Markdown needs.
+  - Every `<T>` has both texts.
+  - Every referenced image exists. Images are in one flat folder, kebab-case,
+    used, and not duplicated.
+  - No `.pptx` is tracked.
+- **Browser** (`tests/e2e/decks.test.mjs`), run against the built `dist/`:
+  - Every slide of every deck renders in EN and ES with no console errors or
+    failed requests, all its images load, and it isn't empty.
+  - The cover, running header and page number are in place.
+  - Deep links and the `L` key keep or switch the language.
+  - The zoom controls respond.
+
+The browser tests wait for conditions, never for fixed times, and stub every
+external request, so they don't depend on the network or on machine speed.
 
 ## Writing bilingual slides
 
@@ -113,7 +155,9 @@ style.css                   shared styling
 public/images/              all images (one flat folder, shared between lectures;
                             -en/-es suffix for language-specific versions)
 scripts/export.mjs          PDF export (EN + ES) for all/selected lectures
-scripts/build.mjs           static web build for all lectures
+scripts/build.mjs           static web build for all lectures (dist/)
+tests/                      structural tests and browser tests (see "Tests")
+components/AutomationHooks.vue  read-only deck handle used by the browser tests
 pdf/EN, pdf/ES              generated PDFs
 ```
 

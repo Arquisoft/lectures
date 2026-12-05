@@ -1,0 +1,183 @@
+// Structural checks of the decks. They never look at what a slide says, only
+// at how the repository and the markup are put together, so adding or editing
+// slides does not require touching these tests.
+//
+//   npm test
+import assert from 'node:assert/strict'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
+import { basename, join } from 'node:path'
+import { describe, test } from 'node:test'
+import { headmatter, lectures, listFiles, readDeck, root, slides } from './lib/decks.mjs'
+
+const IMAGE_DIR = join(root, 'public', 'images')
+const IMAGE_NAME = /^[a-z0-9]+(?:-[a-z0-9]+)*\.(?:png|jpe?g|gif|svg|webp)$/
+
+describe('lectures.json', () => {
+  test('ids are two digits, unique and consecutive from 01', () => {
+    lectures.forEach((l, i) => assert.equal(l.id, String(i + 1).padStart(2, '0'), `entry ${i}`))
+  })
+
+  test('every entry has a deck file and file-safe EN/ES names', () => {
+    for (const l of lectures) {
+      assert.match(l.en, /^\w+$/, `en name of ${l.id}`)
+      assert.match(l.es, /^\w+$/, `es name of ${l.id}`)
+      assert.equal(l.file, `TE${l.id}_${l.en}.md`, `file name of lecture ${l.id}`)
+      assert.ok(existsSync(join(root, l.file)), `${l.file} exists`)
+    }
+  })
+
+  test('every TEnn_*.md deck is listed', () => {
+    const listed = new Set(lectures.map(l => l.file))
+    for (const f of listFiles(root, n => /^TE\d\d_.*\.md$/.test(n)))
+      assert.ok(listed.has(f), `${f} is missing from lectures.json`)
+  })
+})
+
+// Names Vue components can resolve to.
+const knownComponents = new Set([
+  ...listFiles(join(root, 'components'), n => n.endsWith('.vue')).map(n => basename(n, '.vue')),
+  ...listFiles(join(root, 'node_modules/@slidev/client/builtin'), n => /\.(vue|ts)$/.test(n) && !n.includes('.test.'))
+    .map(n => n.replace(/\.(vue|ts)$/, '')),
+  'Transition', 'TransitionGroup', 'KeepAlive', 'Teleport', 'Suspense', 'RouterLink',
+])
+const knownLayouts = new Set([
+  ...listFiles(join(root, 'layouts'), n => n.endsWith('.vue')),
+  ...listFiles(join(root, 'node_modules/@slidev/client/layouts'), n => n.endsWith('.vue')),
+  ...listFiles(join(root, 'node_modules/@slidev/theme-default/layouts'), n => n.endsWith('.vue')),
+].map(n => basename(n, '.vue')))
+
+const imageRefs = new Map() // image file name -> decks using it
+
+for (const lecture of lectures) {
+  describe(lecture.file, () => {
+    const { raw, text } = readDeck(lecture)
+    const deckSlides = slides(text)
+    const where = s => `${lecture.file}:${s.line} (slide ${s.index})`
+
+    test('headmatter: lecture cover with the right lecture number', () => {
+      const hm = headmatter(raw)
+      assert.ok(hm, 'starts with a --- headmatter block')
+      assert.equal(hm.layout, 'lecture-cover')
+      assert.equal(Number(hm.lecture), Number(lecture.id), 'lecture: matches lectures.json')
+      assert.ok(typeof hm.title === 'string' && hm.title.trim(), 'has a title')
+    })
+
+    test('has a cover and at least one more slide', () => {
+      assert.ok(deckSlides.length >= 2)
+    })
+
+    test('layouts exist', () => {
+      for (const s of deckSlides) {
+        const layout = s.frontmatter.layout
+        if (layout)
+          assert.ok(knownLayouts.has(layout), `${where(s)} uses unknown layout "${layout}"`)
+      }
+    })
+
+    test('components exist', () => {
+      for (const s of deckSlides) {
+        for (const [, name] of s.body.matchAll(/<([A-Z][A-Za-z0-9]*)[\s/>]/g))
+          assert.ok(knownComponents.has(name), `${where(s)} uses unknown component <${name}>`)
+      }
+    })
+
+    test('<En>/<Es> blocks are balanced, not nested, and come in pairs', () => {
+      for (const s of deckSlides) {
+        const stack = []
+        const count = { En: 0, Es: 0 }
+        for (const [tag, close, name] of s.body.matchAll(/<(\/?)(En|Es)>/g)) {
+          if (!close) {
+            assert.equal(stack.length, 0, `${where(s)}: <${name}> inside <${stack.at(-1)}>`)
+            stack.push(name)
+            count[name]++
+          }
+          else {
+            assert.equal(stack.pop(), name, `${where(s)}: unexpected ${tag}`)
+          }
+        }
+        assert.equal(stack.length, 0, `${where(s)}: <${stack[0]}> is not closed`)
+        assert.ok((count.En > 0) === (count.Es > 0), `${where(s)}: has <En> without <Es> or the other way round`)
+      }
+    })
+
+    test('a block <En>/<Es> on its own line is followed by a blank line', () => {
+      // Without the blank line Slidev does not parse the markdown inside.
+      const lines = text.split('\n')
+      lines.forEach((l, i) => {
+        if (/^\s*<(En|Es)>\s*$/.test(l))
+          assert.equal(lines[i + 1]?.trim(), '', `${lecture.file}:${i + 1}: add a blank line after ${l.trim()}`)
+        if (/^\s*<\/(En|Es)>\s*$/.test(l))
+          assert.equal(lines[i - 1]?.trim(), '', `${lecture.file}:${i + 1}: add a blank line before ${l.trim()}`)
+      })
+    })
+
+    test('<T> has both en and es texts', () => {
+      for (const s of deckSlides) {
+        for (const [tag] of s.body.matchAll(/<T\s[^>]*?\/>/g)) {
+          // en="…", en='…' or a binding :en="expr"
+          assert.match(tag, /\s:?en=("[^"]+"|'[^']+')/, `${where(s)}: ${tag} has no en text`)
+          assert.match(tag, /\s:?es=("[^"]+"|'[^']+')/, `${where(s)}: ${tag} has no es text`)
+        }
+      }
+    })
+
+    test('referenced images exist', () => {
+      for (const s of deckSlides) {
+        for (const [, ref] of `${JSON.stringify(s.frontmatter)}\n${s.body}`.matchAll(/\/images\/([^"'`)\s>]+)/g)) {
+          assert.ok(existsSync(join(IMAGE_DIR, ref)), `${where(s)}: /images/${ref} not found`)
+          if (!imageRefs.has(ref))
+            imageRefs.set(ref, new Set())
+          imageRefs.get(ref).add(lecture.file)
+        }
+      }
+    })
+  })
+}
+
+describe('public/images', () => {
+  const files = readdirSync(IMAGE_DIR, { withFileTypes: true })
+
+  test('is a single flat folder', () => {
+    const dirs = files.filter(e => e.isDirectory()).map(e => e.name)
+    assert.deepEqual(dirs, [], 'put images directly in public/images/')
+  })
+
+  test('file names are kebab-case', () => {
+    for (const e of files.filter(e => e.isFile()))
+      assert.match(e.name, IMAGE_NAME, `public/images/${e.name}`)
+  })
+
+  test('every image is used', () => {
+    // images referenced from Vue components / layouts count as used too
+    const vue = ['components', 'layouts', '.']
+      .flatMap(d => listFiles(join(root, d), n => n.endsWith('.vue')).map(n => readFileSync(join(root, d, n), 'utf8')))
+      .join('\n')
+    for (const e of files.filter(e => e.isFile())) {
+      const stem = e.name.replace(/-(en|es)\.[^.]+$/, '-')
+      const used = imageRefs.has(e.name) || vue.includes(`images/${e.name}`) || (stem !== e.name && vue.includes(`images/${stem}`))
+      assert.ok(used, `public/images/${e.name} is not used by any deck`)
+    }
+  })
+
+  test('no two images are identical', async () => {
+    const { createHash } = await import('node:crypto')
+    const seen = new Map()
+    for (const e of files.filter(e => e.isFile())) {
+      const h = createHash('md5').update(readFileSync(join(IMAGE_DIR, e.name))).digest('hex')
+      assert.ok(!seen.has(h), `${e.name} is identical to ${seen.get(h)}: reuse the existing image`)
+      seen.set(h, e.name)
+    }
+  })
+})
+
+describe('repository', () => {
+  test('no PowerPoint files are tracked', async () => {
+    const { execFileSync } = await import('node:child_process')
+    let tracked = ''
+    try {
+      tracked = execFileSync('git', ['ls-files', '*.pptx', '*.ppt'], { cwd: root, encoding: 'utf8' })
+    }
+    catch { return } // not a git checkout
+    assert.equal(tracked.trim(), '', 'original decks must not be committed (see .gitignore)')
+  })
+})
