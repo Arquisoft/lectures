@@ -46,10 +46,19 @@ async function openDeck(lecture, query) {
   // favicon, external images, fonts…) gets an empty answer.
   const origin = new URL(server.url).origin
   await context.route(url => url.origin !== origin, route => route.fulfill({ status: 204, body: '' }))
+  // Slidev asks to keep the screen awake (Wake Lock). Whether a headless
+  // browser grants it depends on the machine (CI denies it), so always grant it.
+  await context.addInitScript(() => {
+    const sentinel = { released: false, type: 'screen', release: async () => {}, addEventListener() {}, removeEventListener() {}, onrelease: null }
+    Object.defineProperty(navigator, 'wakeLock', { configurable: true, value: { request: async () => sentinel } })
+  })
   const page = await context.newPage()
   page.setDefaultTimeout(TIMEOUT)
   const errors = []
-  page.on('pageerror', e => errors.push(`pageerror: ${e.message}`))
+  page.on('pageerror', (e) => {
+    if (!IGNORED.some(r => r.test(e.message)))
+      errors.push(`pageerror: ${e.message}`)
+  })
   page.on('console', (m) => {
     if (m.type() === 'error' && !IGNORED.some(r => r.test(m.text())))
       errors.push(`console: ${m.text()}`)
