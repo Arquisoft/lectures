@@ -197,7 +197,7 @@ layout: section
 </Es>
 
 <div class="absolute right-12 bottom-10 flex items-center gap-2">
-  <img src="/images/05/finger-point.jpg" class="h-10">
+  <img src="/images/finger-point.jpg" class="h-10">
   <T en="There is no single perfect system or architecture!" es="¡No hay un sistema o arquitectura perfecto!" />
 </div>
 
@@ -515,8 +515,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/05/qa-tree-en.png" class="w-full mt-8"></En>
-<Es><img src="/images/05/qa-tree-es.png" class="w-full mt-8"></Es>
+<En><img src="/images/qa-tree-en.png" class="w-full mt-8"></En>
+<Es><img src="/images/qa-tree-es.png" class="w-full mt-8"></Es>
 
 ---
 
@@ -552,8 +552,8 @@ layout: section
 
 </div>
 <div>
-  <En><img src="/images/05/measuring-en.jpg" class="w-full"></En>
-  <Es><img src="/images/05/measuring-es.jpg" class="w-full"></Es>
+  <En><img src="/images/measuring-en.jpg" class="w-full"></En>
+  <Es><img src="/images/measuring-es.jpg" class="w-full"></Es>
 </div>
 </div>
 
@@ -578,7 +578,7 @@ layout: section
 
 </Es>
 
-<img src="/images/05/measure-ruler.jpg" class="absolute right-12 bottom-10 h-44">
+<img src="/images/measure-ruler.jpg" class="absolute right-12 bottom-10 h-44">
 
 ---
 
@@ -783,7 +783,7 @@ $$
 </Es>
 
 </div>
-<img src="/images/05/dora-metrics.jpg" class="w-full">
+<img src="/images/dora-metrics.jpg" class="w-full">
 </div>
 
 <p class="text-xs mt-2"><a href="https://www.devops-research.com/quickcheck.html">https://www.devops-research.com/quickcheck.html</a></p>
@@ -807,7 +807,7 @@ $$
 
 </Es>
 
-<img src="/images/05/evolving-architecture.jpg" class="absolute right-16 bottom-10 h-52">
+<img src="/images/evolving-architecture.jpg" class="absolute right-16 bottom-10 h-52">
 
 ---
 layout: section

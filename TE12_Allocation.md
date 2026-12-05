@@ -41,8 +41,8 @@ authors:
 
 </Es>
 
-<En><img src="/images/12/s002-002-0-en.jpg" class="absolute mix-blend-multiply" style="left: 57.8%; top: 51.0%; width: 30.1%" /></En>
-<Es><img src="/images/12/s002-002-0-es.jpg" class="absolute mix-blend-multiply" style="left: 52.2%; top: 49.5%; width: 33.0%" /></Es>
+<En><img src="/images/allocation-en.jpg" class="absolute mix-blend-multiply" style="left: 57.8%; top: 51.0%; width: 30.1%" /></En>
+<Es><img src="/images/allocation-es.jpg" class="absolute mix-blend-multiply" style="left: 52.2%; top: 49.5%; width: 33.0%" /></Es>
 
 ---
 
@@ -120,8 +120,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s005-005-0-en.jpg" class="absolute mix-blend-multiply" style="left: 62.9%; top: 51.7%; width: 20.0%" /></En>
-<Es><img src="/images/12/s005-005-0-es.jpg" class="absolute mix-blend-multiply" style="left: 66.2%; top: 55.6%; width: 20.0%" /></Es>
+<En><img src="/images/packaging-en.jpg" class="absolute mix-blend-multiply" style="left: 62.9%; top: 51.7%; width: 20.0%" /></En>
+<Es><img src="/images/packaging-es.jpg" class="absolute mix-blend-multiply" style="left: 66.2%; top: 55.6%; width: 20.0%" /></Es>
 
 ---
 
@@ -144,10 +144,10 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s006-006-0-en.jpg" class="absolute mix-blend-multiply" style="left: 56.2%; top: 51.0%; width: 30.9%" /></En>
-<Es><img src="/images/12/s006-006-0-es.jpg" class="absolute mix-blend-multiply" style="left: 56.2%; top: 51.0%; width: 30.9%" /></Es>
-<En><img src="/images/12/s006-006-1-en.jpg" class="absolute mix-blend-multiply" style="left: 17.0%; top: 54.1%; width: 37.5%" /></En>
-<Es><img src="/images/12/s006-006-1-es.jpg" class="absolute mix-blend-multiply" style="left: 17.0%; top: 54.1%; width: 37.5%" /></Es>
+<En><img src="/images/the-problem-of-shipping-software-en.jpg" class="absolute mix-blend-multiply" style="left: 56.2%; top: 51.0%; width: 30.9%" /></En>
+<Es><img src="/images/the-problem-of-shipping-software-es.jpg" class="absolute mix-blend-multiply" style="left: 56.2%; top: 51.0%; width: 30.9%" /></Es>
+<En><img src="/images/the-problem-of-shipping-software-2-en.jpg" class="absolute mix-blend-multiply" style="left: 17.0%; top: 54.1%; width: 37.5%" /></En>
+<Es><img src="/images/the-problem-of-shipping-software-2-es.jpg" class="absolute mix-blend-multiply" style="left: 17.0%; top: 54.1%; width: 37.5%" /></Es>
 
 ---
 
@@ -190,8 +190,8 @@ layout: section
 
 </Es>
 
-<img src="/images/12/s007-007-0.png" class="absolute mix-blend-multiply" style="left: 66.4%; top: 25.4%; width: 11.0%" />
-<img src="/images/12/s007-007-1.jpg" class="absolute mix-blend-multiply" style="left: 55.8%; top: 42.5%; width: 22.6%" />
+<img src="/images/distribution-channels.png" class="absolute mix-blend-multiply" style="left: 66.4%; top: 25.4%; width: 11.0%" />
+<img src="/images/distribution-channels-2.jpg" class="absolute mix-blend-multiply" style="left: 55.8%; top: 42.5%; width: 22.6%" />
 
 ---
 layout: section
@@ -222,7 +222,7 @@ layout: section
 
 </Es>
 
-<img src="/images/12/s009-009-0.png" class="absolute mix-blend-multiply" style="left: 45.9%; top: 60.5%; width: 36.6%" />
+<img src="/images/deployment-view.png" class="absolute mix-blend-multiply" style="left: 45.9%; top: 60.5%; width: 36.6%" />
 
 ---
 
@@ -262,8 +262,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s011-011-0-en.jpg" class="absolute mix-blend-multiply" style="left: 6.3%; top: 31.4%; width: 86.4%" /></En>
-<Es><img src="/images/12/s011-011-0-es.jpg" class="absolute mix-blend-multiply" style="left: 5.7%; top: 26.8%; width: 93.2%" /></Es>
+<En><img src="/images/on-premises-computing-en.jpg" class="absolute mix-blend-multiply" style="left: 6.3%; top: 31.4%; width: 86.4%" /></En>
+<Es><img src="/images/on-premises-computing-es.jpg" class="absolute mix-blend-multiply" style="left: 5.7%; top: 26.8%; width: 93.2%" /></Es>
 
 ---
 
@@ -282,16 +282,16 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s012-012-0-en.jpg" class="absolute mix-blend-multiply" style="left: 4.0%; top: 34.0%; width: 84.7%" /></En>
-<Es><img src="/images/12/s012-012-0-es.jpg" class="absolute mix-blend-multiply" style="left: 5.5%; top: 34.9%; width: 89.5%" /></Es>
+<En><img src="/images/cloud-computing-en.jpg" class="absolute mix-blend-multiply" style="left: 4.0%; top: 34.0%; width: 84.7%" /></En>
+<Es><img src="/images/cloud-computing-es.jpg" class="absolute mix-blend-multiply" style="left: 5.5%; top: 34.9%; width: 89.5%" /></Es>
 
 ---
 
 # <T en="Pets vs cattle metaphor" es="Metáfora mascota (pet) vs ganado (cattle)" />
 
-<En><img src="/images/12/s013-013-0-en.png" class="absolute mix-blend-multiply" style="left: 3.3%; top: 19.9%; width: 94.7%" /></En>
-<En><img src="/images/12/s013-013-1-en.jpg" class="absolute mix-blend-multiply" style="left: 5.2%; top: 38.1%; width: 82.6%" /></En>
-<Es><img src="/images/12/s013-013-0-es.jpg" class="absolute mix-blend-multiply" style="left: 2.6%; top: 19.1%; width: 95.6%" /></Es>
+<En><img src="/images/pets-vs-cattle-metaphor-en.png" class="absolute mix-blend-multiply" style="left: 3.3%; top: 19.9%; width: 94.7%" /></En>
+<En><img src="/images/pets-vs-cattle-metaphor-2-en.jpg" class="absolute mix-blend-multiply" style="left: 5.2%; top: 38.1%; width: 82.6%" /></En>
+<Es><img src="/images/pets-vs-cattle-metaphor-es.jpg" class="absolute mix-blend-multiply" style="left: 2.6%; top: 19.1%; width: 95.6%" /></Es>
 
 ---
 
@@ -312,8 +312,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s014-014-0-en.jpg" class="absolute mix-blend-multiply" style="left: 8.0%; top: 39.9%; width: 75.5%" /></En>
-<Es><img src="/images/12/s014-014-0-es.jpg" class="absolute mix-blend-multiply" style="left: 5.5%; top: 45.2%; width: 87.5%" /></Es>
+<En><img src="/images/edge-computing-en.jpg" class="absolute mix-blend-multiply" style="left: 8.0%; top: 39.9%; width: 75.5%" /></En>
+<Es><img src="/images/edge-computing-es.jpg" class="absolute mix-blend-multiply" style="left: 5.5%; top: 45.2%; width: 87.5%" /></Es>
 
 ---
 
@@ -332,8 +332,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s015-015-0-en.png" class="absolute mix-blend-multiply" style="left: 14.2%; top: 34.1%; width: 70.1%" /></En>
-<Es><img src="/images/12/s015-015-0-es.png" class="absolute mix-blend-multiply" style="left: 14.9%; top: 34.1%; width: 69.6%" /></Es>
+<En><img src="/images/fog-computing-en.png" class="absolute mix-blend-multiply" style="left: 14.2%; top: 34.1%; width: 70.1%" /></En>
+<Es><img src="/images/fog-computing-es.png" class="absolute mix-blend-multiply" style="left: 14.9%; top: 34.1%; width: 69.6%" /></Es>
 
 ---
 
@@ -364,7 +364,7 @@ layout: section
 
 </Es>
 
-<img src="/images/12/s016-016-0.jpg" class="absolute mix-blend-multiply" style="left: 55.6%; top: 20.6%; width: 42.8%" />
+<img src="/images/execution-environments.jpg" class="absolute mix-blend-multiply" style="left: 55.6%; top: 20.6%; width: 42.8%" />
 
 ---
 
@@ -389,10 +389,10 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s017-017-0-en.jpg" class="absolute mix-blend-multiply" style="left: 51.3%; top: 15.0%; width: 37.0%" /></En>
-<Es><img src="/images/12/s017-017-0-es.jpg" class="absolute mix-blend-multiply" style="left: 51.2%; top: 15.0%; width: 40.6%" /></Es>
-<En><img src="/images/12/s017-017-1-en.png" class="absolute mix-blend-multiply" style="left: 18.1%; top: 64.2%; width: 53.6%" /></En>
-<Es><img src="/images/12/s017-017-1-es.png" class="absolute mix-blend-multiply" style="left: 17.7%; top: 72.8%; width: 51.1%" /></Es>
+<En><img src="/images/physical-hosts-en.jpg" class="absolute mix-blend-multiply" style="left: 51.3%; top: 15.0%; width: 37.0%" /></En>
+<Es><img src="/images/physical-hosts-es.jpg" class="absolute mix-blend-multiply" style="left: 51.2%; top: 15.0%; width: 40.6%" /></Es>
+<En><img src="/images/physical-hosts-2-en.png" class="absolute mix-blend-multiply" style="left: 18.1%; top: 64.2%; width: 53.6%" /></En>
+<Es><img src="/images/physical-hosts-2-es.png" class="absolute mix-blend-multiply" style="left: 17.7%; top: 72.8%; width: 51.1%" /></Es>
 
 ---
 
@@ -415,7 +415,7 @@ layout: section
 
 </Es>
 
-<img src="/images/12/s018-018-0.png" class="absolute mix-blend-multiply" style="left: 71.5%; top: 75.2%; width: 15.0%" />
+<img src="/images/system-virtual-machines.png" class="absolute mix-blend-multiply" style="left: 71.5%; top: 75.2%; width: 15.0%" />
 
 ---
 
@@ -442,10 +442,10 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s019-019-0-en.png" class="absolute mix-blend-multiply" style="left: 62.7%; top: 9.0%; width: 25.6%" /></En>
-<Es><img src="/images/12/s019-019-0-es.png" class="absolute mix-blend-multiply" style="left: 70.3%; top: 8.4%; width: 25.6%" /></Es>
-<En><img src="/images/12/s019-019-1-en.png" class="absolute mix-blend-multiply" style="left: 18.7%; top: 68.9%; width: 65.0%" /></En>
-<Es><img src="/images/12/s019-019-1-es.png" class="absolute mix-blend-multiply" style="left: 6.4%; top: 68.9%; width: 89.2%" /></Es>
+<En><img src="/images/virtual-machines-en.png" class="absolute mix-blend-multiply" style="left: 62.7%; top: 9.0%; width: 25.6%" /></En>
+<Es><img src="/images/virtual-machines-es.png" class="absolute mix-blend-multiply" style="left: 70.3%; top: 8.4%; width: 25.6%" /></Es>
+<En><img src="/images/virtual-machines-2-en.png" class="absolute mix-blend-multiply" style="left: 18.7%; top: 68.9%; width: 65.0%" /></En>
+<Es><img src="/images/virtual-machines-2-es.png" class="absolute mix-blend-multiply" style="left: 6.4%; top: 68.9%; width: 89.2%" /></Es>
 
 ---
 
@@ -478,8 +478,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s020-020-0-en.png" class="absolute mix-blend-multiply" style="left: 70.3%; top: 71.7%; width: 16.1%" /></En>
-<Es><img src="/images/12/s020-020-0-es.png" class="absolute mix-blend-multiply" style="left: 80.4%; top: 73.6%; width: 12.5%" /></Es>
+<En><img src="/images/containers-docker-en.png" class="absolute mix-blend-multiply" style="left: 70.3%; top: 71.7%; width: 16.1%" /></En>
+<Es><img src="/images/containers-docker-es.png" class="absolute mix-blend-multiply" style="left: 80.4%; top: 73.6%; width: 12.5%" /></Es>
 
 ---
 
@@ -504,8 +504,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s021-021-0-en.jpg" class="absolute mix-blend-multiply" style="left: 14.8%; top: 30.8%; width: 72.3%" /></En>
-<Es><img src="/images/12/s021-021-0-es.jpg" class="absolute mix-blend-multiply" style="left: 14.9%; top: 30.8%; width: 72.1%" /></Es>
+<En><img src="/images/docker-high-level-architecture-en.jpg" class="absolute mix-blend-multiply" style="left: 14.8%; top: 30.8%; width: 72.3%" /></En>
+<Es><img src="/images/docker-high-level-architecture-es.jpg" class="absolute mix-blend-multiply" style="left: 14.9%; top: 30.8%; width: 72.1%" /></Es>
 
 ---
 
@@ -534,8 +534,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s022-022-0-en.jpg" class="absolute mix-blend-multiply" style="left: 58.3%; top: 62.9%; width: 37.6%" /></En>
-<Es><img src="/images/12/s022-022-0-es.jpg" class="absolute mix-blend-multiply" style="left: 54.5%; top: 70.6%; width: 31.9%" /></Es>
+<En><img src="/images/docker-images-en.jpg" class="absolute mix-blend-multiply" style="left: 58.3%; top: 62.9%; width: 37.6%" /></En>
+<Es><img src="/images/docker-images-es.jpg" class="absolute mix-blend-multiply" style="left: 54.5%; top: 70.6%; width: 31.9%" /></Es>
 
 ---
 
@@ -562,8 +562,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s023-023-0-en.jpg" class="absolute mix-blend-multiply" style="left: 50.7%; top: 18.0%; width: 45.7%" /></En>
-<Es><img src="/images/12/s023-023-0-es.jpg" class="absolute mix-blend-multiply" style="left: 54.1%; top: 70.3%; width: 32.2%" /></Es>
+<En><img src="/images/docker-containers-en.jpg" class="absolute mix-blend-multiply" style="left: 50.7%; top: 18.0%; width: 45.7%" /></En>
+<Es><img src="/images/docker-containers-es.jpg" class="absolute mix-blend-multiply" style="left: 54.1%; top: 70.3%; width: 32.2%" /></Es>
 
 ---
 
@@ -584,8 +584,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s024-024-0-en.jpg" class="absolute mix-blend-multiply" style="left: 55.6%; top: 57.6%; width: 38.7%" /></En>
-<Es><img src="/images/12/s023-023-0-es.jpg" class="absolute mix-blend-multiply" style="left: 54.1%; top: 70.3%; width: 32.2%" /></Es>
+<En><img src="/images/docker-registry-en.jpg" class="absolute mix-blend-multiply" style="left: 55.6%; top: 57.6%; width: 38.7%" /></En>
+<Es><img src="/images/docker-containers-es.jpg" class="absolute mix-blend-multiply" style="left: 54.1%; top: 70.3%; width: 32.2%" /></Es>
 
 ---
 
@@ -606,8 +606,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s025-025-0-en.jpg" class="absolute mix-blend-multiply" style="left: 40.8%; top: 45.6%; width: 51.3%" /></En>
-<Es><img src="/images/12/s025-025-0-es.jpg" class="absolute mix-blend-multiply" style="left: 34.6%; top: 51.9%; width: 50.7%" /></Es>
+<En><img src="/images/docker-client-en.jpg" class="absolute mix-blend-multiply" style="left: 40.8%; top: 45.6%; width: 51.3%" /></En>
+<Es><img src="/images/docker-client-es.jpg" class="absolute mix-blend-multiply" style="left: 34.6%; top: 51.9%; width: 50.7%" /></Es>
 
 ---
 
@@ -626,8 +626,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s026-026-0-en.jpg" class="absolute mix-blend-multiply" style="left: 29.3%; top: 47.8%; width: 57.1%" /></En>
-<Es><img src="/images/12/s026-026-0-es.jpg" class="absolute mix-blend-multiply" style="left: 31.1%; top: 49.8%; width: 55.4%" /></Es>
+<En><img src="/images/docker-daemon-en.jpg" class="absolute mix-blend-multiply" style="left: 29.3%; top: 47.8%; width: 57.1%" /></En>
+<Es><img src="/images/docker-daemon-es.jpg" class="absolute mix-blend-multiply" style="left: 31.1%; top: 49.8%; width: 55.4%" /></Es>
 
 ---
 
@@ -644,25 +644,25 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s027-027-0-en.jpg" class="absolute mix-blend-multiply" style="left: 2.5%; top: 17.2%; width: 95.3%" /></En>
-<En><img src="/images/12/s027-027-1-en.png" class="absolute mix-blend-multiply" style="left: 17.7%; top: 52.6%; width: 45.6%" /></En>
-<Es><img src="/images/12/s027-027-0-es.jpg" class="absolute mix-blend-multiply" style="left: 2.5%; top: 28.1%; width: 84.6%" /></Es>
+<En><img src="/images/docker-example-en.jpg" class="absolute mix-blend-multiply" style="left: 2.5%; top: 17.2%; width: 95.3%" /></En>
+<En><img src="/images/docker-example-2-en.png" class="absolute mix-blend-multiply" style="left: 17.7%; top: 52.6%; width: 45.6%" /></En>
+<Es><img src="/images/docker-example-es.jpg" class="absolute mix-blend-multiply" style="left: 2.5%; top: 28.1%; width: 84.6%" /></Es>
 
 ---
 
 # <T en="Virtual machines vs Containers" es="Máquinas virtuales vs Contenedores" />
 
-<En><img src="/images/12/s028-028-0-en.png" class="absolute mix-blend-multiply" style="left: 7.1%; top: 27.6%; width: 25.6%" /></En>
-<Es><img src="/images/12/s028-028-0-es.png" class="absolute mix-blend-multiply" style="left: 19.0%; top: 27.3%; width: 25.6%" /></Es>
-<En><img src="/images/12/s028-028-1-en.png" class="absolute mix-blend-multiply" style="left: 65.6%; top: 27.3%; width: 25.6%" /></En>
-<Es><img src="/images/12/s028-028-1-es.png" class="absolute mix-blend-multiply" style="left: 52.6%; top: 27.3%; width: 25.6%" /></Es>
+<En><img src="/images/virtual-machines-vs-containers-en.png" class="absolute mix-blend-multiply" style="left: 7.1%; top: 27.6%; width: 25.6%" /></En>
+<Es><img src="/images/virtual-machines-vs-containers-es.png" class="absolute mix-blend-multiply" style="left: 19.0%; top: 27.3%; width: 25.6%" /></Es>
+<En><img src="/images/virtual-machines-vs-containers-2-en.png" class="absolute mix-blend-multiply" style="left: 65.6%; top: 27.3%; width: 25.6%" /></En>
+<Es><img src="/images/virtual-machines-vs-containers-2-es.png" class="absolute mix-blend-multiply" style="left: 52.6%; top: 27.3%; width: 25.6%" /></Es>
 
 ---
 
 # <T en="Containers consequences" es="Consecuencias dontenedores" />
 
-<En><img src="/images/12/s029-029-0-en.png" class="absolute mix-blend-multiply" style="left: 5.6%; top: 21.2%; width: 91.4%" /></En>
-<Es><img src="/images/12/s029-029-0-es.png" class="absolute mix-blend-multiply" style="left: 5.0%; top: 14.8%; width: 92.7%" /></Es>
+<En><img src="/images/containers-consequences-en.png" class="absolute mix-blend-multiply" style="left: 5.6%; top: 21.2%; width: 91.4%" /></En>
+<Es><img src="/images/containers-consequences-es.png" class="absolute mix-blend-multiply" style="left: 5.0%; top: 14.8%; width: 92.7%" /></Es>
 
 ---
 
@@ -687,11 +687,11 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s030-030-0-en.png" class="absolute mix-blend-multiply" style="left: 50.4%; top: 22.9%; width: 30.6%" /></En>
-<En><img src="/images/12/s030-030-1-en.png" class="absolute mix-blend-multiply" style="left: 5.7%; top: 34.1%; width: 33.0%" /></En>
-<En><img src="/images/12/s030-030-2-en.png" class="absolute mix-blend-multiply" style="left: 49.3%; top: 31.4%; width: 38.1%" /></En>
-<Es><img src="/images/12/s030-030-0-es.png" class="absolute mix-blend-multiply" style="left: 50.1%; top: 22.5%; width: 33.7%" /></Es>
-<Es><img src="/images/12/s030-030-1-es.png" class="absolute mix-blend-multiply" style="left: 13.8%; top: 31.4%; width: 74.0%" /></Es>
+<En><img src="/images/mutable-vs-immutable-infrastructure-en.png" class="absolute mix-blend-multiply" style="left: 50.4%; top: 22.9%; width: 30.6%" /></En>
+<En><img src="/images/mutable-vs-immutable-infrastructure-2-en.png" class="absolute mix-blend-multiply" style="left: 5.7%; top: 34.1%; width: 33.0%" /></En>
+<En><img src="/images/mutable-vs-immutable-infrastructure-3-en.png" class="absolute mix-blend-multiply" style="left: 49.3%; top: 31.4%; width: 38.1%" /></En>
+<Es><img src="/images/mutable-vs-immutable-infrastructure-es.png" class="absolute mix-blend-multiply" style="left: 50.1%; top: 22.5%; width: 33.7%" /></Es>
+<Es><img src="/images/mutable-vs-immutable-infrastructure-2-es.png" class="absolute mix-blend-multiply" style="left: 13.8%; top: 31.4%; width: 74.0%" /></Es>
 
 ---
 
@@ -714,8 +714,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s031-031-0-en.jpg" class="absolute mix-blend-multiply" style="left: 64.4%; top: 60.9%; width: 32.8%" /></En>
-<Es><img src="/images/12/s031-031-0-es.jpg" class="absolute mix-blend-multiply" style="left: 64.3%; top: 71.9%; width: 22.4%" /></Es>
+<En><img src="/images/container-management-en.jpg" class="absolute mix-blend-multiply" style="left: 64.4%; top: 60.9%; width: 32.8%" /></En>
+<Es><img src="/images/container-management-es.jpg" class="absolute mix-blend-multiply" style="left: 64.3%; top: 71.9%; width: 22.4%" /></Es>
 
 ---
 
@@ -752,10 +752,10 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s032-032-0-en.png" class="absolute mix-blend-multiply" style="left: 80.1%; top: 37.9%; width: 10.9%" /></En>
-<Es><img src="/images/12/s032-032-0-es.png" class="absolute mix-blend-multiply" style="left: 81.5%; top: 38.5%; width: 11.7%" /></Es>
-<En><img src="/images/12/s032-032-1-en.jpg" class="absolute mix-blend-multiply" style="left: 73.1%; top: 75.4%; width: 13.0%" /></En>
-<Es><img src="/images/12/s032-032-1-es.jpg" class="absolute mix-blend-multiply" style="left: 77.6%; top: 75.2%; width: 12.5%" /></Es>
+<En><img src="/images/container-orchestration-en.png" class="absolute mix-blend-multiply" style="left: 80.1%; top: 37.9%; width: 10.9%" /></En>
+<Es><img src="/images/container-orchestration-es.png" class="absolute mix-blend-multiply" style="left: 81.5%; top: 38.5%; width: 11.7%" /></Es>
+<En><img src="/images/container-orchestration-2-en.jpg" class="absolute mix-blend-multiply" style="left: 73.1%; top: 75.4%; width: 13.0%" /></En>
+<Es><img src="/images/container-orchestration-2-es.jpg" class="absolute mix-blend-multiply" style="left: 77.6%; top: 75.2%; width: 12.5%" /></Es>
 
 ---
 layout: section
@@ -794,8 +794,8 @@ layout: section
 
 # Deployment pipeline
 
-<En><img src="/images/12/s035-035-0-en.png" class="absolute mix-blend-multiply" style="left: 17.1%; top: 26.3%; width: 66.9%" /></En>
-<Es><img src="/images/12/s035-035-0-es.png" class="absolute mix-blend-multiply" style="left: 12.3%; top: 25.8%; width: 72.9%" /></Es>
+<En><img src="/images/deployment-pipeline-en.png" class="absolute mix-blend-multiply" style="left: 17.1%; top: 26.3%; width: 66.9%" /></En>
+<Es><img src="/images/deployment-pipeline-es.png" class="absolute mix-blend-multiply" style="left: 12.3%; top: 25.8%; width: 72.9%" /></Es>
 
 ---
 
@@ -812,8 +812,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s036-036-0-en.png" class="absolute mix-blend-multiply" style="left: 26.4%; top: 33.4%; width: 51.3%" /></En>
-<Es><img src="/images/12/s036-036-0-es.png" class="absolute mix-blend-multiply" style="left: 26.4%; top: 33.4%; width: 51.3%" /></Es>
+<En><img src="/images/manual-deployment-en.png" class="absolute mix-blend-multiply" style="left: 26.4%; top: 33.4%; width: 51.3%" /></En>
+<Es><img src="/images/manual-deployment-es.png" class="absolute mix-blend-multiply" style="left: 26.4%; top: 33.4%; width: 51.3%" /></Es>
 
 ---
 
@@ -933,7 +933,7 @@ layout: section
 
 # <T en="Software in production" es="Software en producción" />
 
-<img src="/images/12/s040-040-0.jpg" class="absolute mix-blend-multiply" style="left: 17.7%; top: 26.2%; width: 62.7%" />
+<img src="/images/software-in-production.jpg" class="absolute mix-blend-multiply" style="left: 17.7%; top: 26.2%; width: 62.7%" />
 
 ---
 
@@ -995,7 +995,7 @@ layout: section
 
 </Es>
 
-<img src="/images/12/s042-042-0.jpg" class="absolute mix-blend-multiply" style="left: 69.2%; top: 63.7%; width: 15.4%" />
+<img src="/images/configurability.jpg" class="absolute mix-blend-multiply" style="left: 69.2%; top: 63.7%; width: 15.4%" />
 
 ---
 
@@ -1030,7 +1030,7 @@ layout: section
 
 </Es>
 
-<img src="/images/12/s043-043-0.png" class="absolute mix-blend-multiply" style="left: 73.2%; top: 80.3%; width: 11.7%" />
+<img src="/images/logging.png" class="absolute mix-blend-multiply" style="left: 73.2%; top: 80.3%; width: 11.7%" />
 
 ---
 
@@ -1057,7 +1057,7 @@ layout: section
 
 </Es>
 
-<img src="/images/12/s044-044-0.jpg" class="absolute mix-blend-multiply" style="left: 37.1%; top: 72.4%; width: 48.6%" />
+<img src="/images/monitoring.jpg" class="absolute mix-blend-multiply" style="left: 37.1%; top: 72.4%; width: 48.6%" />
 
 ---
 
@@ -1092,8 +1092,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s045-045-0-en.png" class="absolute mix-blend-multiply" style="left: 76.7%; top: 64.5%; width: 8.0%" /></En>
-<Es><img src="/images/12/s045-045-0-es.png" class="absolute mix-blend-multiply" style="left: 76.7%; top: 64.5%; width: 8.0%" /></Es>
+<En><img src="/images/data-in-production-en.png" class="absolute mix-blend-multiply" style="left: 76.7%; top: 64.5%; width: 8.0%" /></En>
+<Es><img src="/images/data-in-production-es.png" class="absolute mix-blend-multiply" style="left: 76.7%; top: 64.5%; width: 8.0%" /></Es>
 
 ---
 
@@ -1121,10 +1121,10 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s046-046-0-en.png" class="absolute mix-blend-multiply" style="left: 52.4%; top: 82.4%; width: 29.0%" /></En>
-<Es><img src="/images/12/s046-046-0-es.png" class="absolute mix-blend-multiply" style="left: 52.4%; top: 82.4%; width: 29.0%" /></Es>
-<En><img src="/images/12/s046-046-1-en.png" class="absolute mix-blend-multiply" style="left: 57.1%; top: 76.7%; width: 17.8%" /></En>
-<Es><img src="/images/12/s046-046-1-es.png" class="absolute mix-blend-multiply" style="left: 54.5%; top: 76.7%; width: 25.4%" /></Es>
+<En><img src="/images/system-problems-en.png" class="absolute mix-blend-multiply" style="left: 52.4%; top: 82.4%; width: 29.0%" /></En>
+<Es><img src="/images/system-problems-es.png" class="absolute mix-blend-multiply" style="left: 52.4%; top: 82.4%; width: 29.0%" /></Es>
+<En><img src="/images/system-problems-2-en.png" class="absolute mix-blend-multiply" style="left: 57.1%; top: 76.7%; width: 17.8%" /></En>
+<Es><img src="/images/system-problems-2-es.png" class="absolute mix-blend-multiply" style="left: 54.5%; top: 76.7%; width: 25.4%" /></Es>
 
 ---
 
@@ -1149,10 +1149,10 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s047-047-0-en.jpg" class="absolute mix-blend-multiply" style="left: 63.0%; top: 34.9%; width: 30.5%" /></En>
-<Es><img src="/images/12/s047-047-0-es.jpg" class="absolute mix-blend-multiply" style="left: 56.8%; top: 45.8%; width: 30.5%" /></Es>
-<En><img src="/images/12/s047-047-1-en.png" class="absolute mix-blend-multiply" style="left: 62.4%; top: 84.4%; width: 23.4%" /></En>
-<Es><img src="/images/12/s047-047-1-es.png" class="absolute mix-blend-multiply" style="left: 63.9%; top: 94.3%; width: 21.9%" /></Es>
+<En><img src="/images/law-of-large-systems-en.jpg" class="absolute mix-blend-multiply" style="left: 63.0%; top: 34.9%; width: 30.5%" /></En>
+<Es><img src="/images/law-of-large-systems-es.jpg" class="absolute mix-blend-multiply" style="left: 56.8%; top: 45.8%; width: 30.5%" /></Es>
+<En><img src="/images/law-of-large-systems-2-en.png" class="absolute mix-blend-multiply" style="left: 62.4%; top: 84.4%; width: 23.4%" /></En>
+<Es><img src="/images/law-of-large-systems-2-es.png" class="absolute mix-blend-multiply" style="left: 63.9%; top: 94.3%; width: 21.9%" /></Es>
 
 ---
 
@@ -1190,9 +1190,9 @@ layout: section
 
 </Es>
 
-<img src="/images/12/s048-048-0.jpg" class="absolute mix-blend-multiply" style="left: 62.2%; top: 34.2%; width: 21.3%" />
-<En><img src="/images/12/s048-048-1-en.png" class="absolute mix-blend-multiply" style="left: 43.2%; top: 94.0%; width: 43.8%" /></En>
-<Es><img src="/images/12/s048-048-1-es.png" class="absolute mix-blend-multiply" style="left: 45.3%; top: 94.0%; width: 14.7%" /></Es>
+<img src="/images/in-production-patterns.jpg" class="absolute mix-blend-multiply" style="left: 62.2%; top: 34.2%; width: 21.3%" />
+<En><img src="/images/in-production-patterns-2-en.png" class="absolute mix-blend-multiply" style="left: 43.2%; top: 94.0%; width: 43.8%" /></En>
+<Es><img src="/images/in-production-patterns-2-es.png" class="absolute mix-blend-multiply" style="left: 45.3%; top: 94.0%; width: 14.7%" /></Es>
 
 ---
 
@@ -1224,8 +1224,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s049-049-0-en.png" class="absolute mix-blend-multiply" style="left: 76.2%; top: 66.3%; width: 17.4%" /></En>
-<Es><img src="/images/12/s049-049-0-es.png" class="absolute mix-blend-multiply" style="left: 83.6%; top: 71.4%; width: 14.0%" /></Es>
+<En><img src="/images/load-balancing-en.png" class="absolute mix-blend-multiply" style="left: 76.2%; top: 66.3%; width: 17.4%" /></En>
+<Es><img src="/images/load-balancing-es.png" class="absolute mix-blend-multiply" style="left: 83.6%; top: 71.4%; width: 14.0%" /></Es>
 
 ---
 
@@ -1256,7 +1256,7 @@ layout: section
 
 </Es>
 
-<img src="/images/12/s050-050-0.png" class="absolute mix-blend-multiply" style="left: 68.3%; top: 63.9%; width: 17.1%" />
+<img src="/images/timeouts.png" class="absolute mix-blend-multiply" style="left: 68.3%; top: 63.9%; width: 17.1%" />
 
 ---
 
@@ -1273,8 +1273,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s051-051-0-en.jpg" class="absolute mix-blend-multiply" style="left: 17.5%; top: 40.9%; width: 67.8%" /></En>
-<Es><img src="/images/12/s051-051-0-es.jpg" class="absolute mix-blend-multiply" style="left: 17.5%; top: 40.9%; width: 67.8%" /></Es>
+<En><img src="/images/circuit-breaker-en.jpg" class="absolute mix-blend-multiply" style="left: 17.5%; top: 40.9%; width: 67.8%" /></En>
+<Es><img src="/images/circuit-breaker-es.jpg" class="absolute mix-blend-multiply" style="left: 17.5%; top: 40.9%; width: 67.8%" /></Es>
 
 ---
 
@@ -1295,11 +1295,11 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s052-052-0-en.png" class="absolute mix-blend-multiply" style="left: 40.0%; top: 37.4%; width: 56.4%" /></En>
-<En><img src="/images/12/s052-052-1-en.png" class="absolute mix-blend-multiply" style="left: 18.9%; top: 52.5%; width: 17.9%" /></En>
-<Es><img src="/images/12/s052-052-1-en.png" class="absolute mix-blend-multiply" style="left: 18.9%; top: 52.5%; width: 17.9%" /></Es>
-<Es><img src="/images/12/s052-052-1-es.png" class="absolute mix-blend-multiply" style="left: 40.0%; top: 52.6%; width: 20.7%" /></Es>
-<Es><img src="/images/12/s052-052-2-es.png" class="absolute mix-blend-multiply" style="left: 74.3%; top: 53.3%; width: 23.0%" /></Es>
+<En><img src="/images/bulkheads-en.png" class="absolute mix-blend-multiply" style="left: 40.0%; top: 37.4%; width: 56.4%" /></En>
+<En><img src="/images/bulkheads-2-en.png" class="absolute mix-blend-multiply" style="left: 18.9%; top: 52.5%; width: 17.9%" /></En>
+<Es><img src="/images/bulkheads-2-en.png" class="absolute mix-blend-multiply" style="left: 18.9%; top: 52.5%; width: 17.9%" /></Es>
+<Es><img src="/images/bulkheads-2-es.png" class="absolute mix-blend-multiply" style="left: 40.0%; top: 52.6%; width: 20.7%" /></Es>
+<Es><img src="/images/bulkheads-3-es.png" class="absolute mix-blend-multiply" style="left: 74.3%; top: 53.3%; width: 23.0%" /></Es>
 
 ---
 
@@ -1327,8 +1327,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s053-053-0-en.jpg" class="absolute mix-blend-multiply" style="left: 79.6%; top: 70.5%; width: 17.4%" /></En>
-<Es><img src="/images/12/s053-053-0-es.jpg" class="absolute mix-blend-multiply" style="left: 76.1%; top: 66.1%; width: 20.7%" /></Es>
+<En><img src="/images/steady-state-en.jpg" class="absolute mix-blend-multiply" style="left: 79.6%; top: 70.5%; width: 17.4%" /></En>
+<Es><img src="/images/steady-state-es.jpg" class="absolute mix-blend-multiply" style="left: 76.1%; top: 66.1%; width: 20.7%" /></Es>
 
 ---
 
@@ -1359,8 +1359,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s054-054-0-en.jpg" class="absolute mix-blend-multiply" style="left: 67.5%; top: 55.9%; width: 32.5%" /></En>
-<Es><img src="/images/12/s054-054-0-es.jpg" class="absolute mix-blend-multiply" style="left: 74.9%; top: 58.2%; width: 25.2%" /></Es>
+<En><img src="/images/fail-fast-en.jpg" class="absolute mix-blend-multiply" style="left: 67.5%; top: 55.9%; width: 32.5%" /></En>
+<Es><img src="/images/fail-fast-es.jpg" class="absolute mix-blend-multiply" style="left: 74.9%; top: 58.2%; width: 25.2%" /></Es>
 
 ---
 
@@ -1397,7 +1397,7 @@ layout: section
 
 </Es>
 
-<img src="/images/12/s055-055-0.jpg" class="absolute mix-blend-multiply" style="left: 75.2%; top: 27.0%; width: 17.5%" />
+<img src="/images/let-it-crash.jpg" class="absolute mix-blend-multiply" style="left: 75.2%; top: 27.0%; width: 17.5%" />
 
 ---
 
@@ -1425,8 +1425,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s056-056-0-en.jpg" class="absolute mix-blend-multiply" style="left: 62.4%; top: 67.9%; width: 23.9%" /></En>
-<Es><img src="/images/12/s056-056-0-es.jpg" class="absolute mix-blend-multiply" style="left: 74.3%; top: 70.0%; width: 23.9%" /></Es>
+<En><img src="/images/handshaking-en.jpg" class="absolute mix-blend-multiply" style="left: 62.4%; top: 67.9%; width: 23.9%" /></En>
+<Es><img src="/images/handshaking-es.jpg" class="absolute mix-blend-multiply" style="left: 74.3%; top: 70.0%; width: 23.9%" /></Es>
 
 ---
 
@@ -1459,8 +1459,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s057-057-0-en.png" class="absolute mix-blend-multiply" style="left: 46.1%; top: 82.0%; width: 38.5%" /></En>
-<Es><img src="/images/12/s057-057-0-es.png" class="absolute mix-blend-multiply" style="left: 58.5%; top: 75.7%; width: 38.5%" /></Es>
+<En><img src="/images/create-backpressure-en.png" class="absolute mix-blend-multiply" style="left: 46.1%; top: 82.0%; width: 38.5%" /></En>
+<Es><img src="/images/create-backpressure-es.png" class="absolute mix-blend-multiply" style="left: 58.5%; top: 75.7%; width: 38.5%" /></Es>
 
 ---
 
@@ -1490,7 +1490,7 @@ layout: section
 
 </Es>
 
-<img src="/images/12/s058-058-0.jpg" class="absolute mix-blend-multiply" style="left: 52.0%; top: 60.7%; width: 47.0%" />
+<img src="/images/governor.jpg" class="absolute mix-blend-multiply" style="left: 52.0%; top: 60.7%; width: 47.0%" />
 
 ---
 
@@ -1522,8 +1522,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s059-059-0-en.jpg" class="absolute mix-blend-multiply" style="left: 67.4%; top: 59.6%; width: 24.9%" /></En>
-<Es><img src="/images/12/s059-059-0-es.jpg" class="absolute mix-blend-multiply" style="left: 64.0%; top: 64.3%; width: 21.9%" /></Es>
+<En><img src="/images/test-harnesses-en.jpg" class="absolute mix-blend-multiply" style="left: 67.4%; top: 59.6%; width: 24.9%" /></En>
+<Es><img src="/images/test-harnesses-es.jpg" class="absolute mix-blend-multiply" style="left: 64.0%; top: 64.3%; width: 21.9%" /></Es>
 
 ---
 
@@ -1552,9 +1552,9 @@ layout: section
 
 </Es>
 
-<img src="/images/12/s060-060-0.jpg" class="absolute mix-blend-multiply" style="left: 71.6%; top: 68.4%; width: 14.0%" />
-<En><img src="/images/12/s060-060-1-en.png" class="absolute mix-blend-multiply" style="left: 26.6%; top: 92.0%; width: 38.6%" /></En>
-<Es><img src="/images/12/s060-060-1-es.png" class="absolute mix-blend-multiply" style="left: 16.8%; top: 94.0%; width: 35.2%" /></Es>
+<img src="/images/chaos-engineering.jpg" class="absolute mix-blend-multiply" style="left: 71.6%; top: 68.4%; width: 14.0%" />
+<En><img src="/images/chaos-engineering-2-en.png" class="absolute mix-blend-multiply" style="left: 26.6%; top: 92.0%; width: 38.6%" /></En>
+<Es><img src="/images/chaos-engineering-2-es.png" class="absolute mix-blend-multiply" style="left: 16.8%; top: 94.0%; width: 35.2%" /></Es>
 
 ---
 
@@ -1597,7 +1597,7 @@ layout: section
 
 </Es>
 
-<img src="/images/12/s048-048-0.jpg" class="absolute mix-blend-multiply" style="left: 62.2%; top: 34.2%; width: 21.3%" />
+<img src="/images/in-production-patterns.jpg" class="absolute mix-blend-multiply" style="left: 62.2%; top: 34.2%; width: 21.3%" />
 
 ---
 
@@ -1630,8 +1630,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s062-062-0-en.jpg" class="absolute mix-blend-multiply" style="left: 10.5%; top: 65.1%; width: 75.6%" /></En>
-<Es><img src="/images/12/s062-062-0-es.jpg" class="absolute mix-blend-multiply" style="left: 6.6%; top: 67.4%; width: 91.8%" /></Es>
+<En><img src="/images/testing-in-production-en.jpg" class="absolute mix-blend-multiply" style="left: 10.5%; top: 65.1%; width: 75.6%" /></En>
+<Es><img src="/images/testing-in-production-es.jpg" class="absolute mix-blend-multiply" style="left: 6.6%; top: 67.4%; width: 91.8%" /></Es>
 
 ---
 
@@ -1652,8 +1652,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s063-063-0-en.jpg" class="absolute mix-blend-multiply" style="left: 15.9%; top: 46.5%; width: 63.1%" /></En>
-<Es><img src="/images/12/s063-063-0-es.jpg" class="absolute mix-blend-multiply" style="left: 15.9%; top: 46.5%; width: 63.1%" /></Es>
+<En><img src="/images/canary-release-en.jpg" class="absolute mix-blend-multiply" style="left: 15.9%; top: 46.5%; width: 63.1%" /></En>
+<Es><img src="/images/canary-release-es.jpg" class="absolute mix-blend-multiply" style="left: 15.9%; top: 46.5%; width: 63.1%" /></Es>
 
 ---
 
@@ -1674,12 +1674,12 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s064-064-0-en.jpg" class="absolute mix-blend-multiply" style="left: 13.7%; top: 48.0%; width: 51.1%" /></En>
-<Es><img src="/images/12/s064-064-0-es.jpg" class="absolute mix-blend-multiply" style="left: 15.7%; top: 48.0%; width: 47.7%" /></Es>
-<img src="/images/12/s064-064-1.png" class="absolute mix-blend-multiply" style="left: 65.2%; top: 55.6%; width: 6.1%" />
-<img src="/images/12/s064-064-2.png" class="absolute mix-blend-multiply" style="left: 73.1%; top: 56.0%; width: 5.7%" />
-<img src="/images/12/s064-064-3.png" class="absolute mix-blend-multiply" style="left: 65.2%; top: 72.5%; width: 6.1%" />
-<img src="/images/12/s064-064-4.png" class="absolute mix-blend-multiply" style="left: 73.1%; top: 73.0%; width: 5.7%" />
+<En><img src="/images/feature-toggles-en.jpg" class="absolute mix-blend-multiply" style="left: 13.7%; top: 48.0%; width: 51.1%" /></En>
+<Es><img src="/images/feature-toggles-es.jpg" class="absolute mix-blend-multiply" style="left: 15.7%; top: 48.0%; width: 47.7%" /></Es>
+<img src="/images/feature-toggles-2.png" class="absolute mix-blend-multiply" style="left: 65.2%; top: 55.6%; width: 6.1%" />
+<img src="/images/feature-toggles-3.png" class="absolute mix-blend-multiply" style="left: 73.1%; top: 56.0%; width: 5.7%" />
+<img src="/images/feature-toggles-4.png" class="absolute mix-blend-multiply" style="left: 65.2%; top: 72.5%; width: 6.1%" />
+<img src="/images/feature-toggles-5.png" class="absolute mix-blend-multiply" style="left: 73.1%; top: 73.0%; width: 5.7%" />
 
 ---
 
@@ -1710,8 +1710,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s065-065-0-en.jpg" class="absolute mix-blend-multiply" style="left: 64.8%; top: 66.6%; width: 34.1%" /></En>
-<Es><img src="/images/12/s065-065-0-es.jpg" class="absolute mix-blend-multiply" style="left: 64.8%; top: 79.9%; width: 20.7%" /></Es>
+<En><img src="/images/types-of-tests-en.jpg" class="absolute mix-blend-multiply" style="left: 64.8%; top: 66.6%; width: 34.1%" /></En>
+<Es><img src="/images/types-of-tests-es.jpg" class="absolute mix-blend-multiply" style="left: 64.8%; top: 79.9%; width: 20.7%" /></Es>
 
 ---
 
@@ -1744,8 +1744,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s066-066-0-en.jpg" class="absolute mix-blend-multiply" style="left: 61.7%; top: 55.5%; width: 24.8%" /></En>
-<Es><img src="/images/12/s066-066-0-es.jpg" class="absolute mix-blend-multiply" style="left: 64.7%; top: 60.4%; width: 21.8%" /></Es>
+<En><img src="/images/load-stress-testing-en.jpg" class="absolute mix-blend-multiply" style="left: 61.7%; top: 55.5%; width: 24.8%" /></En>
+<Es><img src="/images/load-stress-testing-es.jpg" class="absolute mix-blend-multiply" style="left: 64.7%; top: 60.4%; width: 21.8%" /></Es>
 
 ---
 
@@ -1774,9 +1774,9 @@ layout: section
 
 </Es>
 
-<En><img src="/images/12/s067-067-0-en.jpg" class="absolute mix-blend-multiply" style="left: 48.5%; top: 57.0%; width: 51.5%" /></En>
-<Es><img src="/images/12/s067-067-0-es.jpg" class="absolute mix-blend-multiply" style="left: 56.3%; top: 60.5%; width: 29.4%" /></Es>
-<Es><img src="/images/12/s067-067-1-es.png" class="absolute mix-blend-multiply" style="left: 15.7%; top: 92.9%; width: 50.2%" /></Es>
+<En><img src="/images/incidents-post-mortem-en.jpg" class="absolute mix-blend-multiply" style="left: 48.5%; top: 57.0%; width: 51.5%" /></En>
+<Es><img src="/images/incidents-post-mortem-es.jpg" class="absolute mix-blend-multiply" style="left: 56.3%; top: 60.5%; width: 29.4%" /></Es>
+<Es><img src="/images/incidents-post-mortem-2-es.png" class="absolute mix-blend-multiply" style="left: 15.7%; top: 92.9%; width: 50.2%" /></Es>
 
 ---
 layout: section
@@ -1788,5 +1788,5 @@ layout: section
 
 # 
 
-<En><img src="/images/12/s069-069-0-en.jpg" class="absolute mix-blend-multiply" style="left: 37.3%; top: 49.0%; width: 21.2%" /></En>
-<Es><img src="/images/12/s069-069-0-es.jpg" class="absolute mix-blend-multiply" style="left: 37.3%; top: 49.0%; width: 21.2%" /></Es>
+<En><img src="/images/allocation-2-en.jpg" class="absolute mix-blend-multiply" style="left: 37.3%; top: 49.0%; width: 21.2%" /></En>
+<Es><img src="/images/allocation-2-es.jpg" class="absolute mix-blend-multiply" style="left: 37.3%; top: 49.0%; width: 21.2%" /></Es>

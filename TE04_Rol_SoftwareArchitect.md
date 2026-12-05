@@ -26,7 +26,7 @@ layout: section
 
 # <T en="Role of software architect" es="Rol del arquitecto de software" />
 
-<img src="/images/04/person-blue.png" class="h-28 mx-auto mt-6">
+<img src="/images/person-blue.png" class="h-28 mx-auto mt-6">
 
 ---
 
@@ -63,7 +63,7 @@ layout: section
   <div class="px-3 py-1 text-white text-sm bg-indigo-800 shadow" style="transform: rotate(-8deg)">
     <T en="Software architect is a role, not a rank" es="Arquitecto de software es un rol, no un rango" />
   </div>
-  <img src="/images/04/sheriff-star.png" class="h-20">
+  <img src="/images/sheriff-star.png" class="h-20">
 </div>
 
 ---
@@ -87,7 +87,7 @@ layout: section
 
 </Es>
 
-<img src="/images/04/question.png" class="absolute right-16 bottom-12 h-28">
+<img src="/images/question.png" class="absolute right-16 bottom-12 h-28">
 
 ---
 
@@ -116,7 +116,7 @@ layout: section
 
 </Es>
 
-<img src="/images/04/magnifier.png" class="absolute right-16 bottom-12 h-28">
+<img src="/images/magnifier.png" class="absolute right-16 bottom-12 h-28">
 
 ---
 
@@ -220,10 +220,10 @@ layout: section
 </Es>
 
 <div class="absolute right-16 bottom-10 w-56 h-40">
-  <img src="/images/04/certificate.png" class="absolute h-24 left-0 top-0">
-  <img src="/images/04/certificate.png" class="absolute h-24 left-8 top-4">
-  <img src="/images/04/certificate.png" class="absolute h-24 left-16 top-8">
-  <img src="/images/04/certificate.png" class="absolute h-24 left-24 top-12">
+  <img src="/images/certificate.png" class="absolute h-24 left-0 top-0">
+  <img src="/images/certificate.png" class="absolute h-24 left-8 top-4">
+  <img src="/images/certificate.png" class="absolute h-24 left-16 top-8">
+  <img src="/images/certificate.png" class="absolute h-24 left-24 top-12">
 </div>
 
 ---
@@ -245,7 +245,7 @@ layout: section
 
 </Es>
 
-<img src="/images/04/chart.png" class="absolute right-16 bottom-12 h-28">
+<img src="/images/chart.png" class="absolute right-16 bottom-12 h-28">
 
 ---
 
@@ -280,8 +280,8 @@ layout: section
 
 </Es>
 
-<img src="/images/04/conversation.png" class="absolute right-16 top-20 h-28">
-<img src="/images/04/weinberg.jpg" class="absolute right-16 bottom-16 h-20">
+<img src="/images/conversation.png" class="absolute right-16 top-20 h-28">
+<img src="/images/weinberg.jpg" class="absolute right-16 bottom-16 h-20">
 <div class="absolute right-12 bottom-6 px-2 bg-indigo-800 text-white italic text-sm" style="font-family: Georgia, serif">
 <T en="&quot;no matter what they tell you, it's always a people problem&quot;, G. Weinberg" es="&quot;no importa lo que te digan, siempre es un problema de personas&quot;, G. Weinberg" />
 </div>
@@ -315,7 +315,7 @@ layout: section
 
 </Es>
 
-<img src="/images/04/building.png" class="absolute right-16 bottom-12 h-24">
+<img src="/images/building.png" class="absolute right-16 bottom-12 h-24">
 
 ---
 
@@ -342,7 +342,7 @@ layout: section
 
 </Es>
 
-<img src="/images/04/person-blue.png" class="absolute right-24 bottom-12 h-28">
+<img src="/images/person-blue.png" class="absolute right-24 bottom-12 h-28">
 
 ---
 
@@ -380,7 +380,7 @@ layout: section
 
 </div>
 <div>
-  <img src="/images/04/team-work.jpg" class="w-full shadow">
+  <img src="/images/team-work.jpg" class="w-full shadow">
   <p class="text-xs text-right"><T en="Source" es="Fuente" />: ChatGPT</p>
 </div>
 </div>
@@ -414,7 +414,7 @@ layout: section
 
 </Es>
 
-<img src="/images/04/hiding.jpg" class="absolute right-12 bottom-10 h-36 shadow">
+<img src="/images/hiding.jpg" class="absolute right-12 bottom-10 h-36 shadow">
 
 ---
 
@@ -443,7 +443,7 @@ layout: section
 </Es>
 
 </div>
-<img src="/images/04/bus.jpg" class="h-48 mx-auto">
+<img src="/images/bus.jpg" class="h-48 mx-auto">
 </div>
 
 <p class="text-xs text-right mt-6">* <T en="Term coined at Google (Software Engineering at Google, 2020)" es="Término acuñado en Google (Software Engineering at Google, 2020)" /></p>
@@ -453,7 +453,7 @@ layout: section
 # <T en="3 pillars of social interaction" es="3 pilares de la interacción social" />
 
 <div class="pillars">
-  <div class="tri"><img src="/images/04/conversation.png"></div>
+  <div class="tri"><img src="/images/conversation.png"></div>
   <div class="name humility"><T en="Humility" es="Humildad" /></div>
   <div class="name trust"><T en="Trust" es="Confianza" /></div>
   <div class="name respect"><T en="Respect" es="Respeto" /></div>
@@ -521,8 +521,8 @@ layout: section
 
 </div>
 <div>
-  <En><img src="/images/04/dunning-kruger-en.png" class="w-full"></En>
-  <Es><img src="/images/04/dunning-kruger-es.png" class="w-full"></Es>
+  <En><img src="/images/dunning-kruger-en.png" class="w-full"></En>
+  <Es><img src="/images/dunning-kruger-es.png" class="w-full"></Es>
 </div>
 </div>
 
@@ -536,7 +536,7 @@ layout: section
 
 <div class="grid grid-cols-[1fr_1fr_1fr] gap-4 items-center mt-6 text-center" style="font-family: Georgia, serif">
 <div>
-  <img src="/images/04/control-freak.jpg" class="h-36 mx-auto">
+  <img src="/images/control-freak.jpg" class="h-36 mx-auto">
   <div class="mt-2"><T en="Control freak" es="Friki de control" /></div>
   <div class="text-xs">
     <En>Participate in all decisions<br>Decisions too fine-grained and low level<br>Participate in code development (bottleneck)</En>
@@ -548,7 +548,7 @@ layout: section
   <div class="absolute left-1/2 -top-8 -translate-x-1/2 text-indigo-800 text-xl">⟵ ⟶</div>
 </div>
 <div>
-  <img src="/images/04/armchair.png" class="h-36 mx-auto">
+  <img src="/images/armchair.png" class="h-36 mx-auto">
   <div class="mt-2"><T en="Armchair architect" es="Arquitecto de sillón" /></div>
   <div class="text-xs">
     <En>Disconnected from development teams<br>Never around (jump from project to project)<br>Only participate in initial diagrams</En>
@@ -656,7 +656,7 @@ layout: section
 </Es>
 
 </div>
-<img src="/images/04/conway.jpg" class="h-48 mx-auto">
+<img src="/images/conway.jpg" class="h-48 mx-auto">
 </div>
 
 <p class="text-xs text-right"><T en="Source" es="Fuente" />: <a href="https://meekrosoft.wordpress.com/2013/06/25/conways-second-law/">https://meekrosoft.wordpress.com/2013/06/25/conways-second-law/</a></p>
@@ -721,7 +721,7 @@ layout: section
 
 </Es>
 
-<img src="/images/04/bezos.jpg" class="absolute right-16 bottom-20 h-28">
+<img src="/images/bezos.jpg" class="absolute right-16 bottom-20 h-28">
 <div class="absolute right-8 bottom-8 px-2 border border-gray-700 bg-gray-100 text-sm" style="font-family: Georgia, serif">
 <T en="2-pizza rule: &quot;if you can't feed a team with two pizzas, it's too large&quot;, J. Bezos" es="Regla de 2 pizzas: &quot;si no puedes dar de comer a tu equipo con 2 pizzas, es demasiado grande&quot;, J. Bezos" />
 </div>
@@ -745,9 +745,9 @@ layout: section
 
 <div class="ploss">
   <div class="people">
-    <div><img src="/images/04/person-purple.png"> →</div>
-    <div><img src="/images/04/person-brown.png"> →</div>
-    <div><img src="/images/04/person-white.png"> →</div>
+    <div><img src="/images/person-purple.png"> →</div>
+    <div><img src="/images/person-2.png"> →</div>
+    <div><img src="/images/person-3.png"> →</div>
   </div>
   <div class="pot"><T en="Group potential" es="Potencial del grupo" /></div>
   <div class="outs">
@@ -756,7 +756,7 @@ layout: section
   </div>
 </div>
 
-<img src="/images/04/brooks.jpg" class="absolute right-16 bottom-16 h-24">
+<img src="/images/brooks.jpg" class="absolute right-16 bottom-16 h-24">
 <div class="absolute right-8 bottom-6 w-96 px-2 border border-gray-700 bg-gray-100 text-xs" style="font-family: Georgia, serif">
 <T en="Brooks's law: Adding manpower to a late software project makes it later" es="Ley de Brooks: añadir más personas a un proyecto que va retrasado hace que se retrase todavía más" />
 </div>
@@ -792,7 +792,7 @@ layout: section
 
 </Es>
 
-<img src="/images/04/diffusion.jpg" class="absolute right-12 bottom-10 h-44 border-2 border-black">
+<img src="/images/diffusion.jpg" class="absolute right-12 bottom-10 h-44 border-2 border-black">
 
 ---
 
@@ -812,7 +812,7 @@ layout: section
 </Es>
 
 <div class="absolute right-12 bottom-8 text-xs text-right">
-  <img src="/images/04/emperor.jpg" class="h-40 ml-auto">
+  <img src="/images/emperor.jpg" class="h-40 ml-auto">
   <T en="Emperor's new clothes fable" es="Fábula del nuevo traje del Emperador" /><br>
   <a href="http://fablesfairytalesandsocialjustice.weebly.com/the-emperors-new-clothes.html">fablesfairytalesandsocialjustice.weebly.com</a>
 </div>
@@ -854,7 +854,7 @@ layout: section
 
 </Es>
 
-<img src="/images/04/groupthink.jpg" class="absolute right-12 bottom-14 h-40 shadow">
+<img src="/images/groupthink.jpg" class="absolute right-12 bottom-14 h-40 shadow">
 
 ---
 
@@ -879,7 +879,7 @@ layout: section
 
 </Es>
 
-<img src="/images/04/diverse-skills.jpg" class="absolute right-12 bottom-10 h-48">
+<img src="/images/diverse-skills.jpg" class="absolute right-12 bottom-10 h-48">
 
 ---
 
@@ -900,7 +900,7 @@ layout: section
 
 </Es>
 
-<img src="/images/04/checklist.jpg" class="absolute right-16 bottom-24 h-36">
+<img src="/images/checklist.jpg" class="absolute right-16 bottom-24 h-36">
 <div class="absolute left-12 right-12 bottom-6 px-2 border border-gray-700 bg-gray-100 text-sm" style="font-family: Georgia, serif">
 <T en="Hawthorne effect" es="Efecto Hawthorne" />: <i><T en="If people know they are being observed their behaviour changes and will generally do the right thing" es="Si la gente sabe que está siendo observada, cambia su comportamiento para hacer las cosas adecuadas" /></i>
 </div>
@@ -912,10 +912,10 @@ layout: section
 # <T en="Stakeholders" es="Stakeholders (personas interesadas)" />
 
 <div class="flex justify-center -space-x-6 mt-6">
-  <img src="/images/04/person-purple.png" class="h-20">
-  <img src="/images/04/person-blue.png" class="h-20">
-  <img src="/images/04/person-orange.png" class="h-20">
-  <img src="/images/04/person-brown.png" class="h-20">
+  <img src="/images/person-purple.png" class="h-20">
+  <img src="/images/person-blue.png" class="h-20">
+  <img src="/images/person-orange.png" class="h-20">
+  <img src="/images/person-2.png" class="h-20">
 </div>
 
 ---
@@ -948,10 +948,10 @@ layout: section
 </Es>
 
 <div class="absolute right-16 top-24 flex -space-x-5">
-  <img src="/images/04/person-purple.png" class="h-16">
-  <img src="/images/04/person-blue.png" class="h-16">
-  <img src="/images/04/person-orange.png" class="h-16">
-  <img src="/images/04/person-brown.png" class="h-16">
+  <img src="/images/person-purple.png" class="h-16">
+  <img src="/images/person-blue.png" class="h-16">
+  <img src="/images/person-orange.png" class="h-16">
+  <img src="/images/person-2.png" class="h-16">
 </div>
 <div class="absolute right-10 bottom-6 w-96 px-2 py-1 border border-gray-700 text-sm" style="background: #fdd9c8">
 <T en="Stakeholders (explicitly or implicitly) drive the whole shape and direction of the architecture to serve their needs" es="Los stakeholders dirigen (explícita o implícitamente) la forma y dirección de la arquitectura para que sirva a sus necesidades" />
@@ -987,8 +987,8 @@ layout: section
 
 </div>
 <div>
-  <En><img src="/images/04/stakeholders-poster-en.jpg" class="h-72 mx-auto"></En>
-  <Es><img src="/images/04/stakeholders-poster-es.jpg" class="h-72 mx-auto"></Es>
+  <En><img src="/images/stakeholders-poster-en.jpg" class="h-72 mx-auto"></En>
+  <Es><img src="/images/stakeholders-poster-es.jpg" class="h-72 mx-auto"></Es>
 </div>
 </div>
 
@@ -1143,15 +1143,15 @@ layout: section
   <span style="left: 140px; top: 168px"><T en="requests services" es="piden servicios" /></span>
   <span style="left: 150px; top: 222px"><T en="pays" es="paga" /></span>
   <!-- nodes -->
-  <div class="node" style="left: 20px; top: 70px"><img src="/images/04/person-purple.png"><T en="Citizens" es="Ciudadanos" /></div>
-  <div class="node" style="left: 160px; top: 0px"><img src="/images/04/city-council.png"><T en="City council" es="Ayuntamiento" /></div>
-  <div class="node" style="left: 320px; top: 0px"><img src="/images/04/building.png"><T en="Office of management" es="Oficina de gestión" /></div>
-  <div class="node" style="left: 470px; top: 90px"><img src="/images/04/person-orange-2.png"><T en="Local businesses" es="Negocios locales" /></div>
-  <div class="node" style="left: 175px; top: 105px"><img src="/images/04/person-blue.png"><T en="Mayor" es="Alcalde" /></div>
-  <div class="node" style="left: 20px; top: 195px"><img src="/images/04/developer.png"><T en="Developers" es="Desarrolladores" /></div>
-  <div class="node" style="left: 225px; top: 200px"><img src="/images/04/developer-2.png"><T en="City departments" es="Departamentos de la ciudad" /></div>
-  <div class="node" style="left: 320px; top: 200px"><img src="/images/04/person-badge.png"><T en="Official Gazette" es="Boletín oficial" /></div>
-  <div class="node" style="left: 475px; top: 200px"><img src="/images/04/person-orange-3.png"><T en="Contract lawyer" es="Abogado de contratos" /></div>
+  <div class="node" style="left: 20px; top: 70px"><img src="/images/person-purple.png"><T en="Citizens" es="Ciudadanos" /></div>
+  <div class="node" style="left: 160px; top: 0px"><img src="/images/city-council.png"><T en="City council" es="Ayuntamiento" /></div>
+  <div class="node" style="left: 320px; top: 0px"><img src="/images/building.png"><T en="Office of management" es="Oficina de gestión" /></div>
+  <div class="node" style="left: 470px; top: 90px"><img src="/images/person-4.png"><T en="Local businesses" es="Negocios locales" /></div>
+  <div class="node" style="left: 175px; top: 105px"><img src="/images/person-blue.png"><T en="Mayor" es="Alcalde" /></div>
+  <div class="node" style="left: 20px; top: 195px"><img src="/images/developer.png"><T en="Developers" es="Desarrolladores" /></div>
+  <div class="node" style="left: 225px; top: 200px"><img src="/images/developer-2.png"><T en="City departments" es="Departamentos de la ciudad" /></div>
+  <div class="node" style="left: 320px; top: 200px"><img src="/images/architect.png"><T en="Official Gazette" es="Boletín oficial" /></div>
+  <div class="node" style="left: 475px; top: 200px"><img src="/images/person-orange-3.png"><T en="Contract lawyer" es="Abogado de contratos" /></div>
 </div>
 
 <p class="text-xs text-right absolute right-8 bottom-4">(*) <T en="Source" es="Fuente" />: <i>Design it!</i>, M. Keeling</p>

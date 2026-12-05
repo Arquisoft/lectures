@@ -299,7 +299,7 @@ layout: section
 
 </Es>
 
-<img src="/images/06/analysis-paralysis.jpg" class="absolute right-12 bottom-10 h-44" />
+<img src="/images/analysis-paralysis.jpg" class="absolute right-12 bottom-10 h-44" />
 
 ---
 
@@ -328,7 +328,7 @@ layout: section
 
 </Es>
 
-<img src="/images/06/groundhog-day.jpg" class="absolute right-12 bottom-10 h-40" />
+<img src="/images/groundhog-day.jpg" class="absolute right-12 bottom-10 h-40" />
 
 ---
 
@@ -511,7 +511,7 @@ $$
 
 </div>
 
-<img src="/images/06/risks.jpg" class="absolute right-12 top-24 h-44" />
+<img src="/images/risks.jpg" class="absolute right-12 top-24 h-44" />
 
 ---
 
@@ -615,7 +615,7 @@ $$
 
 </div>
 
-<img src="/images/06/unknowns.jpg" class="absolute right-12 top-24 h-44" />
+<img src="/images/unknowns.jpg" class="absolute right-12 top-24 h-44" />
 
 ---
 
@@ -642,7 +642,7 @@ $$
 
 </Es>
 
-<img src="/images/06/problems.jpg" class="absolute right-12 bottom-10 h-44" />
+<img src="/images/problems.jpg" class="absolute right-12 bottom-10 h-44" />
 
 ---
 
@@ -668,7 +668,7 @@ $$
 
 </Es>
 
-<img src="/images/06/technical-debt.jpg" class="absolute right-12 bottom-10 h-36" />
+<img src="/images/technical-debt.jpg" class="absolute right-12 bottom-10 h-36" />
 
 ---
 
@@ -701,7 +701,7 @@ $$
 
 </Es>
 
-<img src="/images/06/technical-debt.jpg" class="absolute right-12 top-28 h-44" />
+<img src="/images/technical-debt.jpg" class="absolute right-12 top-28 h-44" />
 
 ---
 
@@ -726,7 +726,7 @@ $$
 
 </Es>
 
-<img src="/images/06/gaps.jpg" class="absolute right-12 bottom-10 h-44" />
+<img src="/images/gaps.jpg" class="absolute right-12 bottom-10 h-44" />
 
 ---
 
@@ -754,7 +754,7 @@ $$
 
 </div>
 
-<img src="/images/06/erosion.jpg" class="absolute right-12 bottom-10 h-40" />
+<img src="/images/erosion.jpg" class="absolute right-12 bottom-10 h-40" />
 
 ---
 
@@ -780,7 +780,7 @@ $$
   <div class="drv"><T en="New business/context drivers" es="Nuevos aspectos negocio/contexto" /></div><div class="arr">→</div><div class="dec"><T en="Is the decision still valid?" es="¿Sigue siendo válida la decisión?" /></div>
 </div>
 
-<img src="/images/06/contextual-drift.jpg" class="absolute right-12 bottom-10 h-44" />
+<img src="/images/contextual-drift.jpg" class="absolute right-12 bottom-10 h-44" />
 
 <style>
 .drift { display: grid; grid-template-columns: 9rem 2rem 8rem; gap: 0.7rem 0; align-items: center; margin: 2rem 0 0 6rem; font-family: Georgia, serif; font-size: 0.7rem; text-align: center; }
@@ -826,7 +826,7 @@ layout: section
 
 </Es>
 
-<img src="/images/06/evaluation.jpg" class="absolute right-12 bottom-10 h-48" />
+<img src="/images/evaluation.jpg" class="absolute right-12 bottom-10 h-48" />
 
 ---
 

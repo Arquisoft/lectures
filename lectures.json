@@ -1,15 +1,15 @@
 [
-  { "id": "01", "file": "slides01.md", "en": "Presentation", "es": "Presentacion" },
-  { "id": "02", "file": "slides02.md", "en": "Definitions", "es": "Definiciones" },
-  { "id": "03", "file": "slides03.md", "en": "Documentation", "es": "Documentacion" },
-  { "id": "04", "file": "slides04.md", "en": "Rol_SoftwareArchitect", "es": "RolArquitectoSoftware" },
-  { "id": "05", "file": "slides05.md", "en": "QualityAttributes", "es": "AtributosCalidad" },
-  { "id": "06", "file": "slides06.md", "en": "AchievingSoftwareArchitecture", "es": "AlcanzandoArquitecturaSoftware" },
-  { "id": "07", "file": "slides07.md", "en": "ArchitectureTechniques", "es": "TecnicasArquitectura" },
-  { "id": "08", "file": "slides08.md", "en": "Construction", "es": "Construccion" },
-  { "id": "09", "file": "slides09.md", "en": "Modularity", "es": "Modularidad" },
-  { "id": "10", "file": "slides10.md", "en": "Monolithic", "es": "Monolitico" },
-  { "id": "11", "file": "slides11.md", "en": "DistributedBigDataSystems", "es": "DistribuidosBigData" },
-  { "id": "12", "file": "slides12.md", "en": "Allocation", "es": "Disposicion" },
-  { "id": "13", "file": "slides13.md", "en": "Business", "es": "EntornoEmpresarial" }
+  { "id": "01", "file": "TE01_Presentation.md", "en": "Presentation", "es": "Presentacion" },
+  { "id": "02", "file": "TE02_Definitions.md", "en": "Definitions", "es": "Definiciones" },
+  { "id": "03", "file": "TE03_Documentation.md", "en": "Documentation", "es": "Documentacion" },
+  { "id": "04", "file": "TE04_Rol_SoftwareArchitect.md", "en": "Rol_SoftwareArchitect", "es": "RolArquitectoSoftware" },
+  { "id": "05", "file": "TE05_QualityAttributes.md", "en": "QualityAttributes", "es": "AtributosCalidad" },
+  { "id": "06", "file": "TE06_AchievingSoftwareArchitecture.md", "en": "AchievingSoftwareArchitecture", "es": "AlcanzandoArquitecturaSoftware" },
+  { "id": "07", "file": "TE07_ArchitectureTechniques.md", "en": "ArchitectureTechniques", "es": "TecnicasArquitectura" },
+  { "id": "08", "file": "TE08_Construction.md", "en": "Construction", "es": "Construccion" },
+  { "id": "09", "file": "TE09_Modularity.md", "en": "Modularity", "es": "Modularidad" },
+  { "id": "10", "file": "TE10_Monolithic.md", "en": "Monolithic", "es": "Monolitico" },
+  { "id": "11", "file": "TE11_DistributedBigDataSystems.md", "en": "DistributedBigDataSystems", "es": "DistribuidosBigData" },
+  { "id": "12", "file": "TE12_Allocation.md", "en": "Allocation", "es": "Disposicion" },
+  { "id": "13", "file": "TE13_Business.md", "en": "Business", "es": "EntornoEmpresarial" }
 ]

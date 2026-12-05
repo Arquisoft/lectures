@@ -68,7 +68,7 @@ authors:
 
 ---
 layout: image-right
-image: /images/02/parthenon.jpg
+image: /images/parthenon.jpg
 backgroundSize: contain
 ---
 
@@ -236,7 +236,7 @@ backgroundSize: contain
 
 </Es>
 
-<img src="/images/02/building-plans.jpg" class="h-28 mx-auto mt-3 border shadow">
+<img src="/images/building-plans.jpg" class="h-28 mx-auto mt-3 border shadow">
 
 </div>
 <div class="pl-6">
@@ -262,7 +262,7 @@ backgroundSize: contain
 
 </Es>
 
-<img src="/images/02/deployment-diagram.png" class="h-28 mx-auto mt-3 border shadow">
+<img src="/images/deployment-diagram.png" class="h-28 mx-auto mt-3 border shadow">
 
 </div>
 </div>
@@ -281,9 +281,9 @@ backgroundSize: contain
 
 </div>
 <div class="relative h-80">
-  <img src="/images/02/bridge.jpg" class="absolute top-0 right-0 h-44">
-  <img src="/images/02/car.jpg" class="absolute bottom-0 left-0 h-32">
-  <img src="/images/02/airplane.jpg" class="absolute bottom-2 right-8 h-36 border-2 border-black shadow-lg">
+  <img src="/images/bridge.jpg" class="absolute top-0 right-0 h-44">
+  <img src="/images/car.jpg" class="absolute bottom-0 left-0 h-32">
+  <img src="/images/airplane.jpg" class="absolute bottom-2 right-8 h-36 border-2 border-black shadow-lg">
 </div>
 </div>
 
@@ -454,7 +454,7 @@ backgroundSize: contain
 </Es>
 
 </div>
-<img src="/images/02/scales.jpg" class="w-full">
+<img src="/images/scales.jpg" class="w-full">
 </div>
 
 <p class="text-xs text-right mt-2">(*) <i>Fundamentals of Software Architecture</i>, M. Richards, N. Ford</p>
@@ -475,16 +475,16 @@ backgroundSize: contain
     <div class="caption"><T en="Architecture drivers (inputs)" es="Entradas" /></div>
   </div>
   <div class="activity">
-    <img src="/images/02/architect.png" class="h-20 mx-auto">
+    <img src="/images/architect.png" class="h-20 mx-auto">
     <div class="caption"><T en="Architect" es="Arquitecto" /></div>
     <div class="arrow"><T en="Design activity" es="Actividad de diseño" /></div>
   </div>
   <div class="domain solution">
     <div class="domain-title"><T en="Solution domain" es="Dominio de la solución" /></div>
     <div class="stack">
-      <img src="/images/02/bpmn-diagram.png">
-      <img src="/images/02/component-diagram.png">
-      <img src="/images/02/deployment-diagram.png">
+      <img src="/images/bpmn-diagram.png">
+      <img src="/images/component-diagram.png">
+      <img src="/images/deployment-diagram.png">
     </div>
     <div class="caption"><T en="Design of the architecture (output)" es="Diseño de la arquitectura (salida)" /></div>
   </div>
@@ -595,11 +595,11 @@ backgroundSize: contain
 <div class="grid grid-cols-2 gap-10 mt-6 text-center" style="font-family: Georgia, serif">
 <div>
   <T en="Use cases" es="Casos de uso" />
-  <img src="/images/02/use-cases.jpg" class="h-44 mx-auto mt-2 border shadow">
+  <img src="/images/use-cases.jpg" class="h-44 mx-auto mt-2 border shadow">
 </div>
 <div>
   <T en="User stories" es="Historias de usuario" />
-  <img src="/images/02/user-story.jpg" class="h-44 mx-auto mt-2">
+  <img src="/images/user-story.jpg" class="h-44 mx-auto mt-2">
 </div>
 </div>
 
@@ -747,12 +747,12 @@ backgroundSize: contain
     <Es>Eficiente en terrenos familiares<br>Resultado predecible<br>No siempre es lo mejor<br>Técnicas de calidad contrastada</Es>
   </div>
   <div class="axis" />
-  <img src="/images/02/creative-building.jpg" class="photo">
+  <img src="/images/creative-building.jpg" class="photo">
   <div class="text-center text-xs">
-    <img src="/images/02/architect.png" class="h-20 mx-auto">
+    <img src="/images/architect.png" class="h-20 mx-auto">
     <T en="Architect" es="Arquitecto" />
   </div>
-  <img src="/images/02/traditional-houses.jpg" class="photo">
+  <img src="/images/traditional-houses.jpg" class="photo">
 </div>
 
 <style>
@@ -804,7 +804,7 @@ backgroundSize: contain
 </Es>
 
 </div>
-<img src="/images/02/house-novel.jpg" class="h-28">
+<img src="/images/house-novel.jpg" class="h-28">
 <div>
 
 <En>
@@ -823,7 +823,7 @@ backgroundSize: contain
 </Es>
 
 </div>
-<img src="/images/02/house-mature.jpg" class="h-28">
+<img src="/images/house-mature.jpg" class="h-28">
 <div>
 
 <En>
@@ -842,7 +842,7 @@ backgroundSize: contain
 </Es>
 
 </div>
-<img src="/images/02/house-brownfield.jpg" class="h-28">
+<img src="/images/house-brownfield.jpg" class="h-28">
 </div>
 
 ---
@@ -873,9 +873,9 @@ backgroundSize: contain
 </Es>
 
 <div class="flex justify-around items-end mt-4">
-  <img src="/images/02/ruins.png" class="h-24">
-  <div class="text-center text-xs"><img src="/images/02/architect.png" class="h-20 mx-auto"><T en="Architect" es="Arquitecto" /></div>
-  <img src="/images/02/city.png" class="h-28">
+  <img src="/images/ruins.png" class="h-24">
+  <div class="text-center text-xs"><img src="/images/architect.png" class="h-20 mx-auto"><T en="Architect" es="Arquitecto" /></div>
+  <img src="/images/city.png" class="h-28">
 </div>
 
 ---
@@ -886,7 +886,7 @@ backgroundSize: contain
 <div class="role">
   <div class="actor" style="grid-area: stake">
     <div class="flex justify-center -space-x-4">
-      <img src="/images/02/person-1.png"><img src="/images/02/person-2.png"><img src="/images/02/person-3.png"><img src="/images/02/person-4.png">
+      <img src="/images/person-1.png"><img src="/images/person-2.png"><img src="/images/person-3.png"><img src="/images/person-4.png">
     </div>
     <T en="Stakeholders" es="Stakeholders" />
   </div>
@@ -900,14 +900,14 @@ backgroundSize: contain
   </div>
   <div class="arrow-r" style="grid-area: a2" />
   <div class="actor" style="grid-area: arch">
-    <img src="/images/02/architect.png" class="h-20 mx-auto">
+    <img src="/images/architect.png" class="h-20 mx-auto">
     <T en="Software Architect" es="Arquitecto de software" />
   </div>
   <div class="arrow-r" style="grid-area: a3" />
   <div class="doc" style="grid-area: out"><T en="Architecture" es="Arquitectura" /></div>
 
   <div class="actor" style="grid-area: comm">
-    <img src="/images/02/person-graduate.png" class="h-16 mx-auto">
+    <img src="/images/person-graduate.png" class="h-16 mx-auto">
     <span class="box"><T en="Community Experience" es="Experiencia de la comunidad" /></span>
   </div>
   <div class="arrow-r" style="grid-area: a4" />

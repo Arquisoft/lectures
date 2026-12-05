@@ -37,7 +37,7 @@ authors:
 
 </Es>
 
-<img src="/images/09/building.jpg" class="absolute right-20 bottom-10 h-64 shadow" />
+<img src="/images/building-modularity.jpg" class="absolute right-20 bottom-10 h-64 shadow" />
 
 ---
 
@@ -93,7 +93,7 @@ authors:
 
 </Es>
 
-<img src="/images/09/ball-of-mud.jpg" class="absolute right-16 top-24 h-56" />
+<img src="/images/ball-of-mud.jpg" class="absolute right-16 top-24 h-56" />
 
 ---
 
@@ -125,7 +125,7 @@ authors:
 
 </Es>
 
-<img src="/images/09/ball-of-mud.jpg" class="absolute right-16 bottom-10 h-48" />
+<img src="/images/ball-of-mud.jpg" class="absolute right-16 bottom-10 h-48" />
 
 ---
 
@@ -258,8 +258,8 @@ authors:
 
 </Es>
 
-<En><img src="/images/09/decomposition-en.png" class="absolute left-10 right-10 bottom-8 mx-auto w-[52rem]" /></En>
-<Es><img src="/images/09/decomposition-es.png" class="absolute left-10 right-10 bottom-8 mx-auto w-[52rem]" /></Es>
+<En><img src="/images/decomposition-en.png" class="absolute left-10 right-10 bottom-8 mx-auto w-[52rem]" /></En>
+<Es><img src="/images/decomposition-es.png" class="absolute left-10 right-10 bottom-8 mx-auto w-[52rem]" /></Es>
 
 ---
 
@@ -363,7 +363,7 @@ authors:
 
 </Es>
 
-<div class="absolute right-20 bottom-10 text-center text-xs font-serif"><img src="/images/09/robert-martin.png" class="h-36 mx-auto" />Robert C. Martin</div>
+<div class="absolute right-20 bottom-10 text-center text-xs font-serif"><img src="/images/robert-martin.png" class="h-36 mx-auto" />Robert C. Martin</div>
 
 ---
 
@@ -387,14 +387,14 @@ authors:
 </Es>
 
 <div class="absolute left-24 right-24 bottom-14 flex items-center justify-between">
-  <img src="/images/09/swiss-knife.jpg" class="h-36" />
+  <img src="/images/swiss-knife.jpg" class="h-36" />
   <span class="text-xl font-serif">vs</span>
   <div class="flex items-end gap-3">
-    <img src="/images/09/screwdriver.jpg" class="h-20" />
-    <img src="/images/09/allen-key.jpg" class="h-16" />
-    <img src="/images/09/knife.png" class="h-16" />
-    <img src="/images/09/compass.jpg" class="h-16" />
-    <img src="/images/09/scissors.png" class="h-16" />
+    <img src="/images/screwdriver.jpg" class="h-20" />
+    <img src="/images/allen-key.jpg" class="h-16" />
+    <img src="/images/knife.png" class="h-16" />
+    <img src="/images/compass.jpg" class="h-16" />
+    <img src="/images/scissors-modularity.png" class="h-16" />
   </div>
 </div>
 
@@ -498,9 +498,9 @@ authors:
 
 </Es>
 
-<En><img src="/images/09/isp-en.png" class="absolute left-12 bottom-6 h-44" /></En>
-<Es><img src="/images/09/isp-es.png" class="absolute left-12 bottom-6 h-44" /></Es>
-<img src="/images/09/cables.png" class="absolute right-16 bottom-8 h-40" />
+<En><img src="/images/isp-en.png" class="absolute left-12 bottom-6 h-44" /></En>
+<Es><img src="/images/isp-es.png" class="absolute left-12 bottom-6 h-44" /></Es>
+<img src="/images/cables.png" class="absolute right-16 bottom-8 h-40" />
 
 ---
 
@@ -554,7 +554,7 @@ authors:
 
 </Es>
 
-<img src="/images/09/dont-call-us.jpg" class="absolute right-20 bottom-10 h-32" />
+<img src="/images/dont-call-us.jpg" class="absolute right-20 bottom-10 h-32" />
 
 ---
 
@@ -581,14 +581,14 @@ authors:
 
 </Es>
 
-<img src="/images/09/brick.jpg" class="absolute right-16 bottom-10 h-28" />
+<img src="/images/brick.jpg" class="absolute right-16 bottom-10 h-28" />
 
 ---
 
 # <T en="Cohesion metric LCOM" es="Métrica de cohesividad LCOM" />
 
-<En><img src="/images/09/lcom-en.png" class="mx-auto h-[25rem] -mt-4" /></En>
-<Es><img src="/images/09/lcom-es.png" class="mx-auto h-[25rem] -mt-4" /></Es>
+<En><img src="/images/lcom-en.png" class="mx-auto h-[25rem] -mt-4" /></En>
+<Es><img src="/images/lcom-es.png" class="mx-auto h-[25rem] -mt-4" /></Es>
 
 ---
 
@@ -598,7 +598,7 @@ authors:
 - CCP - Common Closure Principle
 - CRP - Common Reuse Principle
 
-<div class="absolute right-20 bottom-10 text-center text-xs font-serif"><img src="/images/09/robert-martin.png" class="h-36 mx-auto" />Robert C. Martin</div>
+<div class="absolute right-20 bottom-10 text-center text-xs font-serif"><img src="/images/robert-martin.png" class="h-36 mx-auto" />Robert C. Martin</div>
 
 ---
 
@@ -676,8 +676,8 @@ authors:
 </Es>
 
 <div class="flex gap-10 justify-center mt-4">
-  <En><img src="/images/09/crp-1-en.png" class="h-24" /><img src="/images/09/crp-2-en.png" class="h-28" /></En>
-  <Es><img src="/images/09/crp-1-es.png" class="h-24" /><img src="/images/09/crp-2-es.png" class="h-28" /></Es>
+  <En><img src="/images/crp-1-en.png" class="h-24" /><img src="/images/crp-2-en.png" class="h-28" /></En>
+  <Es><img src="/images/crp-1-es.png" class="h-24" /><img src="/images/crp-2-es.png" class="h-28" /></Es>
 </div>
 
 <div class="absolute left-14 bottom-8 border border-black px-2 text-sm font-serif">
@@ -735,7 +735,7 @@ authors:
 
 </Es>
 
-<div class="absolute right-48 bottom-14 flex items-end gap-6"><img src="/images/09/wall.png" class="h-28" /><img src="/images/09/door.jpg" class="h-32" /></div>
+<div class="absolute right-48 bottom-14 flex items-end gap-6"><img src="/images/wall.png" class="h-28" /><img src="/images/door.jpg" class="h-32" /></div>
 
 ---
 
@@ -745,7 +745,7 @@ authors:
 - SDP - Stable dependencies principle
 - SAP - Stable abstractions principle
 
-<div class="absolute right-20 top-16 text-center text-xs font-serif"><img src="/images/09/robert-martin.png" class="h-36 mx-auto" />Robert C. Martin</div>
+<div class="absolute right-20 top-16 text-center text-xs font-serif"><img src="/images/robert-martin.png" class="h-36 mx-auto" />Robert C. Martin</div>
 
 ---
 
@@ -797,16 +797,16 @@ authors:
 </Es>
 
 <div class="flex justify-around items-end mt-6 text-xs font-serif text-center">
-  <div><En><img src="/images/09/sdp-x-en.png" class="h-28" /></En><Es><img src="/images/09/sdp-x-es.png" class="h-28" /></Es><T en="Component X is stable" es="Componente X es estable" /><br><T en="Only depends on itself" es="Solo depende de sí mismo" /></div>
-  <div><En><img src="/images/09/sdp-y-en.png" class="h-28" /></En><Es><img src="/images/09/sdp-y-es.png" class="h-28" /></Es><T en="Component Y is less stable" es="Componente Y es menos estable" /><br><T en="It has at least 3 reasons to change" es="Tiene al menos 3 razones para cambiar" /></div>
+  <div><En><img src="/images/sdp-x-en.png" class="h-28" /></En><Es><img src="/images/sdp-x-es.png" class="h-28" /></Es><T en="Component X is stable" es="Componente X es estable" /><br><T en="Only depends on itself" es="Solo depende de sí mismo" /></div>
+  <div><En><img src="/images/sdp-y-en.png" class="h-28" /></En><Es><img src="/images/sdp-y-es.png" class="h-28" /></Es><T en="Component Y is less stable" es="Componente Y es menos estable" /><br><T en="It has at least 3 reasons to change" es="Tiene al menos 3 razones para cambiar" /></div>
 </div>
 
 ---
 
 # <T en="Stability metrics" es="Midiendo la estabilidad" />
 
-<En><img src="/images/09/stability-en.png" class="mx-auto h-[25rem] -mt-4" /></En>
-<Es><img src="/images/09/stability-es.png" class="mx-auto h-[25rem] -mt-4" /></Es>
+<En><img src="/images/stability-en.png" class="mx-auto h-[25rem] -mt-4" /></En>
+<Es><img src="/images/stability-es.png" class="mx-auto h-[25rem] -mt-4" /></Es>
 
 ---
 
@@ -827,8 +827,8 @@ authors:
 
 </Es>
 
-<En><img src="/images/09/sap-en.png" class="mx-auto h-56" /></En>
-<Es><img src="/images/09/sap-es.png" class="mx-auto h-56" /></Es>
+<En><img src="/images/sap-en.png" class="mx-auto h-56" /></En>
+<Es><img src="/images/sap-es.png" class="mx-auto h-56" /></Es>
 
 ---
 
@@ -856,7 +856,7 @@ authors:
 
 </Es>
 
-<img src="/images/09/stork.jpg" class="absolute right-24 bottom-16 h-32" />
+<img src="/images/stork.jpg" class="absolute right-24 bottom-16 h-32" />
 <div class="absolute right-12 bottom-8 text-xs"><T en="More info" es="Más información" />: <a href="https://connascence.io/">https://connascence.io/</a></div>
 
 ---
@@ -925,7 +925,7 @@ public class Client {
 </div>
 </div>
 
-<img src="/images/09/stork.jpg" class="absolute right-6 top-2 h-16" />
+<img src="/images/stork.jpg" class="absolute right-6 top-2 h-16" />
 
 ---
 
@@ -975,7 +975,7 @@ email.setSubject("Hello World");
 </div>
 </div>
 
-<img src="/images/09/stork.jpg" class="absolute right-6 top-2 h-16" />
+<img src="/images/stork.jpg" class="absolute right-6 top-2 h-16" />
 
 ---
 
@@ -1004,7 +1004,7 @@ email.setSubject("Hello World");
 
 </Es>
 
-<img src="/images/09/stork.jpg" class="absolute right-16 top-16 h-28" />
+<img src="/images/stork.jpg" class="absolute right-16 top-16 h-28" />
 
 ---
 
@@ -1025,7 +1025,7 @@ email.setSubject("Hello World");
   </tbody></table>
 </div>
 
-<img src="/images/09/stork.jpg" class="absolute right-16 top-16 h-28" />
+<img src="/images/stork.jpg" class="absolute right-16 top-16 h-28" />
 
 <style>
 .conn-types { display: flex; align-items: stretch; gap: 1rem; margin-left: 6rem; font-family: Georgia, serif; font-size: 0.75rem; }
@@ -1111,7 +1111,7 @@ email.setSubject("Hello World");
 
 </div>
 
-<div class="absolute right-16 top-24 text-center text-xs font-serif"><img src="/images/09/jon-postel.jpg" class="h-32 mx-auto" />Jon Postel</div>
+<div class="absolute right-16 top-24 text-center text-xs font-serif"><img src="/images/jon-postel.jpg" class="h-32 mx-auto" />Jon Postel</div>
 <div class="absolute right-12 bottom-8 text-xs text-right"><a href="https://en.wikipedia.org/wiki/Robustness_principle">https://en.wikipedia.org/wiki/Robustness_principle</a><br><a href="https://devopedia.org/postel-s-law">https://devopedia.org/postel-s-law</a></div>
 
 ---
@@ -1148,7 +1148,7 @@ email.setSubject("Hello World");
 
 </div>
 
-<img src="/images/09/demeter.jpg" class="absolute right-16 top-14 h-32" />
+<img src="/images/demeter.jpg" class="absolute right-16 top-14 h-32" />
 
 <div class="sticky-note text-sm font-serif" style="right: 2rem; bottom: 5rem; width: 15rem; transform: rotate(10deg)">
 <T en="The Law of Demeter improves loosely coupled modules. It is not always possible to follow" es="NOTA: solución de compromiso. No siempre es positivo adherirse a esta ley" />
@@ -1197,7 +1197,7 @@ class Product {
 
 </div>
 <div class="flex flex-col justify-end items-start gap-2">
-  <img src="/images/09/person.png" class="h-20" />
+  <img src="/images/stakeholder1.png" class="h-20" />
   <div class="border border-black bg-gray-100 px-2 text-sm font-serif"><T en="It does not contradict Demeter's Law because it acts on the same object" es="No contradice la Ley de Demeter porque actúa sobre el mismo objeto" /></div>
 </div>
 </div>
@@ -1368,8 +1368,8 @@ layout: section
 
 # <T en="Layers" es="Capas" />
 
-<En><img src="/images/09/layers-tiers-en.png" class="mx-auto h-[25rem] -mt-6" /></En>
-<Es><img src="/images/09/layers-tiers-es.png" class="mx-auto h-[25rem] -mt-6" /></Es>
+<En><img src="/images/layers-tiers-en.png" class="mx-auto h-[25rem] -mt-6" /></En>
+<Es><img src="/images/layers-tiers-es.png" class="mx-auto h-[25rem] -mt-6" /></Es>
 
 ---
 
@@ -1438,7 +1438,7 @@ layout: section
 
 - <T en="Example: Android" es="Ejemplo: Android" />
 
-<img src="/images/09/android.jpg" class="absolute right-16 top-16 h-[24rem]" />
+<img src="/images/android.jpg" class="absolute right-16 top-16 h-[24rem]" />
 
 ---
 
@@ -1685,8 +1685,8 @@ layout: section
 
 # <T en="Aspect Oriented" es="Orientación a aspectos" />
 
-<En><img src="/images/09/aop-traditional-en.png" class="mx-auto h-[25rem] -mt-4" /></En>
-<Es><img src="/images/09/aop-traditional-es.png" class="mx-auto h-[25rem] -mt-4" /></Es>
+<En><img src="/images/aop-traditional-en.png" class="mx-auto h-[25rem] -mt-4" /></En>
+<Es><img src="/images/aop-traditional-es.png" class="mx-auto h-[25rem] -mt-4" /></Es>
 
 ---
 
@@ -1694,8 +1694,8 @@ layout: section
 
 - <T en="Structure" es="Estructura" />
 
-<En><img src="/images/09/aop-structure-en.png" class="mx-auto h-72" /></En>
-<Es><img src="/images/09/aop-structure-es.png" class="mx-auto h-72" /></Es>
+<En><img src="/images/aop-structure-en.png" class="mx-auto h-72" /></En>
+<Es><img src="/images/aop-structure-es.png" class="mx-auto h-72" /></Es>
 
 ---
 
@@ -1728,15 +1728,15 @@ layout: section
 
 </div>
 
-<En><img src="/images/09/join-points-en.png" class="absolute right-16 top-20 h-80" /></En>
-<Es><img src="/images/09/join-points-es.png" class="absolute right-16 top-20 h-80" /></Es>
+<En><img src="/images/join-points-en.png" class="absolute right-16 top-20 h-80" /></En>
+<Es><img src="/images/join-points-es.png" class="absolute right-16 top-20 h-80" /></Es>
 
 ---
 
 # <T en="Aspect Oriented" es="Orientación a aspectos" />
 
-<En><img src="/images/09/aspectj-en.png" class="mx-auto h-[25rem] -mt-4" /></En>
-<Es><img src="/images/09/aspectj-es.png" class="mx-auto h-[25rem] -mt-4" /></Es>
+<En><img src="/images/aspectj-en.png" class="mx-auto h-[25rem] -mt-4" /></En>
+<Es><img src="/images/aspectj-es.png" class="mx-auto h-[25rem] -mt-4" /></Es>
 
 ---
 
@@ -1871,8 +1871,8 @@ Domain driven design · Estilo hexagonal · Modelos centrados en datos · Domain
 
 # <T en="Technical vs domain partitioning" es="Particionado técnico vs por dominio" />
 
-<En><img src="/images/09/partitioning-en.png" class="mx-auto h-[25rem] -mt-4" /></En>
-<Es><img src="/images/09/partitioning-es.png" class="mx-auto h-[25rem] -mt-4" /></Es>
+<En><img src="/images/partitioning-en.png" class="mx-auto h-[25rem] -mt-4" /></En>
+<Es><img src="/images/partitioning-es.png" class="mx-auto h-[25rem] -mt-4" /></Es>
 
 ---
 
@@ -2210,8 +2210,8 @@ Domain driven design · Estilo hexagonal · Modelos centrados en datos · Domain
 
 </Es>
 
-<En><img src="/images/09/ddd-spaces-en.png" class="absolute left-1/2 -translate-x-1/2 bottom-8 h-20" /></En>
-<Es><img src="/images/09/ddd-spaces-es.png" class="absolute left-1/2 -translate-x-1/2 bottom-8 h-20" /></Es>
+<En><img src="/images/ddd-spaces-en.png" class="absolute left-1/2 -translate-x-1/2 bottom-8 h-20" /></En>
+<Es><img src="/images/ddd-spaces-es.png" class="absolute left-1/2 -translate-x-1/2 bottom-8 h-20" /></Es>
 
 ---
 
@@ -2261,8 +2261,8 @@ Domain driven design · Estilo hexagonal · Modelos centrados en datos · Domain
 
 </Es>
 
-<En><img src="/images/09/hexagonal-en.png" class="absolute left-1/2 -translate-x-1/2 bottom-6 h-48" /></En>
-<Es><img src="/images/09/hexagonal-es.png" class="absolute left-1/2 -translate-x-1/2 bottom-6 h-48" /></Es>
+<En><img src="/images/hexagonal-en.png" class="absolute left-1/2 -translate-x-1/2 bottom-6 h-48" /></En>
+<Es><img src="/images/hexagonal-es.png" class="absolute left-1/2 -translate-x-1/2 bottom-6 h-48" /></Es>
 
 ---
 
@@ -2285,8 +2285,8 @@ Domain driven design · Estilo hexagonal · Modelos centrados en datos · Domain
 
 </Es>
 
-<En><img src="/images/09/hexagonal-example-en.png" class="absolute right-12 bottom-6 h-80" /></En>
-<Es><img src="/images/09/hexagonal-example-es.png" class="absolute right-12 bottom-6 h-80" /></Es>
+<En><img src="/images/hexagonal-example-en.png" class="absolute right-12 bottom-6 h-80" /></En>
+<Es><img src="/images/hexagonal-example-es.png" class="absolute right-12 bottom-6 h-80" /></Es>
 
 ---
 
@@ -2381,8 +2381,8 @@ Domain driven design · Estilo hexagonal · Modelos centrados en datos · Domain
 
 # <T en="Clean architecture" es="Arquitectura limpia" />
 
-<En><img src="/images/09/clean-architecture-en.png" class="mx-auto h-[24rem] -mt-2" /></En>
-<Es><img src="/images/09/clean-architecture-es.png" class="mx-auto h-[24rem] -mt-2" /></Es>
+<En><img src="/images/clean-architecture-en.png" class="mx-auto h-[24rem] -mt-2" /></En>
+<Es><img src="/images/clean-architecture-es.png" class="mx-auto h-[24rem] -mt-2" /></Es>
 
 ---
 
@@ -2444,7 +2444,7 @@ Domain driven design · Estilo hexagonal · Modelos centrados en datos · Domain
 
 </Es>
 
-<img src="/images/09/naked-objects.png" class="absolute right-12 bottom-8 h-56" />
+<img src="/images/naked-objects.png" class="absolute right-12 bottom-8 h-56" />
 
 ---
 

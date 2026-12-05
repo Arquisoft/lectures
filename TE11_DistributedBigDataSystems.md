@@ -90,8 +90,8 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
 
 </Es>
 
-<En><img src="/images/11/s004-004-0-en.png" class="absolute mix-blend-multiply" style="left: 82.6%; top: 37.0%; width: 12.3%" /></En>
-<Es><img src="/images/11/s004-004-0-es.png" class="absolute mix-blend-multiply" style="left: 69.6%; top: 45.4%; width: 12.3%" /></Es>
+<En><img src="/images/file-transfer-en.png" class="absolute mix-blend-multiply" style="left: 82.6%; top: 37.0%; width: 12.3%" /></En>
+<Es><img src="/images/file-transfer-es.png" class="absolute mix-blend-multiply" style="left: 69.6%; top: 45.4%; width: 12.3%" /></Es>
 
 ---
 
@@ -124,8 +124,8 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
 
 </Es>
 
-<En><img src="/images/11/s005-005-0-en.png" class="absolute mix-blend-multiply" style="left: 48.9%; top: 15.0%; width: 51.0%" /></En>
-<Es><img src="/images/11/s005-005-0-es.png" class="absolute mix-blend-multiply" style="left: 48.9%; top: 15.0%; width: 51.0%" /></Es>
+<En><img src="/images/file-transfer-2-en.png" class="absolute mix-blend-multiply" style="left: 48.9%; top: 15.0%; width: 51.0%" /></En>
+<Es><img src="/images/file-transfer-2-es.png" class="absolute mix-blend-multiply" style="left: 48.9%; top: 15.0%; width: 51.0%" /></Es>
 
 ---
 
@@ -154,9 +154,9 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
 
 </Es>
 
-<En><img src="/images/11/s006-006-0-en.png" class="absolute mix-blend-multiply" style="left: 58.4%; top: 49.5%; width: 38.2%" /></En>
-<Es><img src="/images/11/s006-006-0-es.png" class="absolute mix-blend-multiply" style="left: 55.4%; top: 33.8%; width: 38.2%" /></Es>
-<img src="/images/11/sx-007-0.png" class="absolute mix-blend-multiply" style="left: 59.6%; top: 15.0%; width: 38.2%" />
+<En><img src="/images/shared-database-en.png" class="absolute mix-blend-multiply" style="left: 58.4%; top: 49.5%; width: 38.2%" /></En>
+<Es><img src="/images/shared-database-es.png" class="absolute mix-blend-multiply" style="left: 55.4%; top: 33.8%; width: 38.2%" /></Es>
+<img src="/images/shared-database-2.png" class="absolute mix-blend-multiply" style="left: 59.6%; top: 15.0%; width: 38.2%" />
 
 ---
 
@@ -192,8 +192,8 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
 
 </Es>
 
-<En><img src="/images/11/s006-006-0-en.png" class="absolute mix-blend-multiply" style="left: 58.4%; top: 49.5%; width: 38.2%" /></En>
-<Es><img src="/images/11/sx-007-0.png" class="absolute mix-blend-multiply" style="left: 59.6%; top: 15.0%; width: 38.2%" /></Es>
+<En><img src="/images/shared-database-en.png" class="absolute mix-blend-multiply" style="left: 58.4%; top: 49.5%; width: 38.2%" /></En>
+<Es><img src="/images/shared-database-2.png" class="absolute mix-blend-multiply" style="left: 59.6%; top: 15.0%; width: 38.2%" /></Es>
 
 ---
 
@@ -242,10 +242,10 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
 
 </Es>
 
-<En><img src="/images/11/s009-010-0-en.png" class="absolute mix-blend-multiply" style="left: 56.9%; top: 35.7%; width: 41.5%" /></En>
-<Es><img src="/images/11/s009-010-0-es.png" class="absolute mix-blend-multiply" style="left: 57.6%; top: 42.0%; width: 41.5%" /></Es>
-<En><img src="/images/11/s009-010-1-en.png" class="absolute mix-blend-multiply" style="left: 48.7%; top: 62.6%; width: 46.8%" /></En>
-<Es><img src="/images/11/s009-010-1-es.png" class="absolute mix-blend-multiply" style="left: 49.8%; top: 65.2%; width: 47.0%" /></Es>
+<En><img src="/images/remote-procedure-call-rpc-en.png" class="absolute mix-blend-multiply" style="left: 56.9%; top: 35.7%; width: 41.5%" /></En>
+<Es><img src="/images/remote-procedure-call-rpc-es.png" class="absolute mix-blend-multiply" style="left: 57.6%; top: 42.0%; width: 41.5%" /></Es>
+<En><img src="/images/remote-procedure-call-rpc-2-en.png" class="absolute mix-blend-multiply" style="left: 48.7%; top: 62.6%; width: 46.8%" /></En>
+<Es><img src="/images/remote-procedure-call-rpc-2-es.png" class="absolute mix-blend-multiply" style="left: 49.8%; top: 65.2%; width: 47.0%" /></Es>
 
 ---
 
@@ -272,8 +272,8 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
 
 </Es>
 
-<En><img src="/images/11/s010-011-0-en.png" class="absolute mix-blend-multiply" style="left: 56.3%; top: 42.0%; width: 41.4%" /></En>
-<Es><img src="/images/11/s010-011-0-es.png" class="absolute mix-blend-multiply" style="left: 54.4%; top: 50.5%; width: 41.5%" /></Es>
+<En><img src="/images/remote-procedure-call-rpc-3-en.png" class="absolute mix-blend-multiply" style="left: 56.3%; top: 42.0%; width: 41.4%" /></En>
+<Es><img src="/images/remote-procedure-call-rpc-3-es.png" class="absolute mix-blend-multiply" style="left: 54.4%; top: 50.5%; width: 41.5%" /></Es>
 
 ---
 
@@ -300,9 +300,9 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
 
 </Es>
 
-<En><img src="/images/11/s011-012-0-en.png" class="absolute mix-blend-multiply" style="left: 10.5%; top: 28.4%; width: 84.6%" /></En>
-<Es><img src="/images/11/s011-012-0-es.png" class="absolute mix-blend-multiply" style="left: 57.6%; top: 26.2%; width: 41.5%" /></Es>
-<Es><img src="/images/11/s011-012-1-es.png" class="absolute mix-blend-multiply" style="left: 17.1%; top: 47.4%; width: 26.6%" /></Es>
+<En><img src="/images/remote-procedure-call-rpc-4-en.png" class="absolute mix-blend-multiply" style="left: 10.5%; top: 28.4%; width: 84.6%" /></En>
+<Es><img src="/images/remote-procedure-call-rpc-4-es.png" class="absolute mix-blend-multiply" style="left: 57.6%; top: 26.2%; width: 41.5%" /></Es>
+<Es><img src="/images/remote-procedure-call-rpc-5-es.png" class="absolute mix-blend-multiply" style="left: 17.1%; top: 47.4%; width: 26.6%" /></Es>
 
 ---
 
@@ -371,8 +371,8 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
 
 </Es>
 
-<En><img src="/images/11/s014-014-0-en.png" class="absolute mix-blend-multiply" style="left: 57.9%; top: 50.6%; width: 39.1%" /></En>
-<Es><img src="/images/11/s014-014-0-es.png" class="absolute mix-blend-multiply" style="left: 55.6%; top: 48.5%; width: 39.1%" /></Es>
+<En><img src="/images/messaging-en.png" class="absolute mix-blend-multiply" style="left: 57.9%; top: 50.6%; width: 39.1%" /></En>
+<Es><img src="/images/messaging-es.png" class="absolute mix-blend-multiply" style="left: 55.6%; top: 48.5%; width: 39.1%" /></Es>
 
 ---
 
@@ -409,9 +409,9 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
 
 </Es>
 
-<En><img src="/images/11/s015-015-0-en.png" class="absolute mix-blend-multiply" style="left: 57.9%; top: 15.0%; width: 39.1%" /></En>
-<En><img src="/images/11/s015-015-1-en.png" class="absolute mix-blend-multiply" style="left: 50.1%; top: 37.8%; width: 38.5%" /></En>
-<Es><img src="/images/11/s015-015-0-es.png" class="absolute mix-blend-multiply" style="left: 46.1%; top: 22.3%; width: 39.1%" /></Es>
+<En><img src="/images/messaging-2-en.png" class="absolute mix-blend-multiply" style="left: 57.9%; top: 15.0%; width: 39.1%" /></En>
+<En><img src="/images/messaging-3-en.png" class="absolute mix-blend-multiply" style="left: 50.1%; top: 37.8%; width: 38.5%" /></En>
+<Es><img src="/images/messaging-2-es.png" class="absolute mix-blend-multiply" style="left: 46.1%; top: 22.3%; width: 39.1%" /></Es>
 
 ---
 layout: section
@@ -455,8 +455,8 @@ Hub & Spoke · Bus
 
 </Es>
 
-<En><img src="/images/11/s017-017-0-en.png" class="absolute mix-blend-multiply" style="left: 30.0%; top: 55.1%; width: 66.6%" /></En>
-<Es><img src="/images/11/s017-017-0-es.png" class="absolute mix-blend-multiply" style="left: 28.9%; top: 52.8%; width: 66.6%" /></Es>
+<En><img src="/images/hub-spoke-centralized-en.png" class="absolute mix-blend-multiply" style="left: 30.0%; top: 55.1%; width: 66.6%" /></En>
+<Es><img src="/images/hub-spoke-centralized-es.png" class="absolute mix-blend-multiply" style="left: 28.9%; top: 52.8%; width: 66.6%" /></Es>
 
 ---
 
@@ -479,8 +479,8 @@ Hub & Spoke · Bus
 
 </Es>
 
-<En><img src="/images/11/s018-018-0-en.png" class="absolute mix-blend-multiply" style="left: 39.5%; top: 36.9%; width: 57.2%" /></En>
-<Es><img src="/images/11/s018-018-0-es.png" class="absolute mix-blend-multiply" style="left: 39.5%; top: 46.7%; width: 57.2%" /></Es>
+<En><img src="/images/bus-2-en.png" class="absolute mix-blend-multiply" style="left: 39.5%; top: 36.9%; width: 57.2%" /></En>
+<Es><img src="/images/bus-2-es.png" class="absolute mix-blend-multiply" style="left: 39.5%; top: 46.7%; width: 57.2%" /></Es>
 
 ---
 
@@ -551,8 +551,8 @@ Hub & Spoke · Bus
 
 </Es>
 
-<En><img src="/images/11/s021-021-0-en.png" class="absolute mix-blend-multiply" style="left: 34.5%; top: 37.4%; width: 58.9%" /></En>
-<Es><img src="/images/11/s021-021-0-es.png" class="absolute mix-blend-multiply" style="left: 18.9%; top: 36.3%; width: 59.0%" /></Es>
+<En><img src="/images/broker-en.png" class="absolute mix-blend-multiply" style="left: 34.5%; top: 37.4%; width: 58.9%" /></En>
+<Es><img src="/images/broker-es.png" class="absolute mix-blend-multiply" style="left: 18.9%; top: 36.3%; width: 59.0%" /></Es>
 
 ---
 
@@ -583,8 +583,8 @@ Hub & Spoke · Bus
 
 </Es>
 
-<En><img src="/images/11/s022-022-0-en.png" class="absolute mix-blend-multiply" style="left: 22.4%; top: 77.3%; width: 53.0%" /></En>
-<Es><img src="/images/11/s022-022-0-es.png" class="absolute mix-blend-multiply" style="left: 22.4%; top: 77.3%; width: 53.0%" /></Es>
+<En><img src="/images/broker-2-en.png" class="absolute mix-blend-multiply" style="left: 22.4%; top: 77.3%; width: 53.0%" /></En>
+<Es><img src="/images/broker-2-es.png" class="absolute mix-blend-multiply" style="left: 22.4%; top: 77.3%; width: 53.0%" /></Es>
 
 ---
 
@@ -627,8 +627,8 @@ Hub & Spoke · Bus
 
 </Es>
 
-<En><img src="/images/11/s023-023-0-en.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 40.0%" /></En>
-<Es><img src="/images/11/s023-023-0-es.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 47.5%" /></Es>
+<En><img src="/images/broker-3-en.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 40.0%" /></En>
+<Es><img src="/images/broker-3-es.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 47.5%" /></Es>
 
 ---
 
@@ -664,8 +664,8 @@ Hub & Spoke · Bus
 
 </Es>
 
-<En><img src="/images/11/s025-025-0-en.png" class="absolute mix-blend-multiply" style="left: 31.8%; top: 32.5%; width: 40.1%" /></En>
-<Es><img src="/images/11/s025-025-0-es.png" class="absolute mix-blend-multiply" style="left: 29.5%; top: 41.9%; width: 40.1%" /></Es>
+<En><img src="/images/peer-to-peer-en.png" class="absolute mix-blend-multiply" style="left: 31.8%; top: 32.5%; width: 40.1%" /></En>
+<Es><img src="/images/peer-to-peer-es.png" class="absolute mix-blend-multiply" style="left: 29.5%; top: 41.9%; width: 40.1%" /></Es>
 
 ---
 
@@ -724,8 +724,8 @@ Hub & Spoke · Bus
 
 </Es>
 
-<En><img src="/images/11/s027-027-0-en.png" class="absolute mix-blend-multiply" style="left: 50.2%; top: 20.1%; width: 48.7%" /></En>
-<Es><img src="/images/11/s027-027-0-es.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 50.2%" /></Es>
+<En><img src="/images/peer-to-peer-2-en.png" class="absolute mix-blend-multiply" style="left: 50.2%; top: 20.1%; width: 48.7%" /></En>
+<Es><img src="/images/peer-to-peer-2-es.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 50.2%" /></Es>
 
 ---
 
@@ -798,8 +798,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s030-030-0-en.png" class="absolute mix-blend-multiply" style="left: 21.8%; top: 46.3%; width: 53.0%" /></En>
-<Es><img src="/images/11/s030-030-0-es.png" class="absolute mix-blend-multiply" style="left: 21.9%; top: 46.3%; width: 52.9%" /></Es>
+<En><img src="/images/soa-en.png" class="absolute mix-blend-multiply" style="left: 21.8%; top: 46.3%; width: 53.0%" /></En>
+<Es><img src="/images/soa-es.png" class="absolute mix-blend-multiply" style="left: 21.9%; top: 46.3%; width: 52.9%" /></Es>
 
 ---
 
@@ -853,9 +853,9 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s032-032-0-en.png" class="absolute mix-blend-multiply" style="left: 17.0%; top: 14.2%; width: 69.2%" /></En>
-<Es><img src="/images/11/s032-032-0-es.png" class="absolute mix-blend-multiply" style="left: 16.8%; top: 15.3%; width: 69.2%" /></Es>
-<img src="/images/11/s032-032-1.png" class="absolute mix-blend-multiply" style="left: 66.6%; top: 97.0%; width: 21.7%" />
+<En><img src="/images/soa-2-en.png" class="absolute mix-blend-multiply" style="left: 17.0%; top: 14.2%; width: 69.2%" /></En>
+<Es><img src="/images/soa-2-es.png" class="absolute mix-blend-multiply" style="left: 16.8%; top: 15.3%; width: 69.2%" /></Es>
+<img src="/images/soa-3.png" class="absolute mix-blend-multiply" style="left: 66.6%; top: 97.0%; width: 21.7%" />
 
 ---
 
@@ -900,8 +900,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s033-033-0-en.png" class="absolute mix-blend-multiply" style="left: 49.8%; top: 22.2%; width: 43.5%" /></En>
-<Es><img src="/images/11/s033-033-0-es.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 16.3%; width: 46.0%" /></Es>
+<En><img src="/images/soa-4-en.png" class="absolute mix-blend-multiply" style="left: 49.8%; top: 22.2%; width: 43.5%" /></En>
+<Es><img src="/images/soa-4-es.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 16.3%; width: 46.0%" /></Es>
 
 ---
 
@@ -958,22 +958,22 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s036-036-0-en.png" class="absolute mix-blend-multiply" style="left: 25.9%; top: 35.0%; width: 53.2%" /></En>
-<Es><img src="/images/11/s036-036-0-es.png" class="absolute mix-blend-multiply" style="left: 25.9%; top: 35.0%; width: 53.2%" /></Es>
+<En><img src="/images/ws-en.png" class="absolute mix-blend-multiply" style="left: 25.9%; top: 35.0%; width: 53.2%" /></En>
+<Es><img src="/images/ws-es.png" class="absolute mix-blend-multiply" style="left: 25.9%; top: 35.0%; width: 53.2%" /></Es>
 
 ---
 
 # 
 
-<En><img src="/images/11/s037-037-0-en.jpg" class="absolute mix-blend-multiply" style="left: 20.2%; top: 15.0%; width: 66.1%" /></En>
-<Es><img src="/images/11/s037-037-0-es.jpg" class="absolute mix-blend-multiply" style="left: 12.8%; top: 15.0%; width: 85.4%" /></Es>
+<En><img src="/images/distributedbigdatasystems-en.jpg" class="absolute mix-blend-multiply" style="left: 20.2%; top: 15.0%; width: 66.1%" /></En>
+<Es><img src="/images/distributedbigdatasystems-es.jpg" class="absolute mix-blend-multiply" style="left: 12.8%; top: 15.0%; width: 85.4%" /></Es>
 
 ---
 
 # WS-*
 
-<En><img src="/images/11/s038-038-0-en.png" class="absolute mix-blend-multiply" style="left: 20.0%; top: 24.4%; width: 58.8%" /></En>
-<Es><img src="/images/11/s038-038-0-es.png" class="absolute mix-blend-multiply" style="left: 20.4%; top: 15.0%; width: 59.0%" /></Es>
+<En><img src="/images/ws-2-en.png" class="absolute mix-blend-multiply" style="left: 20.0%; top: 24.4%; width: 58.8%" /></En>
+<Es><img src="/images/ws-2-es.png" class="absolute mix-blend-multiply" style="left: 20.4%; top: 15.0%; width: 59.0%" /></Es>
 
 ---
 
@@ -990,8 +990,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s039-039-0-en.jpg" class="absolute mix-blend-multiply" style="left: 16.8%; top: 24.4%; width: 66.4%" /></En>
-<Es><img src="/images/11/s039-039-0-es.jpg" class="absolute mix-blend-multiply" style="left: 19.5%; top: 18.0%; width: 65.0%" /></Es>
+<En><img src="/images/ws-3-en.jpg" class="absolute mix-blend-multiply" style="left: 16.8%; top: 24.4%; width: 66.4%" /></En>
+<Es><img src="/images/ws-3-es.jpg" class="absolute mix-blend-multiply" style="left: 19.5%; top: 18.0%; width: 65.0%" /></Es>
 
 ---
 
@@ -1043,7 +1043,7 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<img src="/images/11/s041-041-0.png" class="absolute mix-blend-multiply" style="left: 20.8%; top: 36.4%; width: 58.3%" />
+<img src="/images/ws-4.png" class="absolute mix-blend-multiply" style="left: 20.8%; top: 36.4%; width: 58.3%" />
 
 ---
 
@@ -1060,10 +1060,10 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s042-042-0-en.png" class="absolute mix-blend-multiply" style="left: 24.3%; top: 24.4%; width: 60.3%" /></En>
-<Es><img src="/images/11/s042-042-0-es.png" class="absolute mix-blend-multiply" style="left: 24.3%; top: 24.4%; width: 60.3%" /></Es>
-<En><img src="/images/11/s042-042-1-en.png" class="absolute mix-blend-multiply" style="left: 14.2%; top: 55.5%; width: 9.9%" /></En>
-<Es><img src="/images/11/s042-042-1-es.png" class="absolute mix-blend-multiply" style="left: 14.2%; top: 55.5%; width: 9.9%" /></Es>
+<En><img src="/images/ws-5-en.png" class="absolute mix-blend-multiply" style="left: 24.3%; top: 24.4%; width: 60.3%" /></En>
+<Es><img src="/images/ws-5-es.png" class="absolute mix-blend-multiply" style="left: 24.3%; top: 24.4%; width: 60.3%" /></Es>
+<En><img src="/images/ws-6-en.png" class="absolute mix-blend-multiply" style="left: 14.2%; top: 55.5%; width: 9.9%" /></En>
+<Es><img src="/images/ws-6-es.png" class="absolute mix-blend-multiply" style="left: 14.2%; top: 55.5%; width: 9.9%" /></Es>
 
 ---
 
@@ -1102,8 +1102,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s043-043-0-en.png" class="absolute mix-blend-multiply" style="left: 4.1%; top: 21.8%; width: 45.8%" /></En>
-<Es><img src="/images/11/s043-043-0-es.png" class="absolute mix-blend-multiply" style="left: 48.8%; top: 21.8%; width: 47.6%" /></Es>
+<En><img src="/images/ws-7-en.png" class="absolute mix-blend-multiply" style="left: 4.1%; top: 21.8%; width: 45.8%" /></En>
+<Es><img src="/images/ws-7-es.png" class="absolute mix-blend-multiply" style="left: 48.8%; top: 21.8%; width: 47.6%" /></Es>
 
 ---
 
@@ -1149,7 +1149,7 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<img src="/images/11/s045-045-0.jpg" class="absolute mix-blend-multiply" style="left: 60.0%; top: 55.2%; width: 18.5%" />
+<img src="/images/rest.jpg" class="absolute mix-blend-multiply" style="left: 60.0%; top: 55.2%; width: 18.5%" />
 
 ---
 
@@ -1168,8 +1168,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s046-046-0-en.png" class="absolute mix-blend-multiply" style="left: 18.9%; top: 32.9%; width: 53.0%" /></En>
-<Es><img src="/images/11/s046-046-0-es.png" class="absolute mix-blend-multiply" style="left: 22.4%; top: 46.3%; width: 53.0%" /></Es>
+<En><img src="/images/rest-2-en.png" class="absolute mix-blend-multiply" style="left: 18.9%; top: 32.9%; width: 53.0%" /></En>
+<Es><img src="/images/rest-2-es.png" class="absolute mix-blend-multiply" style="left: 22.4%; top: 46.3%; width: 53.0%" /></Es>
 
 ---
 
@@ -1209,10 +1209,10 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 # <T en="REST uniform interface" es="REST" />
 
-<En><img src="/images/11/s048-049-0-en.png" class="absolute mix-blend-multiply" style="left: 5.5%; top: 23.7%; width: 76.7%" /></En>
-<En><img src="/images/11/s048-049-1-en.png" class="absolute mix-blend-multiply" style="left: 16.2%; top: 39.4%; width: 69.8%" /></En>
-<En><img src="/images/11/s048-049-2-en.png" class="absolute mix-blend-multiply" style="left: 16.1%; top: 81.1%; width: 69.1%" /></En>
-<Es><img src="/images/11/s048-049-0-es.png" class="absolute mix-blend-multiply" style="left: 4.6%; top: 21.2%; width: 87.2%" /></Es>
+<En><img src="/images/rest-uniform-interface-en.png" class="absolute mix-blend-multiply" style="left: 5.5%; top: 23.7%; width: 76.7%" /></En>
+<En><img src="/images/rest-uniform-interface-2-en.png" class="absolute mix-blend-multiply" style="left: 16.2%; top: 39.4%; width: 69.8%" /></En>
+<En><img src="/images/rest-uniform-interface-3-en.png" class="absolute mix-blend-multiply" style="left: 16.1%; top: 81.1%; width: 69.1%" /></En>
+<Es><img src="/images/rest-uniform-interface-es.png" class="absolute mix-blend-multiply" style="left: 4.6%; top: 21.2%; width: 87.2%" /></Es>
 
 ---
 
@@ -1237,8 +1237,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s049-050-0-en.png" class="absolute mix-blend-multiply" style="left: 22.5%; top: 58.3%; width: 50.8%" /></En>
-<Es><img src="/images/11/s049-050-0-es.png" class="absolute mix-blend-multiply" style="left: 20.7%; top: 54.9%; width: 50.5%" /></Es>
+<En><img src="/images/rest-3-en.png" class="absolute mix-blend-multiply" style="left: 22.5%; top: 58.3%; width: 50.8%" /></En>
+<Es><img src="/images/rest-3-es.png" class="absolute mix-blend-multiply" style="left: 20.7%; top: 54.9%; width: 50.5%" /></Es>
 
 ---
 
@@ -1283,8 +1283,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s050-051-0-en.png" class="absolute mix-blend-multiply" style="left: 50.5%; top: 23.5%; width: 44.6%" /></En>
-<Es><img src="/images/11/s050-051-0-es.png" class="absolute mix-blend-multiply" style="left: 48.8%; top: 21.8%; width: 44.5%" /></Es>
+<En><img src="/images/rest-4-en.png" class="absolute mix-blend-multiply" style="left: 50.5%; top: 23.5%; width: 44.6%" /></En>
+<Es><img src="/images/rest-4-es.png" class="absolute mix-blend-multiply" style="left: 48.8%; top: 21.8%; width: 44.5%" /></Es>
 
 ---
 
@@ -1324,8 +1324,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 # <T en="REST as a composed style" es="REST como estilo compuesto" />
 
-<En><img src="/images/11/s052-052-0-en.png" class="absolute mix-blend-multiply" style="left: 21.9%; top: 33.0%; width: 56.8%" /></En>
-<Es><img src="/images/11/s052-052-0-es.png" class="absolute mix-blend-multiply" style="left: 21.9%; top: 33.0%; width: 56.8%" /></Es>
+<En><img src="/images/rest-as-a-composed-style-en.png" class="absolute mix-blend-multiply" style="left: 21.9%; top: 33.0%; width: 56.8%" /></En>
+<Es><img src="/images/rest-as-a-composed-style-es.png" class="absolute mix-blend-multiply" style="left: 21.9%; top: 33.0%; width: 56.8%" /></Es>
 
 ---
 
@@ -1343,8 +1343,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s053-053-0-en.png" class="absolute mix-blend-multiply" style="left: 25.9%; top: 33.4%; width: 62.6%" /></En>
-<Es><img src="/images/11/s053-053-0-es.png" class="absolute mix-blend-multiply" style="left: 20.5%; top: 46.8%; width: 62.7%" /></Es>
+<En><img src="/images/service-based-architecture-en.png" class="absolute mix-blend-multiply" style="left: 25.9%; top: 33.4%; width: 62.6%" /></En>
+<Es><img src="/images/service-based-architecture-es.png" class="absolute mix-blend-multiply" style="left: 20.5%; top: 46.8%; width: 62.7%" /></Es>
 
 ---
 
@@ -1369,8 +1369,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s054-054-0-en.jpg" class="absolute mix-blend-multiply" style="left: 55.7%; top: 50.6%; width: 41.2%" /></En>
-<Es><img src="/images/11/s054-054-0-es.jpg" class="absolute mix-blend-multiply" style="left: 48.8%; top: 47.5%; width: 44.4%" /></Es>
+<En><img src="/images/service-based-architecture-2-en.jpg" class="absolute mix-blend-multiply" style="left: 55.7%; top: 50.6%; width: 41.2%" /></En>
+<Es><img src="/images/service-based-architecture-2-es.jpg" class="absolute mix-blend-multiply" style="left: 48.8%; top: 47.5%; width: 44.4%" /></Es>
 
 ---
 
@@ -1395,8 +1395,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s055-055-0-en.jpg" class="absolute mix-blend-multiply" style="left: 55.2%; top: 55.8%; width: 41.1%" /></En>
-<Es><img src="/images/11/s055-055-0-es.jpg" class="absolute mix-blend-multiply" style="left: 54.0%; top: 55.8%; width: 44.4%" /></Es>
+<En><img src="/images/service-based-architecture-3-en.jpg" class="absolute mix-blend-multiply" style="left: 55.2%; top: 55.8%; width: 41.1%" /></En>
+<Es><img src="/images/service-based-architecture-3-es.jpg" class="absolute mix-blend-multiply" style="left: 54.0%; top: 55.8%; width: 44.4%" /></Es>
 
 ---
 
@@ -1437,8 +1437,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s056-056-0-en.jpg" class="absolute mix-blend-multiply" style="left: 46.1%; top: 17.2%; width: 50.8%" /></En>
-<Es><img src="/images/11/s056-056-0-es.jpg" class="absolute mix-blend-multiply" style="left: 46.1%; top: 17.2%; width: 45.6%" /></Es>
+<En><img src="/images/service-based-architecture-4-en.jpg" class="absolute mix-blend-multiply" style="left: 46.1%; top: 17.2%; width: 50.8%" /></En>
+<Es><img src="/images/service-based-architecture-4-es.jpg" class="absolute mix-blend-multiply" style="left: 46.1%; top: 17.2%; width: 45.6%" /></Es>
 
 ---
 
@@ -1464,10 +1464,10 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s057-057-0-en.png" class="absolute mix-blend-multiply" style="left: 55.8%; top: 45.8%; width: 34.2%" /></En>
-<Es><img src="/images/11/s057-057-0-es.jpg" class="absolute mix-blend-multiply" style="left: 69.4%; top: 26.7%; width: 27.3%" /></Es>
-<En><img src="/images/11/s057-057-1-en.png" class="absolute mix-blend-multiply" style="left: 48.2%; top: 89.8%; width: 49.3%" /></En>
-<Es><img src="/images/11/s057-057-1-es.png" class="absolute mix-blend-multiply" style="left: 39.1%; top: 95.1%; width: 49.3%" /></Es>
+<En><img src="/images/microservices-en.png" class="absolute mix-blend-multiply" style="left: 55.8%; top: 45.8%; width: 34.2%" /></En>
+<Es><img src="/images/microservices-es.jpg" class="absolute mix-blend-multiply" style="left: 69.4%; top: 26.7%; width: 27.3%" /></Es>
+<En><img src="/images/microservices-2-en.png" class="absolute mix-blend-multiply" style="left: 48.2%; top: 89.8%; width: 49.3%" /></En>
+<Es><img src="/images/microservices-2-es.png" class="absolute mix-blend-multiply" style="left: 39.1%; top: 95.1%; width: 49.3%" /></Es>
 
 ---
 
@@ -1484,8 +1484,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s058-058-0-en.png" class="absolute mix-blend-multiply" style="left: 28.6%; top: 15.0%; width: 60.7%" /></En>
-<Es><img src="/images/11/s058-058-0-es.png" class="absolute mix-blend-multiply" style="left: 20.9%; top: 27.5%; width: 60.7%" /></Es>
+<En><img src="/images/microservices-3-en.png" class="absolute mix-blend-multiply" style="left: 28.6%; top: 15.0%; width: 60.7%" /></En>
+<Es><img src="/images/microservices-3-es.png" class="absolute mix-blend-multiply" style="left: 20.9%; top: 27.5%; width: 60.7%" /></Es>
 
 ---
 
@@ -1508,8 +1508,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s059-059-0-en.png" class="absolute mix-blend-multiply" style="left: 62.3%; top: 48.0%; width: 34.1%" /></En>
-<Es><img src="/images/11/s059-059-0-es.png" class="absolute mix-blend-multiply" style="left: 58.8%; top: 48.9%; width: 38.1%" /></Es>
+<En><img src="/images/microservices-4-en.png" class="absolute mix-blend-multiply" style="left: 62.3%; top: 48.0%; width: 34.1%" /></En>
+<Es><img src="/images/microservices-4-es.png" class="absolute mix-blend-multiply" style="left: 58.8%; top: 48.9%; width: 38.1%" /></Es>
 
 ---
 
@@ -1538,8 +1538,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s060-060-0-en.png" class="absolute mix-blend-multiply" style="left: 62.3%; top: 13.0%; width: 34.1%" /></En>
-<Es><img src="/images/11/s060-060-0-es.png" class="absolute mix-blend-multiply" style="left: 60.6%; top: 48.0%; width: 38.1%" /></Es>
+<En><img src="/images/microservices-5-en.png" class="absolute mix-blend-multiply" style="left: 62.3%; top: 13.0%; width: 34.1%" /></En>
+<Es><img src="/images/microservices-5-es.png" class="absolute mix-blend-multiply" style="left: 60.6%; top: 48.0%; width: 38.1%" /></Es>
 
 ---
 
@@ -1587,8 +1587,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s062-062-0-en.png" class="absolute mix-blend-multiply" style="left: 43.5%; top: 42.1%; width: 49.9%" /></En>
-<Es><img src="/images/11/s062-062-0-es.png" class="absolute mix-blend-multiply" style="left: 44.6%; top: 45.0%; width: 50.6%" /></Es>
+<En><img src="/images/technology-heterogeneity-en.png" class="absolute mix-blend-multiply" style="left: 43.5%; top: 42.1%; width: 49.9%" /></En>
+<Es><img src="/images/technology-heterogeneity-es.png" class="absolute mix-blend-multiply" style="left: 44.6%; top: 45.0%; width: 50.6%" /></Es>
 
 ---
 
@@ -1607,7 +1607,7 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<img src="/images/11/s063-063-0.png" class="absolute mix-blend-multiply" style="left: 62.7%; top: 47.3%; width: 32.2%" />
+<img src="/images/resilience.png" class="absolute mix-blend-multiply" style="left: 62.7%; top: 47.3%; width: 32.2%" />
 
 ---
 
@@ -1634,15 +1634,15 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 # <T en="Scalability" es="Escalabilidad" />
 
-<En><img src="/images/11/s065-065-0-en.png" class="absolute mix-blend-multiply" style="left: 4.5%; top: 21.8%; width: 42.5%" /></En>
-<Es><img src="/images/11/s065-065-0-es.png" class="absolute mix-blend-multiply" style="left: 6.8%; top: 25.0%; width: 40.0%" /></Es>
-<En><img src="/images/11/s065-065-1-en.png" class="absolute mix-blend-multiply" style="left: 52.8%; top: 21.8%; width: 40.8%" /></En>
-<Es><img src="/images/11/s065-065-1-es.png" class="absolute mix-blend-multiply" style="left: 54.3%; top: 25.3%; width: 44.0%" /></Es>
-<En><img src="/images/11/s065-065-2-en.png" class="absolute mix-blend-multiply" style="left: 21.8%; top: 33.0%; width: 7.6%" /></En>
-<Es><img src="/images/11/s065-065-2-es.png" class="absolute mix-blend-multiply" style="left: 6.8%; top: 51.6%; width: 41.1%" /></Es>
-<En><img src="/images/11/s065-065-3-en.jpg" class="absolute mix-blend-multiply" style="left: 4.5%; top: 50.5%; width: 40.8%" /></En>
-<Es><img src="/images/11/s065-065-3-es.jpg" class="absolute mix-blend-multiply" style="left: 23.7%; top: 64.7%; width: 19.2%" /></Es>
-<img src="/images/11/s065-065-4.jpg" class="absolute mix-blend-multiply" style="left: 58.2%; top: 61.7%; width: 19.3%" />
+<En><img src="/images/scalability-en.png" class="absolute mix-blend-multiply" style="left: 4.5%; top: 21.8%; width: 42.5%" /></En>
+<Es><img src="/images/scalability-es.png" class="absolute mix-blend-multiply" style="left: 6.8%; top: 25.0%; width: 40.0%" /></Es>
+<En><img src="/images/scalability-2-en.png" class="absolute mix-blend-multiply" style="left: 52.8%; top: 21.8%; width: 40.8%" /></En>
+<Es><img src="/images/scalability-2-es.png" class="absolute mix-blend-multiply" style="left: 54.3%; top: 25.3%; width: 44.0%" /></Es>
+<En><img src="/images/scalability-3-en.png" class="absolute mix-blend-multiply" style="left: 21.8%; top: 33.0%; width: 7.6%" /></En>
+<Es><img src="/images/scalability-3-es.png" class="absolute mix-blend-multiply" style="left: 6.8%; top: 51.6%; width: 41.1%" /></Es>
+<En><img src="/images/scalability-4-en.jpg" class="absolute mix-blend-multiply" style="left: 4.5%; top: 50.5%; width: 40.8%" /></En>
+<Es><img src="/images/scalability-4-es.jpg" class="absolute mix-blend-multiply" style="left: 23.7%; top: 64.7%; width: 19.2%" /></Es>
+<img src="/images/scalability-5.jpg" class="absolute mix-blend-multiply" style="left: 58.2%; top: 61.7%; width: 19.3%" />
 
 ---
 
@@ -1694,8 +1694,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 # <T en="Traditional applications" es="Aplicaciones tradicionales" />
 
-<En><img src="/images/11/s068-068-0-en.jpg" class="absolute mix-blend-multiply" style="left: 22.9%; top: 21.1%; width: 53.1%" /></En>
-<Es><img src="/images/11/s068-068-0-es.jpg" class="absolute mix-blend-multiply" style="left: 26.3%; top: 21.5%; width: 64.1%" /></Es>
+<En><img src="/images/traditional-applications-en.jpg" class="absolute mix-blend-multiply" style="left: 22.9%; top: 21.1%; width: 53.1%" /></En>
+<Es><img src="/images/traditional-applications-es.jpg" class="absolute mix-blend-multiply" style="left: 26.3%; top: 21.5%; width: 64.1%" /></Es>
 
 ---
 
@@ -1707,8 +1707,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s069-069-0-en.jpg" class="absolute mix-blend-multiply" style="left: 16.6%; top: 22.0%; width: 69.0%" /></En>
-<Es><img src="/images/11/s069-069-0-es.jpg" class="absolute mix-blend-multiply" style="left: 28.9%; top: 28.9%; width: 66.7%" /></Es>
+<En><img src="/images/with-microservices-en.jpg" class="absolute mix-blend-multiply" style="left: 16.6%; top: 22.0%; width: 69.0%" /></En>
+<Es><img src="/images/with-microservices-es.jpg" class="absolute mix-blend-multiply" style="left: 28.9%; top: 28.9%; width: 66.7%" /></Es>
 
 ---
 
@@ -1725,14 +1725,14 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s070-070-0-en.png" class="absolute mix-blend-multiply" style="left: 17.5%; top: 30.8%; width: 25.6%" /></En>
-<Es><img src="/images/11/s070-070-0-es.png" class="absolute mix-blend-multiply" style="left: 20.2%; top: 31.7%; width: 29.9%" /></Es>
-<En><img src="/images/11/s070-070-1-en.png" class="absolute mix-blend-multiply" style="left: 47.6%; top: 30.8%; width: 35.8%" /></En>
-<Es><img src="/images/11/s070-070-1-es.png" class="absolute mix-blend-multiply" style="left: 50.5%; top: 31.8%; width: 37.4%" /></Es>
-<En><img src="/images/11/s070-070-2-en.png" class="absolute mix-blend-multiply" style="left: 18.5%; top: 37.9%; width: 23.2%" /></En>
-<Es><img src="/images/11/s070-070-2-es.png" class="absolute mix-blend-multiply" style="left: 21.4%; top: 39.1%; width: 23.2%" /></Es>
-<En><img src="/images/11/s070-070-3-en.png" class="absolute mix-blend-multiply" style="left: 47.7%; top: 37.9%; width: 38.0%" /></En>
-<Es><img src="/images/11/s070-070-3-es.png" class="absolute mix-blend-multiply" style="left: 47.8%; top: 39.2%; width: 38.0%" /></Es>
+<En><img src="/images/decentralized-data-management-en.png" class="absolute mix-blend-multiply" style="left: 17.5%; top: 30.8%; width: 25.6%" /></En>
+<Es><img src="/images/decentralized-data-management-es.png" class="absolute mix-blend-multiply" style="left: 20.2%; top: 31.7%; width: 29.9%" /></Es>
+<En><img src="/images/decentralized-data-management-2-en.png" class="absolute mix-blend-multiply" style="left: 47.6%; top: 30.8%; width: 35.8%" /></En>
+<Es><img src="/images/decentralized-data-management-2-es.png" class="absolute mix-blend-multiply" style="left: 50.5%; top: 31.8%; width: 37.4%" /></Es>
+<En><img src="/images/decentralized-data-management-3-en.png" class="absolute mix-blend-multiply" style="left: 18.5%; top: 37.9%; width: 23.2%" /></En>
+<Es><img src="/images/decentralized-data-management-3-es.png" class="absolute mix-blend-multiply" style="left: 21.4%; top: 39.1%; width: 23.2%" /></Es>
+<En><img src="/images/decentralized-data-management-4-en.png" class="absolute mix-blend-multiply" style="left: 47.7%; top: 37.9%; width: 38.0%" /></En>
+<Es><img src="/images/decentralized-data-management-4-es.png" class="absolute mix-blend-multiply" style="left: 47.8%; top: 39.2%; width: 38.0%" /></Es>
 
 ---
 
@@ -1759,10 +1759,10 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 # <T en="Challenges of microservices" es="Retos de los microservicios" />
 
-<En><img src="/images/11/s072-072-0-en.png" class="absolute mix-blend-multiply" style="left: 5.3%; top: 20.8%; width: 86.2%" /></En>
-<Es><img src="/images/11/s072-072-0-es.png" class="absolute mix-blend-multiply" style="left: 5.3%; top: 20.6%; width: 90.0%" /></Es>
-<En><img src="/images/11/s072-072-1-en.png" class="absolute mix-blend-multiply" style="left: 29.2%; top: 88.8%; width: 56.0%" /></En>
-<Es><img src="/images/11/s072-072-1-es.png" class="absolute mix-blend-multiply" style="left: 24.3%; top: 88.4%; width: 57.3%" /></Es>
+<En><img src="/images/challenges-of-microservices-en.png" class="absolute mix-blend-multiply" style="left: 5.3%; top: 20.8%; width: 86.2%" /></En>
+<Es><img src="/images/challenges-of-microservices-es.png" class="absolute mix-blend-multiply" style="left: 5.3%; top: 20.6%; width: 90.0%" /></Es>
+<En><img src="/images/challenges-of-microservices-2-en.png" class="absolute mix-blend-multiply" style="left: 29.2%; top: 88.8%; width: 56.0%" /></En>
+<Es><img src="/images/challenges-of-microservices-2-es.png" class="absolute mix-blend-multiply" style="left: 24.3%; top: 88.4%; width: 57.3%" /></Es>
 
 ---
 
@@ -1789,8 +1789,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s073-073-0-en.png" class="absolute mix-blend-multiply" style="left: 49.1%; top: 57.9%; width: 48.6%" /></En>
-<Es><img src="/images/11/s073-073-0-es.png" class="absolute mix-blend-multiply" style="left: 28.4%; top: 83.3%; width: 48.7%" /></Es>
+<En><img src="/images/microservices-structural-decay-en.png" class="absolute mix-blend-multiply" style="left: 49.1%; top: 57.9%; width: 48.6%" /></En>
+<Es><img src="/images/microservices-structural-decay-es.png" class="absolute mix-blend-multiply" style="left: 28.4%; top: 83.3%; width: 48.7%" /></Es>
 
 ---
 
@@ -1856,8 +1856,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<img src="/images/11/s075-075-0.png" class="absolute mix-blend-multiply" style="left: 73.6%; top: 21.6%; width: 22.7%" />
-<img src="/images/11/s075-075-1.png" class="absolute mix-blend-multiply" style="left: 74.0%; top: 46.6%; width: 22.3%" />
+<img src="/images/api-gateway.png" class="absolute mix-blend-multiply" style="left: 73.6%; top: 21.6%; width: 22.7%" />
+<img src="/images/api-gateway-2.png" class="absolute mix-blend-multiply" style="left: 74.0%; top: 46.6%; width: 22.3%" />
 
 ---
 
@@ -1896,8 +1896,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s076-076-0-en.jpg" class="absolute mix-blend-multiply" style="left: 82.8%; top: 8.5%; width: 14.8%" /></En>
-<Es><img src="/images/11/s076-076-0-es.jpg" class="absolute mix-blend-multiply" style="left: 82.8%; top: 7.6%; width: 16.0%" /></Es>
+<En><img src="/images/graphql-en.jpg" class="absolute mix-blend-multiply" style="left: 82.8%; top: 8.5%; width: 14.8%" /></En>
+<Es><img src="/images/graphql-es.jpg" class="absolute mix-blend-multiply" style="left: 82.8%; top: 7.6%; width: 16.0%" /></Es>
 
 ---
 
@@ -1934,8 +1934,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s077-077-0-en.jpg" class="absolute mix-blend-multiply" style="left: 62.5%; top: 45.3%; width: 35.8%" /></En>
-<Es><img src="/images/11/s077-077-0-es.jpg" class="absolute mix-blend-multiply" style="left: 62.5%; top: 45.3%; width: 35.8%" /></Es>
+<En><img src="/images/sidecar-en.jpg" class="absolute mix-blend-multiply" style="left: 62.5%; top: 45.3%; width: 35.8%" /></En>
+<Es><img src="/images/sidecar-es.jpg" class="absolute mix-blend-multiply" style="left: 62.5%; top: 45.3%; width: 35.8%" /></Es>
 
 ---
 
@@ -1988,8 +1988,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s078-078-0-en.jpg" class="absolute mix-blend-multiply" style="left: 2.5%; top: 55.9%; width: 97.5%" /></En>
-<Es><img src="/images/11/s078-078-0-es.jpg" class="absolute mix-blend-multiply" style="left: 6.0%; top: 68.4%; width: 94.1%" /></Es>
+<En><img src="/images/strangler-fig-en.jpg" class="absolute mix-blend-multiply" style="left: 2.5%; top: 55.9%; width: 97.5%" /></En>
+<Es><img src="/images/strangler-fig-es.jpg" class="absolute mix-blend-multiply" style="left: 6.0%; top: 68.4%; width: 94.1%" /></Es>
 
 ---
 
@@ -2024,15 +2024,15 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s079-079-0-en.png" class="absolute mix-blend-multiply" style="left: 78.3%; top: 13.0%; width: 17.4%" /></En>
-<Es><img src="/images/11/s079-079-0-es.png" class="absolute mix-blend-multiply" style="left: 78.3%; top: 5.5%; width: 21.7%" /></Es>
+<En><img src="/images/access-token-en.png" class="absolute mix-blend-multiply" style="left: 78.3%; top: 13.0%; width: 17.4%" /></En>
+<Es><img src="/images/access-token-es.png" class="absolute mix-blend-multiply" style="left: 78.3%; top: 5.5%; width: 21.7%" /></Es>
 
 ---
 
 # <T en="Other Microservices patterns" es="Patrones Microservicios" />
 
-<En><img src="/images/11/s080-080-0-en.png" class="absolute mix-blend-multiply" style="left: 33.3%; top: 15.0%; width: 66.8%" /></En>
-<Es><img src="/images/11/s080-080-0-es.png" class="absolute mix-blend-multiply" style="left: 35.2%; top: 15.0%; width: 64.8%" /></Es>
+<En><img src="/images/other-microservices-patterns-en.png" class="absolute mix-blend-multiply" style="left: 33.3%; top: 15.0%; width: 66.8%" /></En>
+<Es><img src="/images/other-microservices-patterns-es.png" class="absolute mix-blend-multiply" style="left: 35.2%; top: 15.0%; width: 64.8%" /></Es>
 
 ---
 
@@ -2067,10 +2067,10 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s081-081-0-en.jpg" class="absolute mix-blend-multiply" style="left: 70.0%; top: 11.9%; width: 27.3%" /></En>
-<Es><img src="/images/11/s081-081-0-es.jpg" class="absolute mix-blend-multiply" style="left: 58.7%; top: 16.4%; width: 28.1%" /></Es>
-<En><img src="/images/11/s081-081-1-en.png" class="absolute mix-blend-multiply" style="left: 23.2%; top: 83.5%; width: 49.2%" /></En>
-<Es><img src="/images/11/s081-081-1-es.png" class="absolute mix-blend-multiply" style="left: 21.9%; top: 87.3%; width: 49.1%" /></Es>
+<En><img src="/images/serverless-en.jpg" class="absolute mix-blend-multiply" style="left: 70.0%; top: 11.9%; width: 27.3%" /></En>
+<Es><img src="/images/serverless-es.jpg" class="absolute mix-blend-multiply" style="left: 58.7%; top: 16.4%; width: 28.1%" /></Es>
+<En><img src="/images/serverless-2-en.png" class="absolute mix-blend-multiply" style="left: 23.2%; top: 83.5%; width: 49.2%" /></En>
+<Es><img src="/images/serverless-2-es.png" class="absolute mix-blend-multiply" style="left: 21.9%; top: 87.3%; width: 49.1%" /></Es>
 
 ---
 
@@ -2108,8 +2108,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s082-082-0-en.jpg" class="absolute mix-blend-multiply" style="left: 57.5%; top: 15.0%; width: 39.0%" /></En>
-<Es><img src="/images/11/s082-082-0-es.jpg" class="absolute mix-blend-multiply" style="left: 58.6%; top: 15.0%; width: 39.9%" /></Es>
+<En><img src="/images/serverless-3-en.jpg" class="absolute mix-blend-multiply" style="left: 57.5%; top: 15.0%; width: 39.0%" /></En>
+<Es><img src="/images/serverless-3-es.jpg" class="absolute mix-blend-multiply" style="left: 58.6%; top: 15.0%; width: 39.9%" /></Es>
 
 ---
 
@@ -2147,8 +2147,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/11/s083-083-0-en.jpg" class="absolute mix-blend-multiply" style="left: 51.8%; top: 15.0%; width: 44.8%" /></En>
-<Es><img src="/images/11/s083-083-0-es.jpg" class="absolute mix-blend-multiply" style="left: 48.3%; top: 15.0%; width: 51.7%" /></Es>
+<En><img src="/images/serverless-4-en.jpg" class="absolute mix-blend-multiply" style="left: 51.8%; top: 15.0%; width: 44.8%" /></En>
+<Es><img src="/images/serverless-4-es.jpg" class="absolute mix-blend-multiply" style="left: 48.3%; top: 15.0%; width: 51.7%" /></Es>
 
 ---
 layout: section
@@ -2203,8 +2203,8 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 
 </Es>
 
-<En><img src="/images/11/s085-085-0-en.png" class="absolute mix-blend-multiply" style="left: 52.6%; top: 25.7%; width: 43.2%" /></En>
-<Es><img src="/images/11/s085-085-0-es.png" class="absolute mix-blend-multiply" style="left: 53.9%; top: 33.8%; width: 43.1%" /></Es>
+<En><img src="/images/mapreduce-en.png" class="absolute mix-blend-multiply" style="left: 52.6%; top: 25.7%; width: 43.2%" /></En>
+<Es><img src="/images/mapreduce-es.png" class="absolute mix-blend-multiply" style="left: 53.9%; top: 33.8%; width: 43.1%" /></Es>
 
 ---
 
@@ -2233,8 +2233,8 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 
 </Es>
 
-<En><img src="/images/11/s086-086-0-en.png" class="absolute mix-blend-multiply" style="left: 53.2%; top: 19.5%; width: 43.1%" /></En>
-<Es><img src="/images/11/s086-086-0-es.png" class="absolute mix-blend-multiply" style="left: 55.1%; top: 32.0%; width: 43.2%" /></Es>
+<En><img src="/images/mapreduce-2-en.png" class="absolute mix-blend-multiply" style="left: 53.2%; top: 19.5%; width: 43.1%" /></En>
+<Es><img src="/images/mapreduce-2-es.png" class="absolute mix-blend-multiply" style="left: 55.1%; top: 32.0%; width: 43.2%" /></Es>
 
 ---
 
@@ -2259,8 +2259,8 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 
 </Es>
 
-<En><img src="/images/11/s087-087-0-en.png" class="absolute mix-blend-multiply" style="left: 13.9%; top: 64.2%; width: 70.1%" /></En>
-<Es><img src="/images/11/s087-087-0-es.png" class="absolute mix-blend-multiply" style="left: 26.0%; top: 55.6%; width: 71.0%" /></Es>
+<En><img src="/images/mapreduce-scheme-en.png" class="absolute mix-blend-multiply" style="left: 13.9%; top: 64.2%; width: 70.1%" /></En>
+<Es><img src="/images/mapreduce-scheme-es.png" class="absolute mix-blend-multiply" style="left: 26.0%; top: 55.6%; width: 71.0%" /></Es>
 
 ---
 
@@ -2282,8 +2282,8 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 
 </Es>
 
-<En><img src="/images/11/s088-088-0-en.png" class="absolute mix-blend-multiply" style="left: 41.3%; top: 50.5%; width: 20.2%" /></En>
-<Es><img src="/images/11/s088-088-0-es.png" class="absolute mix-blend-multiply" style="left: 47.3%; top: 37.9%; width: 20.2%" /></Es>
+<En><img src="/images/step-1-mapper-en.png" class="absolute mix-blend-multiply" style="left: 41.3%; top: 50.5%; width: 20.2%" /></En>
+<Es><img src="/images/step-1-mapper-es.png" class="absolute mix-blend-multiply" style="left: 47.3%; top: 37.9%; width: 20.2%" /></Es>
 
 ---
 
@@ -2300,8 +2300,8 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 
 </Es>
 
-<En><img src="/images/11/s089-089-0-en.png" class="absolute mix-blend-multiply" style="left: 39.1%; top: 48.3%; width: 33.2%" /></En>
-<Es><img src="/images/11/s089-089-0-es.png" class="absolute mix-blend-multiply" style="left: 45.5%; top: 32.5%; width: 33.2%" /></Es>
+<En><img src="/images/step-2-merge-and-sort-en.png" class="absolute mix-blend-multiply" style="left: 39.1%; top: 48.3%; width: 33.2%" /></En>
+<Es><img src="/images/step-2-merge-and-sort-es.png" class="absolute mix-blend-multiply" style="left: 45.5%; top: 32.5%; width: 33.2%" /></Es>
 
 ---
 
@@ -2323,36 +2323,36 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 
 </Es>
 
-<En><img src="/images/11/s090-090-0-en.png" class="absolute mix-blend-multiply" style="left: 49.7%; top: 53.8%; width: 13.6%" /></En>
-<Es><img src="/images/11/s090-090-0-es.png" class="absolute mix-blend-multiply" style="left: 49.7%; top: 53.8%; width: 13.6%" /></Es>
-<En><img src="/images/11/s090-090-1-en.png" class="absolute mix-blend-multiply" style="left: 34.8%; top: 54.7%; width: 12.5%" /></En>
-<Es><img src="/images/11/s090-090-1-es.png" class="absolute mix-blend-multiply" style="left: 34.8%; top: 54.7%; width: 12.5%" /></Es>
-<En><img src="/images/11/s090-090-2-en.png" class="absolute mix-blend-multiply" style="left: 34.8%; top: 68.2%; width: 5.5%" /></En>
-<Es><img src="/images/11/s090-090-2-es.png" class="absolute mix-blend-multiply" style="left: 34.8%; top: 68.2%; width: 5.5%" /></Es>
-<En><img src="/images/11/s090-090-3-en.png" class="absolute mix-blend-multiply" style="left: 49.7%; top: 67.3%; width: 13.6%" /></En>
-<Es><img src="/images/11/s090-090-3-es.png" class="absolute mix-blend-multiply" style="left: 49.7%; top: 67.3%; width: 13.6%" /></Es>
-<En><img src="/images/11/s090-090-4-en.png" class="absolute mix-blend-multiply" style="left: 35.0%; top: 79.8%; width: 7.8%" /></En>
-<Es><img src="/images/11/s090-090-4-es.png" class="absolute mix-blend-multiply" style="left: 35.0%; top: 79.8%; width: 7.8%" /></Es>
-<En><img src="/images/11/s090-090-5-en.png" class="absolute mix-blend-multiply" style="left: 49.7%; top: 78.9%; width: 13.6%" /></En>
-<Es><img src="/images/11/s090-090-5-es.png" class="absolute mix-blend-multiply" style="left: 49.7%; top: 78.9%; width: 13.6%" /></Es>
+<En><img src="/images/step-3-reducers-en.png" class="absolute mix-blend-multiply" style="left: 49.7%; top: 53.8%; width: 13.6%" /></En>
+<Es><img src="/images/step-3-reducers-es.png" class="absolute mix-blend-multiply" style="left: 49.7%; top: 53.8%; width: 13.6%" /></Es>
+<En><img src="/images/step-3-reducers-2-en.png" class="absolute mix-blend-multiply" style="left: 34.8%; top: 54.7%; width: 12.5%" /></En>
+<Es><img src="/images/step-3-reducers-2-es.png" class="absolute mix-blend-multiply" style="left: 34.8%; top: 54.7%; width: 12.5%" /></Es>
+<En><img src="/images/step-3-reducers-3-en.png" class="absolute mix-blend-multiply" style="left: 34.8%; top: 68.2%; width: 5.5%" /></En>
+<Es><img src="/images/step-3-reducers-3-es.png" class="absolute mix-blend-multiply" style="left: 34.8%; top: 68.2%; width: 5.5%" /></Es>
+<En><img src="/images/step-3-reducers-4-en.png" class="absolute mix-blend-multiply" style="left: 49.7%; top: 67.3%; width: 13.6%" /></En>
+<Es><img src="/images/step-3-reducers-4-es.png" class="absolute mix-blend-multiply" style="left: 49.7%; top: 67.3%; width: 13.6%" /></Es>
+<En><img src="/images/step-3-reducers-5-en.png" class="absolute mix-blend-multiply" style="left: 35.0%; top: 79.8%; width: 7.8%" /></En>
+<Es><img src="/images/step-3-reducers-5-es.png" class="absolute mix-blend-multiply" style="left: 35.0%; top: 79.8%; width: 7.8%" /></Es>
+<En><img src="/images/step-3-reducers-6-en.png" class="absolute mix-blend-multiply" style="left: 49.7%; top: 78.9%; width: 13.6%" /></En>
+<Es><img src="/images/step-3-reducers-6-es.png" class="absolute mix-blend-multiply" style="left: 49.7%; top: 78.9%; width: 13.6%" /></Es>
 
 ---
 
 # <T en="MapReduce - general scheme" es="MapReduce - Esquema general" />
 
-<En><img src="/images/11/s091-091-0-en.png" class="absolute mix-blend-multiply" style="left: 17.2%; top: 33.6%; width: 65.6%" /></En>
-<Es><img src="/images/11/s091-091-0-es.png" class="absolute mix-blend-multiply" style="left: 17.2%; top: 33.6%; width: 65.6%" /></Es>
+<En><img src="/images/mapreduce-general-scheme-en.png" class="absolute mix-blend-multiply" style="left: 17.2%; top: 33.6%; width: 65.6%" /></En>
+<Es><img src="/images/mapreduce-general-scheme-es.png" class="absolute mix-blend-multiply" style="left: 17.2%; top: 33.6%; width: 65.6%" /></Es>
 
 ---
 
 # <T en="MapReduce - count words" es="MapReduce - Cuenta palabras" />
 
-<En><img src="/images/11/s092-092-0-en.png" class="absolute mix-blend-multiply" style="left: 15.8%; top: 18.0%; width: 67.6%" /></En>
-<Es><img src="/images/11/s092-092-0-es.png" class="absolute mix-blend-multiply" style="left: 16.6%; top: 18.0%; width: 66.8%" /></Es>
-<En><img src="/images/11/s092-092-1-en.png" class="absolute mix-blend-multiply" style="left: 15.9%; top: 70.6%; width: 30.9%" /></En>
-<Es><img src="/images/11/s092-092-1-es.png" class="absolute mix-blend-multiply" style="left: 18.9%; top: 72.6%; width: 30.0%" /></Es>
-<En><img src="/images/11/s092-092-2-en.png" class="absolute mix-blend-multiply" style="left: 47.2%; top: 71.9%; width: 38.8%" /></En>
-<Es><img src="/images/11/s092-092-2-es.png" class="absolute mix-blend-multiply" style="left: 49.7%; top: 70.5%; width: 36.0%" /></Es>
+<En><img src="/images/mapreduce-count-words-en.png" class="absolute mix-blend-multiply" style="left: 15.8%; top: 18.0%; width: 67.6%" /></En>
+<Es><img src="/images/mapreduce-count-words-es.png" class="absolute mix-blend-multiply" style="left: 16.6%; top: 18.0%; width: 66.8%" /></Es>
+<En><img src="/images/mapreduce-count-words-2-en.png" class="absolute mix-blend-multiply" style="left: 15.9%; top: 70.6%; width: 30.9%" /></En>
+<Es><img src="/images/mapreduce-count-words-2-es.png" class="absolute mix-blend-multiply" style="left: 18.9%; top: 72.6%; width: 30.0%" /></Es>
+<En><img src="/images/mapreduce-count-words-3-en.png" class="absolute mix-blend-multiply" style="left: 47.2%; top: 71.9%; width: 38.8%" /></En>
+<Es><img src="/images/mapreduce-count-words-3-es.png" class="absolute mix-blend-multiply" style="left: 49.7%; top: 70.5%; width: 36.0%" /></Es>
 
 ---
 
@@ -2420,8 +2420,8 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 
 # <T en="MapReduce - File system" es="MapReduce - Sistema de ficheros" />
 
-<En><img src="/images/11/s095-095-0-en.png" class="absolute mix-blend-multiply" style="left: 15.2%; top: 25.3%; width: 74.4%" /></En>
-<Es><img src="/images/11/s095-095-0-es.png" class="absolute mix-blend-multiply" style="left: 14.6%; top: 25.3%; width: 78.9%" /></Es>
+<En><img src="/images/mapreduce-file-system-en.png" class="absolute mix-blend-multiply" style="left: 15.2%; top: 25.3%; width: 74.4%" /></En>
+<Es><img src="/images/mapreduce-file-system-es.png" class="absolute mix-blend-multiply" style="left: 14.6%; top: 25.3%; width: 78.9%" /></Es>
 
 ---
 
@@ -2444,8 +2444,8 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 
 </Es>
 
-<En><img src="/images/11/s096-096-0-en.png" class="absolute mix-blend-multiply" style="left: 6.5%; top: 20.1%; width: 85.8%" /></En>
-<Es><img src="/images/11/s096-096-0-es.png" class="absolute mix-blend-multiply" style="left: 48.8%; top: 20.6%; width: 38.4%" /></Es>
+<En><img src="/images/mapreduce-3-en.png" class="absolute mix-blend-multiply" style="left: 6.5%; top: 20.1%; width: 85.8%" /></En>
+<Es><img src="/images/mapreduce-3-es.png" class="absolute mix-blend-multiply" style="left: 48.8%; top: 20.6%; width: 38.4%" /></Es>
 
 ---
 
@@ -2559,9 +2559,9 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 
 </Es>
 
-<img src="/images/11/s099-100-0.png" class="absolute mix-blend-multiply" style="left: 80.7%; top: 10.1%; width: 4.5%" />
-<En><img src="/images/11/s099-100-1-en.jpg" class="absolute mix-blend-multiply" style="left: 79.5%; top: 30.0%; width: 15.3%" /></En>
-<Es><img src="/images/11/s099-100-1-es.jpg" class="absolute mix-blend-multiply" style="left: 81.3%; top: 43.6%; width: 15.3%" /></Es>
+<img src="/images/lambda-architecture.png" class="absolute mix-blend-multiply" style="left: 80.7%; top: 10.1%; width: 4.5%" />
+<En><img src="/images/lambda-architecture-2-en.jpg" class="absolute mix-blend-multiply" style="left: 79.5%; top: 30.0%; width: 15.3%" /></En>
+<Es><img src="/images/lambda-architecture-2-es.jpg" class="absolute mix-blend-multiply" style="left: 81.3%; top: 43.6%; width: 15.3%" /></Es>
 
 ---
 
@@ -2578,9 +2578,9 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 
 </Es>
 
-<img src="/images/11/s100-101-0.png" class="absolute mix-blend-multiply" style="left: 80.7%; top: 10.2%; width: 4.5%" />
-<En><img src="/images/11/s100-101-1-en.png" class="absolute mix-blend-multiply" style="left: 15.2%; top: 34.1%; width: 72.7%" /></En>
-<Es><img src="/images/11/s100-101-1-es.png" class="absolute mix-blend-multiply" style="left: 14.5%; top: 34.5%; width: 72.9%" /></Es>
+<img src="/images/lambda-architecture-3.png" class="absolute mix-blend-multiply" style="left: 80.7%; top: 10.2%; width: 4.5%" />
+<En><img src="/images/lambda-architecture-4-en.png" class="absolute mix-blend-multiply" style="left: 15.2%; top: 34.1%; width: 72.7%" /></En>
+<Es><img src="/images/lambda-architecture-4-es.png" class="absolute mix-blend-multiply" style="left: 14.5%; top: 34.5%; width: 72.9%" /></Es>
 
 ---
 
@@ -2611,16 +2611,16 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 
 </Es>
 
-<En><img src="/images/11/s101-102-0-en.png" class="absolute mix-blend-multiply" style="left: 44.2%; top: 15.0%; width: 53.0%" /></En>
-<Es><img src="/images/11/s099-100-0.png" class="absolute mix-blend-multiply" style="left: 80.7%; top: 10.1%; width: 4.5%" /></Es>
-<Es><img src="/images/11/s101-102-1-es.png" class="absolute mix-blend-multiply" style="left: 50.3%; top: 27.3%; width: 47.1%" /></Es>
+<En><img src="/images/lambda-architecture-5-en.png" class="absolute mix-blend-multiply" style="left: 44.2%; top: 15.0%; width: 53.0%" /></En>
+<Es><img src="/images/lambda-architecture.png" class="absolute mix-blend-multiply" style="left: 80.7%; top: 10.1%; width: 4.5%" /></Es>
+<Es><img src="/images/lambda-architecture-6-es.png" class="absolute mix-blend-multiply" style="left: 50.3%; top: 27.3%; width: 47.1%" /></Es>
 
 ---
 
 # <T en="Lambda architecture" es="Arquitectura Lambda" />
 
-<En><img src="/images/11/s102-103-0-en.jpg" class="absolute mix-blend-multiply" style="left: 11.5%; top: 15.0%; width: 86.6%" /></En>
-<Es><img src="/images/11/s102-103-0-es.png" class="absolute mix-blend-multiply" style="left: 14.0%; top: 15.0%; width: 85.4%" /></Es>
+<En><img src="/images/lambda-architecture-7-en.jpg" class="absolute mix-blend-multiply" style="left: 11.5%; top: 15.0%; width: 86.6%" /></En>
+<Es><img src="/images/lambda-architecture-7-es.png" class="absolute mix-blend-multiply" style="left: 14.0%; top: 15.0%; width: 85.4%" /></Es>
 
 ---
 
@@ -2646,9 +2646,9 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 
 </Es>
 
-<img src="/images/11/s099-100-0.png" class="absolute mix-blend-multiply" style="left: 80.7%; top: 10.1%; width: 4.5%" />
-<En><img src="/images/11/s103-104-1-en.jpg" class="absolute mix-blend-multiply" style="left: 37.3%; top: 44.3%; width: 60.8%" /></En>
-<Es><img src="/images/11/s103-104-1-es.jpg" class="absolute mix-blend-multiply" style="left: 42.8%; top: 42.3%; width: 54.5%" /></Es>
+<img src="/images/lambda-architecture.png" class="absolute mix-blend-multiply" style="left: 80.7%; top: 10.1%; width: 4.5%" />
+<En><img src="/images/lambda-architecture-8-en.jpg" class="absolute mix-blend-multiply" style="left: 37.3%; top: 44.3%; width: 60.8%" /></En>
+<Es><img src="/images/lambda-architecture-8-es.jpg" class="absolute mix-blend-multiply" style="left: 42.8%; top: 42.3%; width: 54.5%" /></Es>
 
 ---
 
@@ -2677,9 +2677,9 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 
 </Es>
 
-<img src="/images/11/s104-105-0.png" class="absolute mix-blend-multiply" style="left: 80.6%; top: 12.7%; width: 4.4%" />
-<En><img src="/images/11/s104-105-1-en.jpg" class="absolute mix-blend-multiply" style="left: 79.8%; top: 37.4%; width: 17.7%" /></En>
-<Es><img src="/images/11/s104-105-1-es.png" class="absolute mix-blend-multiply" style="left: 68.3%; top: 53.8%; width: 15.9%" /></Es>
+<img src="/images/kappa-architecture.png" class="absolute mix-blend-multiply" style="left: 80.6%; top: 12.7%; width: 4.4%" />
+<En><img src="/images/kappa-architecture-2-en.jpg" class="absolute mix-blend-multiply" style="left: 79.8%; top: 37.4%; width: 17.7%" /></En>
+<Es><img src="/images/kappa-architecture-2-es.png" class="absolute mix-blend-multiply" style="left: 68.3%; top: 53.8%; width: 15.9%" /></Es>
 
 ---
 
@@ -2696,9 +2696,9 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 
 </Es>
 
-<En><img src="/images/11/s105-106-0-en.png" class="absolute mix-blend-multiply" style="left: 21.9%; top: 15.0%; width: 69.3%" /></En>
-<Es><img src="/images/11/s104-105-0.png" class="absolute mix-blend-multiply" style="left: 80.6%; top: 12.7%; width: 4.4%" /></Es>
-<Es><img src="/images/11/s105-106-1-es.png" class="absolute mix-blend-multiply" style="left: 15.5%; top: 35.8%; width: 69.5%" /></Es>
+<En><img src="/images/kappa-architecture-3-en.png" class="absolute mix-blend-multiply" style="left: 21.9%; top: 15.0%; width: 69.3%" /></En>
+<Es><img src="/images/kappa-architecture.png" class="absolute mix-blend-multiply" style="left: 80.6%; top: 12.7%; width: 4.4%" /></Es>
+<Es><img src="/images/kappa-architecture-4-es.png" class="absolute mix-blend-multiply" style="left: 15.5%; top: 35.8%; width: 69.5%" /></Es>
 
 ---
 
@@ -2723,16 +2723,16 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 
 </Es>
 
-<img src="/images/11/s104-105-0.png" class="absolute mix-blend-multiply" style="left: 80.6%; top: 12.7%; width: 4.4%" />
-<En><img src="/images/11/s106-107-1-en.jpg" class="absolute mix-blend-multiply" style="left: 49.3%; top: 55.5%; width: 47.2%" /></En>
-<Es><img src="/images/11/s106-107-1-es.jpg" class="absolute mix-blend-multiply" style="left: 34.6%; top: 63.5%; width: 51.9%" /></Es>
+<img src="/images/kappa-architecture.png" class="absolute mix-blend-multiply" style="left: 80.6%; top: 12.7%; width: 4.4%" />
+<En><img src="/images/kappa-architecture-5-en.jpg" class="absolute mix-blend-multiply" style="left: 49.3%; top: 55.5%; width: 47.2%" /></En>
+<Es><img src="/images/kappa-architecture-5-es.jpg" class="absolute mix-blend-multiply" style="left: 34.6%; top: 63.5%; width: 51.9%" /></Es>
 
 ---
 
 # <T en="Kappa architecture" es="Arquitectura Kappa" />
 
-<En><img src="/images/11/s107-108-0-en.jpg" class="absolute mix-blend-multiply" style="left: 6.5%; top: 15.0%; width: 85.3%" /></En>
-<Es><img src="/images/11/s107-108-0-es.jpg" class="absolute mix-blend-multiply" style="left: 18.6%; top: 15.0%; width: 81.5%" /></Es>
+<En><img src="/images/kappa-architecture-6-en.jpg" class="absolute mix-blend-multiply" style="left: 6.5%; top: 15.0%; width: 85.3%" /></En>
+<Es><img src="/images/kappa-architecture-6-es.jpg" class="absolute mix-blend-multiply" style="left: 18.6%; top: 15.0%; width: 81.5%" /></Es>
 
 ---
 
@@ -2758,9 +2758,9 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 
 </Es>
 
-<img src="/images/11/s104-105-0.png" class="absolute mix-blend-multiply" style="left: 80.6%; top: 12.7%; width: 4.4%" />
-<En><img src="/images/11/s108-109-1-en.jpg" class="absolute mix-blend-multiply" style="left: 37.3%; top: 32.5%; width: 56.5%" /></En>
-<Es><img src="/images/11/s108-109-1-es.jpg" class="absolute mix-blend-multiply" style="left: 35.6%; top: 65.5%; width: 48.4%" /></Es>
+<img src="/images/kappa-architecture.png" class="absolute mix-blend-multiply" style="left: 80.6%; top: 12.7%; width: 4.4%" />
+<En><img src="/images/kappa-architecture-7-en.jpg" class="absolute mix-blend-multiply" style="left: 37.3%; top: 32.5%; width: 56.5%" /></En>
+<Es><img src="/images/kappa-architecture-7-es.jpg" class="absolute mix-blend-multiply" style="left: 35.6%; top: 65.5%; width: 48.4%" /></Es>
 
 ---
 layout: section

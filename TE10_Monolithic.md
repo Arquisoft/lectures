@@ -38,8 +38,8 @@ authors:
 
 </Es>
 
-<En><img src="/images/10/s002-002-0-en.jpg" class="absolute mix-blend-multiply" style="left: 19.0%; top: 37.3%; width: 57.6%" /></En>
-<Es><img src="/images/10/s002-002-0-es.jpg" class="absolute mix-blend-multiply" style="left: 26.1%; top: 46.8%; width: 57.6%" /></Es>
+<En><img src="/images/runtime-behaviour-en.jpg" class="absolute mix-blend-multiply" style="left: 19.0%; top: 37.3%; width: 57.6%" /></En>
+<Es><img src="/images/runtime-behaviour-es.jpg" class="absolute mix-blend-multiply" style="left: 26.1%; top: 46.8%; width: 57.6%" /></Es>
 
 ---
 layout: section
@@ -85,10 +85,10 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
 
 </Es>
 
-<En><img src="/images/10/s005-005-0-en.jpg" class="absolute mix-blend-multiply" style="left: 20.8%; top: 29.5%; width: 78.7%" /></En>
-<Es><img src="/images/10/s005-005-0-es.png" class="absolute mix-blend-multiply" style="left: 79.0%; top: 18.9%; width: 17.2%" /></Es>
-<Es><img src="/images/10/s005-005-1-es.png" class="absolute mix-blend-multiply" style="left: 29.6%; top: 42.5%; width: 46.4%" /></Es>
-<Es><img src="/images/10/s005-005-2-es.jpg" class="absolute mix-blend-multiply" style="left: 47.2%; top: 67.1%; width: 52.4%" /></Es>
+<En><img src="/images/batch-en.jpg" class="absolute mix-blend-multiply" style="left: 20.8%; top: 29.5%; width: 78.7%" /></En>
+<Es><img src="/images/batch-es.png" class="absolute mix-blend-multiply" style="left: 79.0%; top: 18.9%; width: 17.2%" /></Es>
+<Es><img src="/images/batch-2-es.png" class="absolute mix-blend-multiply" style="left: 29.6%; top: 42.5%; width: 46.4%" /></Es>
+<Es><img src="/images/batch-3-es.jpg" class="absolute mix-blend-multiply" style="left: 47.2%; top: 67.1%; width: 52.4%" /></Es>
 
 ---
 
@@ -113,8 +113,8 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
 
 </Es>
 
-<En><img src="/images/10/s006-006-0-en.jpg" class="absolute mix-blend-multiply" style="left: 48.7%; top: 79.3%; width: 46.4%" /></En>
-<Es><img src="/images/10/s006-006-0-es.jpg" class="absolute mix-blend-multiply" style="left: 51.3%; top: 83.2%; width: 46.4%" /></Es>
+<En><img src="/images/batch-4-en.jpg" class="absolute mix-blend-multiply" style="left: 48.7%; top: 79.3%; width: 46.4%" /></En>
+<Es><img src="/images/batch-4-es.jpg" class="absolute mix-blend-multiply" style="left: 51.3%; top: 83.2%; width: 46.4%" /></Es>
 
 ---
 
@@ -147,8 +147,8 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
 
 </Es>
 
-<En><img src="/images/10/s007-007-0-en.png" class="absolute mix-blend-multiply" style="left: 6.4%; top: 16.9%; width: 91.0%" /></En>
-<Es><img src="/images/10/s007-007-0-es.jpg" class="absolute mix-blend-multiply" style="left: 13.0%; top: 16.9%; width: 84.7%" /></Es>
+<En><img src="/images/batch-5-en.png" class="absolute mix-blend-multiply" style="left: 6.4%; top: 16.9%; width: 91.0%" /></En>
+<Es><img src="/images/batch-5-es.jpg" class="absolute mix-blend-multiply" style="left: 13.0%; top: 16.9%; width: 84.7%" /></Es>
 
 ---
 
@@ -165,10 +165,10 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
 
 </Es>
 
-<En><img src="/images/10/s008-008-0-en.png" class="absolute mix-blend-multiply" style="left: 76.8%; top: 10.6%; width: 17.2%" /></En>
-<En><img src="/images/10/s008-008-1-en.png" class="absolute mix-blend-multiply" style="left: 3.8%; top: 33.7%; width: 65.1%" /></En>
-<En><img src="/images/10/s008-008-2-en.jpg" class="absolute mix-blend-multiply" style="left: 74.1%; top: 56.8%; width: 24.9%" /></En>
-<Es><img src="/images/10/s008-008-0-es.jpg" class="absolute mix-blend-multiply" style="left: 8.1%; top: 17.9%; width: 90.9%" /></Es>
+<En><img src="/images/pipes-filters-en.png" class="absolute mix-blend-multiply" style="left: 76.8%; top: 10.6%; width: 17.2%" /></En>
+<En><img src="/images/pipes-filters-2-en.png" class="absolute mix-blend-multiply" style="left: 3.8%; top: 33.7%; width: 65.1%" /></En>
+<En><img src="/images/pipes-filters-3-en.jpg" class="absolute mix-blend-multiply" style="left: 74.1%; top: 56.8%; width: 24.9%" /></En>
+<Es><img src="/images/pipes-filters-es.jpg" class="absolute mix-blend-multiply" style="left: 8.1%; top: 17.9%; width: 90.9%" /></Es>
 
 ---
 
@@ -207,8 +207,8 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
 
 </Es>
 
-<En><img src="/images/10/s009-009-0-en.jpg" class="absolute mix-blend-multiply" style="left: 51.8%; top: 73.9%; width: 46.4%" /></En>
-<Es><img src="/images/10/s009-009-0-es.jpg" class="absolute mix-blend-multiply" style="left: 54.1%; top: 77.0%; width: 44.0%" /></Es>
+<En><img src="/images/pipes-filters-4-en.jpg" class="absolute mix-blend-multiply" style="left: 51.8%; top: 73.9%; width: 46.4%" /></En>
+<Es><img src="/images/pipes-filters-4-es.jpg" class="absolute mix-blend-multiply" style="left: 54.1%; top: 77.0%; width: 44.0%" /></Es>
 
 ---
 
@@ -229,8 +229,8 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
 
 </Es>
 
-<En><img src="/images/10/s009-009-0-en.jpg" class="absolute mix-blend-multiply" style="left: 51.8%; top: 73.9%; width: 46.4%" /></En>
-<Es><img src="/images/10/s010-010-0-es.jpg" class="absolute mix-blend-multiply" style="left: 31.2%; top: 63.9%; width: 65.1%" /></Es>
+<En><img src="/images/pipes-filters-4-en.jpg" class="absolute mix-blend-multiply" style="left: 51.8%; top: 73.9%; width: 46.4%" /></En>
+<Es><img src="/images/pipes-filters-5-es.jpg" class="absolute mix-blend-multiply" style="left: 31.2%; top: 63.9%; width: 65.1%" /></Es>
 
 ---
 
@@ -277,8 +277,8 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
 
 </Es>
 
-<En><img src="/images/10/s011-011-0-en.jpg" class="absolute mix-blend-multiply" style="left: 48.5%; top: 16.9%; width: 49.6%" /></En>
-<Es><img src="/images/10/s011-011-0-es.jpg" class="absolute mix-blend-multiply" style="left: 50.0%; top: 16.9%; width: 48.0%" /></Es>
+<En><img src="/images/pipes-filters-6-en.jpg" class="absolute mix-blend-multiply" style="left: 48.5%; top: 16.9%; width: 49.6%" /></En>
+<Es><img src="/images/pipes-filters-6-es.jpg" class="absolute mix-blend-multiply" style="left: 50.0%; top: 16.9%; width: 48.0%" /></Es>
 
 ---
 
@@ -309,7 +309,7 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
 
 </Es>
 
-<img src="/images/10/s012-012-0.jpg" class="absolute mix-blend-multiply" style="left: 58.3%; top: 80.9%; width: 39.7%" />
+<img src="/images/pipes-filters-7.jpg" class="absolute mix-blend-multiply" style="left: 58.3%; top: 80.9%; width: 39.7%" />
 
 ---
 
@@ -334,8 +334,8 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
 
 </Es>
 
-<En><img src="/images/10/s013-013-0-en.png" class="absolute mix-blend-multiply" style="left: 24.9%; top: 58.8%; width: 65.1%" /></En>
-<Es><img src="/images/10/s013-013-0-es.jpg" class="absolute mix-blend-multiply" style="left: 51.0%; top: 75.9%; width: 45.8%" /></Es>
+<En><img src="/images/pipes-filters-uniform-interface-en.png" class="absolute mix-blend-multiply" style="left: 24.9%; top: 58.8%; width: 65.1%" /></En>
+<Es><img src="/images/pipes-filters-uniform-interface-es.jpg" class="absolute mix-blend-multiply" style="left: 51.0%; top: 75.9%; width: 45.8%" /></Es>
 
 ---
 
@@ -365,7 +365,7 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
 
 </Es>
 
-<img src="/images/10/s013-013-0-es.jpg" class="absolute mix-blend-multiply" style="left: 51.0%; top: 75.9%; width: 45.8%" />
+<img src="/images/pipes-filters-uniform-interface-es.jpg" class="absolute mix-blend-multiply" style="left: 51.0%; top: 75.9%; width: 45.8%" />
 
 ---
 
@@ -388,7 +388,7 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
 
 </Es>
 
-<img src="/images/10/s013-013-0-es.jpg" class="absolute mix-blend-multiply" style="left: 51.0%; top: 75.9%; width: 45.8%" />
+<img src="/images/pipes-filters-uniform-interface-es.jpg" class="absolute mix-blend-multiply" style="left: 51.0%; top: 75.9%; width: 45.8%" />
 
 ---
 layout: section
@@ -430,8 +430,8 @@ Master-Slave
 
 </Es>
 
-<En><img src="/images/10/s017-017-0-en.png" class="absolute mix-blend-multiply" style="left: 19.4%; top: 53.7%; width: 57.2%" /></En>
-<Es><img src="/images/10/s017-017-0-es.png" class="absolute mix-blend-multiply" style="left: 19.4%; top: 53.7%; width: 57.2%" /></Es>
+<En><img src="/images/master-slave-en.png" class="absolute mix-blend-multiply" style="left: 19.4%; top: 53.7%; width: 57.2%" /></En>
+<Es><img src="/images/master-slave-es.png" class="absolute mix-blend-multiply" style="left: 19.4%; top: 53.7%; width: 57.2%" /></Es>
 
 ---
 
@@ -458,8 +458,8 @@ Master-Slave
 
 </Es>
 
-<En><img src="/images/10/s018-018-0-en.jpg" class="absolute mix-blend-multiply" style="left: 47.0%; top: 66.1%; width: 50.6%" /></En>
-<Es><img src="/images/10/s018-018-0-es.jpg" class="absolute mix-blend-multiply" style="left: 51.8%; top: 63.6%; width: 46.9%" /></Es>
+<En><img src="/images/master-slave-2-en.jpg" class="absolute mix-blend-multiply" style="left: 47.0%; top: 66.1%; width: 50.6%" /></En>
+<Es><img src="/images/master-slave-2-es.jpg" class="absolute mix-blend-multiply" style="left: 51.8%; top: 63.6%; width: 46.9%" /></Es>
 
 ---
 
@@ -488,8 +488,8 @@ Master-Slave
 
 </Es>
 
-<En><img src="/images/10/s019-019-0-en.jpg" class="absolute mix-blend-multiply" style="left: 50.0%; top: 68.0%; width: 47.7%" /></En>
-<Es><img src="/images/10/s019-019-0-es.jpg" class="absolute mix-blend-multiply" style="left: 54.1%; top: 61.4%; width: 44.5%" /></Es>
+<En><img src="/images/master-slave-3-en.jpg" class="absolute mix-blend-multiply" style="left: 50.0%; top: 68.0%; width: 47.7%" /></En>
+<Es><img src="/images/master-slave-3-es.jpg" class="absolute mix-blend-multiply" style="left: 54.1%; top: 61.4%; width: 44.5%" /></Es>
 
 ---
 
@@ -514,7 +514,7 @@ Master-Slave
 
 </Es>
 
-<img src="/images/10/s020-020-0.jpg" class="absolute mix-blend-multiply" style="left: 43.6%; top: 64.0%; width: 54.1%" />
+<img src="/images/master-slave-4.jpg" class="absolute mix-blend-multiply" style="left: 43.6%; top: 64.0%; width: 54.1%" />
 
 ---
 layout: section
@@ -560,8 +560,8 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 
 </Es>
 
-<En><img src="/images/10/s022-022-0-en.jpg" class="absolute mix-blend-multiply" style="left: 30.0%; top: 50.0%; width: 68.8%" /></En>
-<Es><img src="/images/10/s022-022-0-es.jpg" class="absolute mix-blend-multiply" style="left: 41.1%; top: 59.3%; width: 57.2%" /></Es>
+<En><img src="/images/mvc-en.jpg" class="absolute mix-blend-multiply" style="left: 30.0%; top: 50.0%; width: 68.8%" /></En>
+<Es><img src="/images/mvc-es.jpg" class="absolute mix-blend-multiply" style="left: 41.1%; top: 59.3%; width: 57.2%" /></Es>
 
 ---
 
@@ -582,7 +582,7 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 
 </Es>
 
-<img src="/images/10/sx-023-0.jpg" class="absolute mix-blend-multiply" style="left: 12.9%; top: 49.5%; width: 73.1%" />
+<img src="/images/mvc-2.jpg" class="absolute mix-blend-multiply" style="left: 12.9%; top: 49.5%; width: 73.1%" />
 
 ---
 
@@ -611,8 +611,8 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 
 </Es>
 
-<En><img src="/images/10/s023-024-0-en.jpg" class="absolute mix-blend-multiply" style="left: 42.3%; top: 59.0%; width: 56.1%" /></En>
-<Es><img src="/images/10/s023-024-0-es.jpg" class="absolute mix-blend-multiply" style="left: 55.2%; top: 15.0%; width: 44.8%" /></Es>
+<En><img src="/images/mvc-3-en.jpg" class="absolute mix-blend-multiply" style="left: 42.3%; top: 59.0%; width: 56.1%" /></En>
+<Es><img src="/images/mvc-3-es.jpg" class="absolute mix-blend-multiply" style="left: 55.2%; top: 15.0%; width: 44.8%" /></Es>
 
 ---
 
@@ -637,8 +637,8 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 
 </Es>
 
-<En><img src="/images/10/s023-024-0-en.jpg" class="absolute mix-blend-multiply" style="left: 42.3%; top: 59.0%; width: 56.1%" /></En>
-<Es><img src="/images/10/s024-025-0-es.jpg" class="absolute mix-blend-multiply" style="left: 54.7%; top: 54.9%; width: 43.3%" /></Es>
+<En><img src="/images/mvc-3-en.jpg" class="absolute mix-blend-multiply" style="left: 42.3%; top: 59.0%; width: 56.1%" /></En>
+<Es><img src="/images/mvc-4-es.jpg" class="absolute mix-blend-multiply" style="left: 54.7%; top: 54.9%; width: 43.3%" /></Es>
 
 ---
 
@@ -677,8 +677,8 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 
 </Es>
 
-<En><img src="/images/10/s025-026-0-en.jpg" class="absolute mix-blend-multiply" style="left: 50.0%; top: 16.9%; width: 48.5%" /></En>
-<Es><img src="/images/10/s025-026-0-es.jpg" class="absolute mix-blend-multiply" style="left: 50.0%; top: 16.9%; width: 45.0%" /></Es>
+<En><img src="/images/mvc-5-en.jpg" class="absolute mix-blend-multiply" style="left: 50.0%; top: 16.9%; width: 48.5%" /></En>
+<Es><img src="/images/mvc-5-es.jpg" class="absolute mix-blend-multiply" style="left: 50.0%; top: 16.9%; width: 45.0%" /></Es>
 
 ---
 
@@ -709,8 +709,8 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 
 </Es>
 
-<En><img src="/images/10/s026-027-0-en.jpg" class="absolute mix-blend-multiply" style="left: 54.0%; top: 67.4%; width: 44.4%" /></En>
-<Es><img src="/images/10/s024-025-0-es.jpg" class="absolute mix-blend-multiply" style="left: 55.2%; top: 68.6%; width: 43.3%" /></Es>
+<En><img src="/images/mvc-6-en.jpg" class="absolute mix-blend-multiply" style="left: 54.0%; top: 67.4%; width: 44.4%" /></En>
+<Es><img src="/images/mvc-4-es.jpg" class="absolute mix-blend-multiply" style="left: 55.2%; top: 68.6%; width: 43.3%" /></Es>
 
 ---
 
@@ -735,7 +735,7 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 
 </Es>
 
-<En><img src="/images/10/s023-024-0-en.jpg" class="absolute mix-blend-multiply" style="left: 42.3%; top: 59.0%; width: 56.1%" /></En>
+<En><img src="/images/mvc-3-en.jpg" class="absolute mix-blend-multiply" style="left: 42.3%; top: 59.0%; width: 56.1%" /></En>
 
 ---
 
@@ -756,15 +756,15 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 
 </Es>
 
-<En><img src="/images/10/s028-029-0-en.png" class="absolute mix-blend-multiply" style="left: 15.1%; top: 48.4%; width: 72.5%" /></En>
-<Es><img src="/images/10/s028-029-0-es.png" class="absolute mix-blend-multiply" style="left: 15.1%; top: 48.4%; width: 72.5%" /></Es>
+<En><img src="/images/pac-en.png" class="absolute mix-blend-multiply" style="left: 15.1%; top: 48.4%; width: 72.5%" /></En>
+<Es><img src="/images/pac-es.png" class="absolute mix-blend-multiply" style="left: 15.1%; top: 48.4%; width: 72.5%" /></Es>
 
 ---
 
 # <T en="PAC" es="PAC" />
 
-<En><img src="/images/10/s029-030-0-en.jpg" class="absolute mix-blend-multiply" style="left: 8.7%; top: 15.0%; width: 86.6%" /></En>
-<Es><img src="/images/10/s029-030-0-es.jpg" class="absolute mix-blend-multiply" style="left: 11.6%; top: 15.0%; width: 88.1%" /></Es>
+<En><img src="/images/pac-2-en.jpg" class="absolute mix-blend-multiply" style="left: 8.7%; top: 15.0%; width: 86.6%" /></En>
+<Es><img src="/images/pac-2-es.jpg" class="absolute mix-blend-multiply" style="left: 11.6%; top: 15.0%; width: 88.1%" /></Es>
 
 ---
 
@@ -799,8 +799,8 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 
 </Es>
 
-<En><img src="/images/10/s030-031-0-en.jpg" class="absolute mix-blend-multiply" style="left: 48.7%; top: 15.0%; width: 51.1%" /></En>
-<Es><img src="/images/10/s030-031-0-es.jpg" class="absolute mix-blend-multiply" style="left: 48.7%; top: 15.0%; width: 51.3%" /></Es>
+<En><img src="/images/pac-3-en.jpg" class="absolute mix-blend-multiply" style="left: 48.7%; top: 15.0%; width: 51.1%" /></En>
+<Es><img src="/images/pac-3-es.jpg" class="absolute mix-blend-multiply" style="left: 48.7%; top: 15.0%; width: 51.3%" /></Es>
 
 ---
 
@@ -836,8 +836,8 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 
 </Es>
 
-<En><img src="/images/10/s031-032-0-en.jpg" class="absolute mix-blend-multiply" style="left: 48.7%; top: 15.0%; width: 51.4%" /></En>
-<Es><img src="/images/10/s031-032-0-es.jpg" class="absolute mix-blend-multiply" style="left: 3.9%; top: 16.9%; width: 95.1%" /></Es>
+<En><img src="/images/pac-4-en.jpg" class="absolute mix-blend-multiply" style="left: 48.7%; top: 15.0%; width: 51.4%" /></En>
+<Es><img src="/images/pac-4-es.jpg" class="absolute mix-blend-multiply" style="left: 3.9%; top: 16.9%; width: 95.1%" /></Es>
 
 ---
 
@@ -868,7 +868,7 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 
 </Es>
 
-<Es><img src="/images/10/s032-033-0-es.jpg" class="absolute mix-blend-multiply" style="left: 45.8%; top: 15.0%; width: 52.5%" /></Es>
+<Es><img src="/images/pac-5-es.jpg" class="absolute mix-blend-multiply" style="left: 45.8%; top: 15.0%; width: 52.5%" /></Es>
 
 ---
 layout: section
@@ -908,8 +908,8 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<En><img src="/images/10/s034-035-0-en.png" class="absolute mix-blend-multiply" style="left: 25.4%; top: 58.8%; width: 49.9%" /></En>
-<Es><img src="/images/10/s034-035-0-es.png" class="absolute mix-blend-multiply" style="left: 25.4%; top: 58.8%; width: 49.9%" /></Es>
+<En><img src="/images/shared-data-en.png" class="absolute mix-blend-multiply" style="left: 25.4%; top: 58.8%; width: 49.9%" /></En>
+<Es><img src="/images/shared-data-es.png" class="absolute mix-blend-multiply" style="left: 25.4%; top: 58.8%; width: 49.9%" /></Es>
 
 ---
 
@@ -934,8 +934,8 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<En><img src="/images/10/s035-036-0-en.png" class="absolute mix-blend-multiply" style="left: 36.7%; top: 69.7%; width: 49.9%" /></En>
-<Es><img src="/images/10/s035-036-0-es.jpg" class="absolute mix-blend-multiply" style="left: 48.1%; top: 68.9%; width: 49.8%" /></Es>
+<En><img src="/images/shared-data-2-en.png" class="absolute mix-blend-multiply" style="left: 36.7%; top: 69.7%; width: 49.9%" /></En>
+<Es><img src="/images/shared-data-2-es.jpg" class="absolute mix-blend-multiply" style="left: 48.1%; top: 68.9%; width: 49.8%" /></Es>
 
 ---
 
@@ -960,8 +960,8 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<En><img src="/images/10/s036-037-0-en.jpg" class="absolute mix-blend-multiply" style="left: 45.4%; top: 68.9%; width: 49.9%" /></En>
-<Es><img src="/images/10/s036-037-0-es.jpg" class="absolute mix-blend-multiply" style="left: 47.2%; top: 66.9%; width: 49.8%" /></Es>
+<En><img src="/images/shared-data-3-en.jpg" class="absolute mix-blend-multiply" style="left: 45.4%; top: 68.9%; width: 49.9%" /></En>
+<Es><img src="/images/shared-data-3-es.jpg" class="absolute mix-blend-multiply" style="left: 47.2%; top: 66.9%; width: 49.8%" /></Es>
 
 ---
 
@@ -997,8 +997,8 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<En><img src="/images/10/s037-038-0-en.jpg" class="absolute mix-blend-multiply" style="left: 50.8%; top: 15.0%; width: 48.1%" /></En>
-<Es><img src="/images/10/s037-038-0-es.jpg" class="absolute mix-blend-multiply" style="left: 51.3%; top: 15.0%; width: 46.8%" /></Es>
+<En><img src="/images/shared-data-4-en.jpg" class="absolute mix-blend-multiply" style="left: 50.8%; top: 15.0%; width: 48.1%" /></En>
+<Es><img src="/images/shared-data-4-es.jpg" class="absolute mix-blend-multiply" style="left: 51.3%; top: 15.0%; width: 46.8%" /></Es>
 
 ---
 
@@ -1027,8 +1027,8 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<En><img src="/images/10/s036-037-0-en.jpg" class="absolute mix-blend-multiply" style="left: 48.1%; top: 69.2%; width: 49.9%" /></En>
-<Es><img src="/images/10/s038-039-0-es.jpg" class="absolute mix-blend-multiply" style="left: 55.9%; top: 74.4%; width: 42.2%" /></Es>
+<En><img src="/images/shared-data-3-en.jpg" class="absolute mix-blend-multiply" style="left: 48.1%; top: 69.2%; width: 49.9%" /></En>
+<Es><img src="/images/shared-data-5-es.jpg" class="absolute mix-blend-multiply" style="left: 55.9%; top: 74.4%; width: 42.2%" /></Es>
 
 ---
 
@@ -1051,8 +1051,8 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<En><img src="/images/10/s039-040-0-en.png" class="absolute mix-blend-multiply" style="left: 16.5%; top: 64.2%; width: 68.3%" /></En>
-<Es><img src="/images/10/s039-040-0-es.png" class="absolute mix-blend-multiply" style="left: 16.5%; top: 64.2%; width: 68.3%" /></Es>
+<En><img src="/images/blackboard-en.png" class="absolute mix-blend-multiply" style="left: 16.5%; top: 64.2%; width: 68.3%" /></En>
+<Es><img src="/images/blackboard-es.png" class="absolute mix-blend-multiply" style="left: 16.5%; top: 64.2%; width: 68.3%" /></Es>
 
 ---
 
@@ -1075,8 +1075,8 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<En><img src="/images/10/s040-041-0-en.png" class="absolute mix-blend-multiply" style="left: 16.5%; top: 64.2%; width: 68.3%" /></En>
-<Es><img src="/images/10/s039-040-0-es.png" class="absolute mix-blend-multiply" style="left: 16.5%; top: 64.2%; width: 68.3%" /></Es>
+<En><img src="/images/blackboard-2-en.png" class="absolute mix-blend-multiply" style="left: 16.5%; top: 64.2%; width: 68.3%" /></En>
+<Es><img src="/images/blackboard-es.png" class="absolute mix-blend-multiply" style="left: 16.5%; top: 64.2%; width: 68.3%" /></Es>
 
 ---
 
@@ -1099,8 +1099,8 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<En><img src="/images/10/s040-041-0-en.png" class="absolute mix-blend-multiply" style="left: 16.5%; top: 64.2%; width: 68.3%" /></En>
-<Es><img src="/images/10/s039-040-0-es.png" class="absolute mix-blend-multiply" style="left: 16.5%; top: 64.2%; width: 68.3%" /></Es>
+<En><img src="/images/blackboard-2-en.png" class="absolute mix-blend-multiply" style="left: 16.5%; top: 64.2%; width: 68.3%" /></En>
+<Es><img src="/images/blackboard-es.png" class="absolute mix-blend-multiply" style="left: 16.5%; top: 64.2%; width: 68.3%" /></Es>
 
 ---
 
@@ -1137,8 +1137,8 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<En><img src="/images/10/s042-043-0-en.jpg" class="absolute mix-blend-multiply" style="left: 48.2%; top: 19.8%; width: 50.9%" /></En>
-<Es><img src="/images/10/s042-043-0-es.jpg" class="absolute mix-blend-multiply" style="left: 48.1%; top: 15.0%; width: 50.5%" /></Es>
+<En><img src="/images/blackboard-3-en.jpg" class="absolute mix-blend-multiply" style="left: 48.2%; top: 19.8%; width: 50.9%" /></En>
+<Es><img src="/images/blackboard-3-es.jpg" class="absolute mix-blend-multiply" style="left: 48.1%; top: 15.0%; width: 50.5%" /></Es>
 
 ---
 
@@ -1165,8 +1165,8 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<En><img src="/images/10/s043-044-0-en.jpg" class="absolute mix-blend-multiply" style="left: 39.4%; top: 15.0%; width: 60.6%" /></En>
-<Es><img src="/images/10/s043-044-0-es.png" class="absolute mix-blend-multiply" style="left: 36.0%; top: 15.0%; width: 64.0%" /></Es>
+<En><img src="/images/blackboard-4-en.jpg" class="absolute mix-blend-multiply" style="left: 39.4%; top: 15.0%; width: 60.6%" /></En>
+<Es><img src="/images/blackboard-4-es.png" class="absolute mix-blend-multiply" style="left: 36.0%; top: 15.0%; width: 64.0%" /></Es>
 
 ---
 
@@ -1187,10 +1187,10 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<En><img src="/images/10/s044-045-0-en.png" class="absolute mix-blend-multiply" style="left: 53.7%; top: 43.5%; width: 23.9%" /></En>
-<Es><img src="/images/10/s044-045-0-es.png" class="absolute mix-blend-multiply" style="left: 26.7%; top: 56.7%; width: 23.9%" /></Es>
-<En><img src="/images/10/s044-045-1-en.png" class="absolute mix-blend-multiply" style="left: 77.6%; top: 52.4%; width: 15.8%" /></En>
-<Es><img src="/images/10/s044-045-1-es.png" class="absolute mix-blend-multiply" style="left: 50.7%; top: 65.1%; width: 15.8%" /></Es>
+<En><img src="/images/rule-based-systems-en.png" class="absolute mix-blend-multiply" style="left: 53.7%; top: 43.5%; width: 23.9%" /></En>
+<Es><img src="/images/rule-based-systems-es.png" class="absolute mix-blend-multiply" style="left: 26.7%; top: 56.7%; width: 23.9%" /></Es>
+<En><img src="/images/rule-based-systems-2-en.png" class="absolute mix-blend-multiply" style="left: 77.6%; top: 52.4%; width: 15.8%" /></En>
+<Es><img src="/images/rule-based-systems-2-es.png" class="absolute mix-blend-multiply" style="left: 50.7%; top: 65.1%; width: 15.8%" /></Es>
 
 ---
 
@@ -1213,10 +1213,10 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<En><img src="/images/10/s045-046-0-en.png" class="absolute mix-blend-multiply" style="left: 45.0%; top: 66.8%; width: 23.9%" /></En>
-<Es><img src="/images/10/s045-046-0-es.png" class="absolute mix-blend-multiply" style="left: 46.5%; top: 69.7%; width: 17.7%" /></Es>
-<En><img src="/images/10/s045-046-1-en.png" class="absolute mix-blend-multiply" style="left: 69.0%; top: 75.5%; width: 15.8%" /></En>
-<Es><img src="/images/10/s045-046-1-es.png" class="absolute mix-blend-multiply" style="left: 70.5%; top: 78.0%; width: 15.8%" /></Es>
+<En><img src="/images/rule-based-systems-3-en.png" class="absolute mix-blend-multiply" style="left: 45.0%; top: 66.8%; width: 23.9%" /></En>
+<Es><img src="/images/rule-based-systems-3-es.png" class="absolute mix-blend-multiply" style="left: 46.5%; top: 69.7%; width: 17.7%" /></Es>
+<En><img src="/images/rule-based-systems-4-en.png" class="absolute mix-blend-multiply" style="left: 69.0%; top: 75.5%; width: 15.8%" /></En>
+<Es><img src="/images/rule-based-systems-4-es.png" class="absolute mix-blend-multiply" style="left: 70.5%; top: 78.0%; width: 15.8%" /></Es>
 
 ---
 
@@ -1242,10 +1242,10 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<En><img src="/images/10/s046-047-0-en.png" class="absolute mix-blend-multiply" style="left: 44.8%; top: 66.6%; width: 24.1%" /></En>
-<Es><img src="/images/10/s046-047-0-es.png" class="absolute mix-blend-multiply" style="left: 46.5%; top: 68.7%; width: 23.9%" /></Es>
-<En><img src="/images/10/s045-046-1-en.png" class="absolute mix-blend-multiply" style="left: 69.0%; top: 75.5%; width: 15.8%" /></En>
-<Es><img src="/images/10/s046-047-1-es.png" class="absolute mix-blend-multiply" style="left: 70.5%; top: 76.8%; width: 15.8%" /></Es>
+<En><img src="/images/rule-based-systems-5-en.png" class="absolute mix-blend-multiply" style="left: 44.8%; top: 66.6%; width: 24.1%" /></En>
+<Es><img src="/images/rule-based-systems-5-es.png" class="absolute mix-blend-multiply" style="left: 46.5%; top: 68.7%; width: 23.9%" /></Es>
+<En><img src="/images/rule-based-systems-4-en.png" class="absolute mix-blend-multiply" style="left: 69.0%; top: 75.5%; width: 15.8%" /></En>
+<Es><img src="/images/rule-based-systems-6-es.png" class="absolute mix-blend-multiply" style="left: 70.5%; top: 76.8%; width: 15.8%" /></Es>
 
 ---
 
@@ -1284,8 +1284,8 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<En><img src="/images/10/s047-048-0-en.png" class="absolute mix-blend-multiply" style="left: 49.9%; top: 20.1%; width: 44.7%" /></En>
-<Es><img src="/images/10/s047-048-0-es.png" class="absolute mix-blend-multiply" style="left: 55.0%; top: 15.0%; width: 45.0%" /></Es>
+<En><img src="/images/rule-based-systems-7-en.png" class="absolute mix-blend-multiply" style="left: 49.9%; top: 20.1%; width: 44.7%" /></En>
+<Es><img src="/images/rule-based-systems-7-es.png" class="absolute mix-blend-multiply" style="left: 55.0%; top: 15.0%; width: 45.0%" /></Es>
 
 ---
 
@@ -1316,7 +1316,7 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<Es><img src="/images/10/s048-049-0-es.png" class="absolute mix-blend-multiply" style="left: 57.2%; top: 17.6%; width: 40.0%" /></Es>
+<Es><img src="/images/rule-based-systems-8-es.png" class="absolute mix-blend-multiply" style="left: 57.2%; top: 17.6%; width: 40.0%" /></Es>
 
 ---
 layout: section
@@ -1354,8 +1354,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/10/s050-051-0-en.png" class="absolute mix-blend-multiply" style="left: 31.3%; top: 77.6%; width: 41.2%" /></En>
-<Es><img src="/images/10/s050-051-0-es.png" class="absolute mix-blend-multiply" style="left: 52.3%; top: 36.0%; width: 41.2%" /></Es>
+<En><img src="/images/call-return-en.png" class="absolute mix-blend-multiply" style="left: 31.3%; top: 77.6%; width: 41.2%" /></En>
+<Es><img src="/images/call-return-es.png" class="absolute mix-blend-multiply" style="left: 52.3%; top: 36.0%; width: 41.2%" /></Es>
 
 ---
 
@@ -1382,7 +1382,7 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<img src="/images/10/s051-052-0.png" class="absolute mix-blend-multiply" style="left: 31.3%; top: 77.6%; width: 41.2%" />
+<img src="/images/call-return-2.png" class="absolute mix-blend-multiply" style="left: 31.3%; top: 77.6%; width: 41.2%" />
 
 ---
 
@@ -1436,8 +1436,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/10/s053-054-0-en.jpg" class="absolute mix-blend-multiply" style="left: 37.8%; top: 60.0%; width: 47.9%" /></En>
-<Es><img src="/images/10/s053-054-0-es.jpg" class="absolute mix-blend-multiply" style="left: 38.2%; top: 60.0%; width: 47.5%" /></Es>
+<En><img src="/images/client-server-en.jpg" class="absolute mix-blend-multiply" style="left: 37.8%; top: 60.0%; width: 47.9%" /></En>
+<Es><img src="/images/client-server-es.jpg" class="absolute mix-blend-multiply" style="left: 38.2%; top: 60.0%; width: 47.5%" /></Es>
 
 ---
 
@@ -1460,8 +1460,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/10/s053-054-0-en.jpg" class="absolute mix-blend-multiply" style="left: 37.8%; top: 60.0%; width: 47.9%" /></En>
-<Es><img src="/images/10/s054-055-0-es.jpg" class="absolute mix-blend-multiply" style="left: 38.2%; top: 60.0%; width: 47.5%" /></Es>
+<En><img src="/images/client-server-en.jpg" class="absolute mix-blend-multiply" style="left: 37.8%; top: 60.0%; width: 47.9%" /></En>
+<Es><img src="/images/client-server-2-es.jpg" class="absolute mix-blend-multiply" style="left: 38.2%; top: 60.0%; width: 47.5%" /></Es>
 
 ---
 
@@ -1488,8 +1488,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/10/s053-054-0-en.jpg" class="absolute mix-blend-multiply" style="left: 37.8%; top: 60.0%; width: 47.9%" /></En>
-<Es><img src="/images/10/s055-056-0-es.jpg" class="absolute mix-blend-multiply" style="left: 38.2%; top: 69.3%; width: 38.9%" /></Es>
+<En><img src="/images/client-server-en.jpg" class="absolute mix-blend-multiply" style="left: 37.8%; top: 60.0%; width: 47.9%" /></En>
+<Es><img src="/images/client-server-3-es.jpg" class="absolute mix-blend-multiply" style="left: 38.2%; top: 69.3%; width: 38.9%" /></Es>
 
 ---
 
@@ -1529,8 +1529,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/10/s056-057-0-en.png" class="absolute mix-blend-multiply" style="left: 47.7%; top: 20.2%; width: 51.1%" /></En>
-<Es><img src="/images/10/s056-057-0-es.jpg" class="absolute mix-blend-multiply" style="left: 49.9%; top: 20.1%; width: 46.5%" /></Es>
+<En><img src="/images/client-server-4-en.png" class="absolute mix-blend-multiply" style="left: 47.7%; top: 20.2%; width: 51.1%" /></En>
+<Es><img src="/images/client-server-4-es.jpg" class="absolute mix-blend-multiply" style="left: 49.9%; top: 20.1%; width: 46.5%" /></Es>
 
 ---
 
@@ -1553,7 +1553,7 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<Es><img src="/images/10/s055-056-0-es.jpg" class="absolute mix-blend-multiply" style="left: 38.2%; top: 69.3%; width: 38.9%" /></Es>
+<Es><img src="/images/client-server-3-es.jpg" class="absolute mix-blend-multiply" style="left: 38.2%; top: 69.3%; width: 38.9%" /></Es>
 
 ---
 
@@ -1574,8 +1574,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/10/s058-059-0-en.jpg" class="absolute mix-blend-multiply" style="left: 38.2%; top: 60.0%; width: 47.5%" /></En>
-<Es><img src="/images/10/s054-055-0-es.jpg" class="absolute mix-blend-multiply" style="left: 38.2%; top: 60.0%; width: 47.5%" /></Es>
+<En><img src="/images/client-server-stateless-en.jpg" class="absolute mix-blend-multiply" style="left: 38.2%; top: 60.0%; width: 47.5%" /></En>
+<Es><img src="/images/client-server-2-es.jpg" class="absolute mix-blend-multiply" style="left: 38.2%; top: 60.0%; width: 47.5%" /></Es>
 
 ---
 
@@ -1621,8 +1621,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/10/s060-061-0-en.jpg" class="absolute mix-blend-multiply" style="left: 23.4%; top: 47.4%; width: 56.9%" /></En>
-<Es><img src="/images/10/s060-061-0-es.jpg" class="absolute mix-blend-multiply" style="left: 23.4%; top: 49.3%; width: 56.9%" /></Es>
+<En><img src="/images/replicated-server-en.jpg" class="absolute mix-blend-multiply" style="left: 23.4%; top: 47.4%; width: 56.9%" /></En>
+<Es><img src="/images/replicated-server-es.jpg" class="absolute mix-blend-multiply" style="left: 23.4%; top: 49.3%; width: 56.9%" /></Es>
 
 ---
 
@@ -1670,8 +1670,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/10/s062-063-0-en.jpg" class="absolute mix-blend-multiply" style="left: 23.4%; top: 61.0%; width: 46.1%" /></En>
-<Es><img src="/images/10/s062-063-0-es.jpg" class="absolute mix-blend-multiply" style="left: 23.4%; top: 61.0%; width: 46.1%" /></Es>
+<En><img src="/images/client-server-with-cache-en.jpg" class="absolute mix-blend-multiply" style="left: 23.4%; top: 61.0%; width: 46.1%" /></En>
+<Es><img src="/images/client-server-with-cache-es.jpg" class="absolute mix-blend-multiply" style="left: 23.4%; top: 61.0%; width: 46.1%" /></Es>
 
 ---
 
@@ -1729,8 +1729,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/10/s064-065-0-en.png" class="absolute mix-blend-multiply" style="left: 48.2%; top: 20.1%; width: 48.0%" /></En>
-<Es><img src="/images/10/s064-065-0-es.png" class="absolute mix-blend-multiply" style="left: 48.2%; top: 20.1%; width: 42.0%" /></Es>
+<En><img src="/images/client-server-with-cache-2-en.png" class="absolute mix-blend-multiply" style="left: 48.2%; top: 20.1%; width: 48.0%" /></En>
+<Es><img src="/images/client-server-with-cache-2-es.png" class="absolute mix-blend-multiply" style="left: 48.2%; top: 20.1%; width: 42.0%" /></Es>
 
 ---
 
@@ -1742,9 +1742,9 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/10/s065-066-0-en.png" class="absolute mix-blend-multiply" style="left: 15.9%; top: 46.8%; width: 63.7%" /></En>
-<Es><img src="/images/10/s065-066-0-es.png" class="absolute mix-blend-multiply" style="left: 21.2%; top: 57.9%; width: 36.5%" /></Es>
-<Es><img src="/images/10/s065-066-1-es.png" class="absolute mix-blend-multiply" style="left: 59.0%; top: 57.2%; width: 25.8%" /></Es>
+<En><img src="/images/event-driven-architecture-eda-en.png" class="absolute mix-blend-multiply" style="left: 15.9%; top: 46.8%; width: 63.7%" /></En>
+<Es><img src="/images/event-driven-architecture-eda-es.png" class="absolute mix-blend-multiply" style="left: 21.2%; top: 57.9%; width: 36.5%" /></Es>
+<Es><img src="/images/event-driven-architecture-eda-2-es.png" class="absolute mix-blend-multiply" style="left: 59.0%; top: 57.2%; width: 25.8%" /></Es>
 
 ---
 
@@ -1779,8 +1779,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/10/s066-067-0-en.png" class="absolute mix-blend-multiply" style="left: 37.1%; top: 82.8%; width: 48.6%" /></En>
-<Es><img src="/images/10/s066-067-0-es.png" class="absolute mix-blend-multiply" style="left: 38.3%; top: 84.6%; width: 48.7%" /></Es>
+<En><img src="/images/event-driven-architecture-en.png" class="absolute mix-blend-multiply" style="left: 37.1%; top: 82.8%; width: 48.6%" /></En>
+<Es><img src="/images/event-driven-architecture-es.png" class="absolute mix-blend-multiply" style="left: 38.3%; top: 84.6%; width: 48.7%" /></Es>
 
 ---
 
@@ -1807,8 +1807,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/10/s066-067-0-en.png" class="absolute mix-blend-multiply" style="left: 37.1%; top: 82.8%; width: 48.6%" /></En>
-<Es><img src="/images/10/s066-067-0-es.png" class="absolute mix-blend-multiply" style="left: 38.3%; top: 84.6%; width: 48.7%" /></Es>
+<En><img src="/images/event-driven-architecture-en.png" class="absolute mix-blend-multiply" style="left: 37.1%; top: 82.8%; width: 48.6%" /></En>
+<Es><img src="/images/event-driven-architecture-es.png" class="absolute mix-blend-multiply" style="left: 38.3%; top: 84.6%; width: 48.7%" /></Es>
 
 ---
 
@@ -1845,8 +1845,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/10/s068-069-0-en.png" class="absolute mix-blend-multiply" style="left: 38.3%; top: 20.0%; width: 48.7%" /></En>
-<Es><img src="/images/10/s068-069-0-es.png" class="absolute mix-blend-multiply" style="left: 38.3%; top: 20.1%; width: 48.7%" /></Es>
+<En><img src="/images/event-driven-architecture-2-en.png" class="absolute mix-blend-multiply" style="left: 38.3%; top: 20.0%; width: 48.7%" /></En>
+<Es><img src="/images/event-driven-architecture-2-es.png" class="absolute mix-blend-multiply" style="left: 38.3%; top: 20.1%; width: 48.7%" /></Es>
 
 ---
 
@@ -1879,8 +1879,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/10/s069-070-0-en.png" class="absolute mix-blend-multiply" style="left: 38.3%; top: 84.6%; width: 48.7%" /></En>
-<Es><img src="/images/10/s066-067-0-es.png" class="absolute mix-blend-multiply" style="left: 38.3%; top: 84.6%; width: 48.7%" /></Es>
+<En><img src="/images/event-driven-architecture-3-en.png" class="absolute mix-blend-multiply" style="left: 38.3%; top: 84.6%; width: 48.7%" /></En>
+<Es><img src="/images/event-driven-architecture-es.png" class="absolute mix-blend-multiply" style="left: 38.3%; top: 84.6%; width: 48.7%" /></Es>
 
 ---
 
@@ -1897,10 +1897,10 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/10/s070-071-0-en.png" class="absolute mix-blend-multiply" style="left: 16.7%; top: 43.2%; width: 50.9%" /></En>
-<Es><img src="/images/10/s070-071-0-es.png" class="absolute mix-blend-multiply" style="left: 17.3%; top: 57.9%; width: 50.9%" /></Es>
-<En><img src="/images/10/s070-071-1-en.png" class="absolute mix-blend-multiply" style="left: 77.7%; top: 42.1%; width: 16.0%" /></En>
-<Es><img src="/images/10/s070-071-1-es.png" class="absolute mix-blend-multiply" style="left: 69.6%; top: 74.7%; width: 16.4%" /></Es>
+<En><img src="/images/publish-subscribe-en.png" class="absolute mix-blend-multiply" style="left: 16.7%; top: 43.2%; width: 50.9%" /></En>
+<Es><img src="/images/publish-subscribe-es.png" class="absolute mix-blend-multiply" style="left: 17.3%; top: 57.9%; width: 50.9%" /></Es>
+<En><img src="/images/publish-subscribe-2-en.png" class="absolute mix-blend-multiply" style="left: 77.7%; top: 42.1%; width: 16.0%" /></En>
+<Es><img src="/images/publish-subscribe-2-es.png" class="absolute mix-blend-multiply" style="left: 69.6%; top: 74.7%; width: 16.4%" /></Es>
 
 ---
 
@@ -1933,9 +1933,9 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/10/s071-072-0-en.png" class="absolute mix-blend-multiply" style="left: 50.8%; top: 15.0%; width: 47.8%" /></En>
-<En><img src="/images/10/s071-072-1-en.png" class="absolute mix-blend-multiply" style="left: 84.1%; top: 34.7%; width: 13.7%" /></En>
-<Es><img src="/images/10/s071-072-0-es.png" class="absolute mix-blend-multiply" style="left: 37.3%; top: 78.7%; width: 47.8%" /></Es>
+<En><img src="/images/publish-subscribe-3-en.png" class="absolute mix-blend-multiply" style="left: 50.8%; top: 15.0%; width: 47.8%" /></En>
+<En><img src="/images/publish-subscribe-4-en.png" class="absolute mix-blend-multiply" style="left: 84.1%; top: 34.7%; width: 13.7%" /></En>
+<Es><img src="/images/publish-subscribe-3-es.png" class="absolute mix-blend-multiply" style="left: 37.3%; top: 78.7%; width: 47.8%" /></Es>
 
 ---
 
@@ -1963,9 +1963,9 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/10/s071-072-0-en.png" class="absolute mix-blend-multiply" style="left: 50.8%; top: 15.0%; width: 47.8%" /></En>
-<En><img src="/images/10/s071-072-1-en.png" class="absolute mix-blend-multiply" style="left: 84.1%; top: 34.7%; width: 13.7%" /></En>
-<Es><img src="/images/10/s071-072-0-es.png" class="absolute mix-blend-multiply" style="left: 37.3%; top: 78.7%; width: 47.8%" /></Es>
+<En><img src="/images/publish-subscribe-3-en.png" class="absolute mix-blend-multiply" style="left: 50.8%; top: 15.0%; width: 47.8%" /></En>
+<En><img src="/images/publish-subscribe-4-en.png" class="absolute mix-blend-multiply" style="left: 84.1%; top: 34.7%; width: 13.7%" /></En>
+<Es><img src="/images/publish-subscribe-3-es.png" class="absolute mix-blend-multiply" style="left: 37.3%; top: 78.7%; width: 47.8%" /></Es>
 
 ---
 
@@ -2003,8 +2003,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/10/s073-074-0-en.png" class="absolute mix-blend-multiply" style="left: 49.4%; top: 15.0%; width: 49.1%" /></En>
-<Es><img src="/images/10/s073-074-0-es.png" class="absolute mix-blend-multiply" style="left: 37.3%; top: 19.9%; width: 53.9%" /></Es>
+<En><img src="/images/publish-subscribe-5-en.png" class="absolute mix-blend-multiply" style="left: 49.4%; top: 15.0%; width: 49.1%" /></En>
+<Es><img src="/images/publish-subscribe-5-es.png" class="absolute mix-blend-multiply" style="left: 37.3%; top: 19.9%; width: 53.9%" /></Es>
 
 ---
 
@@ -2030,7 +2030,7 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<img src="/images/10/s074-075-0.jpg" class="absolute mix-blend-multiply" style="left: 55.4%; top: 65.6%; width: 31.4%" />
+<img src="/images/actor-models.jpg" class="absolute mix-blend-multiply" style="left: 55.4%; top: 65.6%; width: 31.4%" />
 
 ---
 
@@ -2057,7 +2057,7 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<img src="/images/10/s074-075-0.jpg" class="absolute mix-blend-multiply" style="left: 55.4%; top: 65.6%; width: 31.4%" />
+<img src="/images/actor-models.jpg" class="absolute mix-blend-multiply" style="left: 55.4%; top: 65.6%; width: 31.4%" />
 
 ---
 
@@ -2088,7 +2088,7 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<img src="/images/10/s074-075-0.jpg" class="absolute mix-blend-multiply" style="left: 55.4%; top: 65.6%; width: 31.4%" />
+<img src="/images/actor-models.jpg" class="absolute mix-blend-multiply" style="left: 55.4%; top: 65.6%; width: 31.4%" />
 
 ---
 
@@ -2118,8 +2118,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/10/s074-075-0.jpg" class="absolute mix-blend-multiply" style="left: 55.4%; top: 65.6%; width: 31.4%" /></En>
-<Es><img src="/images/10/s077-078-0-es.jpg" class="absolute mix-blend-multiply" style="left: 55.1%; top: 69.6%; width: 31.3%" /></Es>
+<En><img src="/images/actor-models.jpg" class="absolute mix-blend-multiply" style="left: 55.4%; top: 65.6%; width: 31.4%" /></En>
+<Es><img src="/images/actor-models-2-es.jpg" class="absolute mix-blend-multiply" style="left: 55.1%; top: 69.6%; width: 31.3%" /></Es>
 
 ---
 
@@ -2153,8 +2153,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/10/s078-079-0-en.png" class="absolute mix-blend-multiply" style="left: 5.9%; top: 20.2%; width: 45.1%" /></En>
-<Es><img src="/images/10/s078-079-0-es.jpg" class="absolute mix-blend-multiply" style="left: 52.0%; top: 20.1%; width: 45.7%" /></Es>
+<En><img src="/images/actor-models-3-en.png" class="absolute mix-blend-multiply" style="left: 5.9%; top: 20.2%; width: 45.1%" /></En>
+<Es><img src="/images/actor-models-3-es.jpg" class="absolute mix-blend-multiply" style="left: 52.0%; top: 20.1%; width: 45.7%" /></Es>
 
 ---
 
@@ -2181,7 +2181,7 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<img src="/images/10/s074-075-0.jpg" class="absolute mix-blend-multiply" style="left: 55.4%; top: 65.6%; width: 31.4%" />
+<img src="/images/actor-models.jpg" class="absolute mix-blend-multiply" style="left: 55.4%; top: 65.6%; width: 31.4%" />
 
 ---
 
@@ -2204,8 +2204,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/10/s080-081-0-en.png" class="absolute mix-blend-multiply" style="left: 20.9%; top: 54.7%; width: 58.1%" /></En>
-<Es><img src="/images/10/s080-081-0-es.png" class="absolute mix-blend-multiply" style="left: 20.9%; top: 54.7%; width: 58.1%" /></Es>
+<En><img src="/images/cqrs-en.png" class="absolute mix-blend-multiply" style="left: 20.9%; top: 54.7%; width: 58.1%" /></En>
+<Es><img src="/images/cqrs-es.png" class="absolute mix-blend-multiply" style="left: 20.9%; top: 54.7%; width: 58.1%" /></Es>
 
 ---
 
@@ -2220,9 +2220,9 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </En>
 
-<En><img src="/images/10/s081-082-0-en.png" class="absolute mix-blend-multiply" style="left: 20.9%; top: 54.6%; width: 58.1%" /></En>
-<Es><img src="/images/10/s081-082-0-es.png" class="absolute mix-blend-multiply" style="left: 5.4%; top: 27.5%; width: 69.5%" /></Es>
-<Es><img src="/images/10/s081-082-1-es.png" class="absolute mix-blend-multiply" style="left: 20.9%; top: 54.6%; width: 58.1%" /></Es>
+<En><img src="/images/cqrs-2-en.png" class="absolute mix-blend-multiply" style="left: 20.9%; top: 54.6%; width: 58.1%" /></En>
+<Es><img src="/images/cqrs-2-es.png" class="absolute mix-blend-multiply" style="left: 5.4%; top: 27.5%; width: 69.5%" /></Es>
+<Es><img src="/images/cqrs-3-es.png" class="absolute mix-blend-multiply" style="left: 20.9%; top: 54.6%; width: 58.1%" /></Es>
 
 ---
 
@@ -2256,8 +2256,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/10/s082-083-0-en.png" class="absolute mix-blend-multiply" style="left: 8.7%; top: 19.0%; width: 88.6%" /></En>
-<Es><img src="/images/10/s082-083-0-es.png" class="absolute mix-blend-multiply" style="left: 20.7%; top: 18.3%; width: 78.2%" /></Es>
+<En><img src="/images/cqrs-4-en.png" class="absolute mix-blend-multiply" style="left: 8.7%; top: 19.0%; width: 88.6%" /></En>
+<Es><img src="/images/cqrs-4-es.png" class="absolute mix-blend-multiply" style="left: 20.7%; top: 18.3%; width: 78.2%" /></Es>
 
 ---
 
@@ -2279,8 +2279,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/10/s083-084-0-en.png" class="absolute mix-blend-multiply" style="left: 21.2%; top: 48.8%; width: 48.9%" /></En>
-<Es><img src="/images/10/s083-084-0-es.png" class="absolute mix-blend-multiply" style="left: 20.7%; top: 58.2%; width: 48.9%" /></Es>
+<En><img src="/images/event-sourcing-en.png" class="absolute mix-blend-multiply" style="left: 21.2%; top: 48.8%; width: 48.9%" /></En>
+<Es><img src="/images/event-sourcing-es.png" class="absolute mix-blend-multiply" style="left: 20.7%; top: 58.2%; width: 48.9%" /></Es>
 
 ---
 
@@ -2305,8 +2305,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/10/s084-085-0-en.png" class="absolute mix-blend-multiply" style="left: 20.7%; top: 58.2%; width: 48.9%" /></En>
-<Es><img src="/images/10/s083-084-0-es.png" class="absolute mix-blend-multiply" style="left: 20.7%; top: 58.2%; width: 48.9%" /></Es>
+<En><img src="/images/event-sourcing-2-en.png" class="absolute mix-blend-multiply" style="left: 20.7%; top: 58.2%; width: 48.9%" /></En>
+<Es><img src="/images/event-sourcing-es.png" class="absolute mix-blend-multiply" style="left: 20.7%; top: 58.2%; width: 48.9%" /></Es>
 
 ---
 
@@ -2343,10 +2343,10 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/10/s085-086-0-en.png" class="absolute mix-blend-multiply" style="left: 15.6%; top: 20.2%; width: 14.6%" /></En>
-<Es><img src="/images/10/s085-086-0-es.png" class="absolute mix-blend-multiply" style="left: 14.9%; top: 17.4%; width: 10.6%" /></Es>
-<En><img src="/images/10/s085-086-1-en.png" class="absolute mix-blend-multiply" style="left: 47.9%; top: 19.0%; width: 43.6%" /></En>
-<Es><img src="/images/10/s085-086-1-es.png" class="absolute mix-blend-multiply" style="left: 52.0%; top: 17.4%; width: 46.4%" /></Es>
+<En><img src="/images/event-sourcing-3-en.png" class="absolute mix-blend-multiply" style="left: 15.6%; top: 20.2%; width: 14.6%" /></En>
+<Es><img src="/images/event-sourcing-3-es.png" class="absolute mix-blend-multiply" style="left: 14.9%; top: 17.4%; width: 10.6%" /></Es>
+<En><img src="/images/event-sourcing-4-en.png" class="absolute mix-blend-multiply" style="left: 47.9%; top: 19.0%; width: 43.6%" /></En>
+<Es><img src="/images/event-sourcing-4-es.png" class="absolute mix-blend-multiply" style="left: 52.0%; top: 17.4%; width: 46.4%" /></Es>
 
 ---
 
@@ -2404,8 +2404,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s088-089-0-en.png" class="absolute mix-blend-multiply" style="left: 53.7%; top: 33.7%; width: 34.7%" /></En>
-<Es><img src="/images/10/s088-089-0-es.png" class="absolute mix-blend-multiply" style="left: 30.6%; top: 56.9%; width: 34.7%" /></Es>
+<En><img src="/images/plugins-en.png" class="absolute mix-blend-multiply" style="left: 53.7%; top: 33.7%; width: 34.7%" /></En>
+<Es><img src="/images/plugins-es.png" class="absolute mix-blend-multiply" style="left: 30.6%; top: 56.9%; width: 34.7%" /></Es>
 
 ---
 
@@ -2432,8 +2432,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s089-090-0-en.png" class="absolute mix-blend-multiply" style="left: 50.7%; top: 68.4%; width: 34.8%" /></En>
-<Es><img src="/images/10/s089-090-0-es.png" class="absolute mix-blend-multiply" style="left: 38.3%; top: 68.4%; width: 34.8%" /></Es>
+<En><img src="/images/plugins-2-en.png" class="absolute mix-blend-multiply" style="left: 50.7%; top: 68.4%; width: 34.8%" /></En>
+<Es><img src="/images/plugins-2-es.png" class="absolute mix-blend-multiply" style="left: 38.3%; top: 68.4%; width: 34.8%" /></Es>
 
 ---
 
@@ -2458,8 +2458,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s090-091-0-en.png" class="absolute mix-blend-multiply" style="left: 51.9%; top: 67.1%; width: 34.7%" /></En>
-<Es><img src="/images/10/s090-091-0-es.png" class="absolute mix-blend-multiply" style="left: 45.4%; top: 68.4%; width: 34.8%" /></Es>
+<En><img src="/images/plugins-3-en.png" class="absolute mix-blend-multiply" style="left: 51.9%; top: 67.1%; width: 34.7%" /></En>
+<Es><img src="/images/plugins-3-es.png" class="absolute mix-blend-multiply" style="left: 45.4%; top: 68.4%; width: 34.8%" /></Es>
 
 ---
 
@@ -2493,8 +2493,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s091-092-0-en.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 48.7%" /></En>
-<Es><img src="/images/10/s091-092-0-es.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 49.4%" /></Es>
+<En><img src="/images/plugins-4-en.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 48.7%" /></En>
+<Es><img src="/images/plugins-4-es.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 49.4%" /></Es>
 
 ---
 
@@ -2538,8 +2538,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s093-094-0-en.png" class="absolute mix-blend-multiply" style="left: 15.9%; top: 50.5%; width: 70.5%" /></En>
-<Es><img src="/images/10/s093-094-0-es.png" class="absolute mix-blend-multiply" style="left: 19.4%; top: 50.5%; width: 70.5%" /></Es>
+<En><img src="/images/microkernel-en.png" class="absolute mix-blend-multiply" style="left: 15.9%; top: 50.5%; width: 70.5%" /></En>
+<Es><img src="/images/microkernel-es.png" class="absolute mix-blend-multiply" style="left: 19.4%; top: 50.5%; width: 70.5%" /></Es>
 
 ---
 
@@ -2566,8 +2566,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s094-095-0-en.png" class="absolute mix-blend-multiply" style="left: 16.1%; top: 70.1%; width: 70.5%" /></En>
-<Es><img src="/images/10/s094-095-0-es.png" class="absolute mix-blend-multiply" style="left: 16.1%; top: 70.1%; width: 70.5%" /></Es>
+<En><img src="/images/microkernel-2-en.png" class="absolute mix-blend-multiply" style="left: 16.1%; top: 70.1%; width: 70.5%" /></En>
+<Es><img src="/images/microkernel-2-es.png" class="absolute mix-blend-multiply" style="left: 16.1%; top: 70.1%; width: 70.5%" /></Es>
 
 ---
 
@@ -2590,7 +2590,7 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s095-096-0-en.png" class="absolute mix-blend-multiply" style="left: 20.1%; top: 52.5%; width: 70.4%" /></En>
+<En><img src="/images/microkernel-3-en.png" class="absolute mix-blend-multiply" style="left: 20.1%; top: 52.5%; width: 70.4%" /></En>
 
 ---
 
@@ -2629,8 +2629,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s096-097-0-en.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 48.4%" /></En>
-<Es><img src="/images/10/s096-097-0-es.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 45.4%" /></Es>
+<En><img src="/images/microkernel-4-en.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 48.4%" /></En>
+<Es><img src="/images/microkernel-4-es.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 45.4%" /></Es>
 
 ---
 
@@ -2678,8 +2678,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s098-099-0-en.png" class="absolute mix-blend-multiply" style="left: 59.9%; top: 58.6%; width: 33.2%" /></En>
-<Es><img src="/images/10/s098-099-0-es.png" class="absolute mix-blend-multiply" style="left: 64.9%; top: 65.9%; width: 33.2%" /></Es>
+<En><img src="/images/reflection-en.png" class="absolute mix-blend-multiply" style="left: 59.9%; top: 58.6%; width: 33.2%" /></En>
+<Es><img src="/images/reflection-es.png" class="absolute mix-blend-multiply" style="left: 64.9%; top: 65.9%; width: 33.2%" /></Es>
 
 ---
 
@@ -2700,8 +2700,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s099-100-0-en.png" class="absolute mix-blend-multiply" style="left: 60.9%; top: 48.4%; width: 33.2%" /></En>
-<Es><img src="/images/10/s099-100-0-es.png" class="absolute mix-blend-multiply" style="left: 51.5%; top: 65.3%; width: 33.2%" /></Es>
+<En><img src="/images/reflection-2-en.png" class="absolute mix-blend-multiply" style="left: 60.9%; top: 48.4%; width: 33.2%" /></En>
+<Es><img src="/images/reflection-2-es.png" class="absolute mix-blend-multiply" style="left: 51.5%; top: 65.3%; width: 33.2%" /></Es>
 
 ---
 
@@ -2732,8 +2732,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s100-101-0-en.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 45.1%" /></En>
-<Es><img src="/images/10/s100-101-0-es.png" class="absolute mix-blend-multiply" style="left: 45.0%; top: 21.4%; width: 53.7%" /></Es>
+<En><img src="/images/reflection-3-en.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 45.1%" /></En>
+<Es><img src="/images/reflection-3-es.png" class="absolute mix-blend-multiply" style="left: 45.0%; top: 21.4%; width: 53.7%" /></Es>
 
 ---
 
@@ -2758,8 +2758,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s101-102-0-en.png" class="absolute mix-blend-multiply" style="left: 59.9%; top: 30.4%; width: 33.2%" /></En>
-<Es><img src="/images/10/s101-102-0-es.png" class="absolute mix-blend-multiply" style="left: 46.3%; top: 63.6%; width: 33.2%" /></Es>
+<En><img src="/images/reflection-4-en.png" class="absolute mix-blend-multiply" style="left: 59.9%; top: 30.4%; width: 33.2%" /></En>
+<Es><img src="/images/reflection-4-es.png" class="absolute mix-blend-multiply" style="left: 46.3%; top: 63.6%; width: 33.2%" /></Es>
 
 ---
 
@@ -2776,8 +2776,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s102-103-0-en.jpg" class="absolute mix-blend-multiply" style="left: 24.6%; top: 52.6%; width: 44.9%" /></En>
-<Es><img src="/images/10/s102-103-0-es.jpg" class="absolute mix-blend-multiply" style="left: 24.5%; top: 52.6%; width: 45.0%" /></Es>
+<En><img src="/images/interpreters-and-dsls-en.jpg" class="absolute mix-blend-multiply" style="left: 24.6%; top: 52.6%; width: 44.9%" /></En>
+<Es><img src="/images/interpreters-and-dsls-es.jpg" class="absolute mix-blend-multiply" style="left: 24.5%; top: 52.6%; width: 45.0%" /></Es>
 
 ---
 
@@ -2802,8 +2802,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s103-104-0-en.png" class="absolute mix-blend-multiply" style="left: 43.0%; top: 67.0%; width: 37.7%" /></En>
-<Es><img src="/images/10/s103-104-0-es.png" class="absolute mix-blend-multiply" style="left: 41.7%; top: 67.0%; width: 39.0%" /></Es>
+<En><img src="/images/interpreters-and-dsls-2-en.png" class="absolute mix-blend-multiply" style="left: 43.0%; top: 67.0%; width: 37.7%" /></En>
+<Es><img src="/images/interpreters-and-dsls-2-es.png" class="absolute mix-blend-multiply" style="left: 41.7%; top: 67.0%; width: 39.0%" /></Es>
 
 ---
 
@@ -2828,8 +2828,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s103-104-0-en.png" class="absolute mix-blend-multiply" style="left: 43.0%; top: 67.0%; width: 37.7%" /></En>
-<Es><img src="/images/10/s103-104-0-es.png" class="absolute mix-blend-multiply" style="left: 41.7%; top: 67.0%; width: 39.0%" /></Es>
+<En><img src="/images/interpreters-and-dsls-2-en.png" class="absolute mix-blend-multiply" style="left: 43.0%; top: 67.0%; width: 37.7%" /></En>
+<Es><img src="/images/interpreters-and-dsls-2-es.png" class="absolute mix-blend-multiply" style="left: 41.7%; top: 67.0%; width: 39.0%" /></Es>
 
 ---
 
@@ -2867,8 +2867,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s105-106-0-en.jpg" class="absolute mix-blend-multiply" style="left: 52.4%; top: 15.0%; width: 46.1%" /></En>
-<Es><img src="/images/10/s105-106-0-es.jpg" class="absolute mix-blend-multiply" style="left: 54.5%; top: 15.0%; width: 45.5%" /></Es>
+<En><img src="/images/interpreters-and-dsls-3-en.jpg" class="absolute mix-blend-multiply" style="left: 52.4%; top: 15.0%; width: 46.1%" /></En>
+<Es><img src="/images/interpreters-and-dsls-3-es.jpg" class="absolute mix-blend-multiply" style="left: 54.5%; top: 15.0%; width: 45.5%" /></Es>
 
 ---
 
@@ -2916,8 +2916,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s107-108-0-en.png" class="absolute mix-blend-multiply" style="left: 63.2%; top: 67.6%; width: 33.6%" /></En>
-<Es><img src="/images/10/s107-108-0-es.png" class="absolute mix-blend-multiply" style="left: 62.3%; top: 62.7%; width: 34.6%" /></Es>
+<En><img src="/images/embedded-dsls-en.png" class="absolute mix-blend-multiply" style="left: 63.2%; top: 67.6%; width: 33.6%" /></En>
+<Es><img src="/images/embedded-dsls-es.png" class="absolute mix-blend-multiply" style="left: 62.3%; top: 62.7%; width: 34.6%" /></Es>
 
 ---
 
@@ -2938,8 +2938,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s108-109-0-en.png" class="absolute mix-blend-multiply" style="left: 30.0%; top: 48.8%; width: 57.3%" /></En>
-<Es><img src="/images/10/s108-109-0-es.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 60.0%; width: 57.3%" /></Es>
+<En><img src="/images/mobile-code-en.png" class="absolute mix-blend-multiply" style="left: 30.0%; top: 48.8%; width: 57.3%" /></En>
+<Es><img src="/images/mobile-code-es.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 60.0%; width: 57.3%" /></Es>
 
 ---
 
@@ -2962,8 +2962,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s109-110-0-en.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 60.0%; width: 57.3%" /></En>
-<Es><img src="/images/10/s108-109-0-es.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 60.0%; width: 57.3%" /></Es>
+<En><img src="/images/mobile-code-2-en.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 60.0%; width: 57.3%" /></En>
+<Es><img src="/images/mobile-code-es.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 60.0%; width: 57.3%" /></Es>
 
 ---
 
@@ -2984,8 +2984,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s109-110-0-en.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 60.0%; width: 57.3%" /></En>
-<Es><img src="/images/10/s108-109-0-es.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 60.0%; width: 57.3%" /></Es>
+<En><img src="/images/mobile-code-2-en.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 60.0%; width: 57.3%" /></En>
+<Es><img src="/images/mobile-code-es.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 60.0%; width: 57.3%" /></Es>
 
 ---
 
@@ -3011,8 +3011,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s109-110-0-en.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 60.0%; width: 57.3%" /></En>
-<Es><img src="/images/10/s108-109-0-es.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 60.0%; width: 57.3%" /></Es>
+<En><img src="/images/mobile-code-2-en.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 60.0%; width: 57.3%" /></En>
+<Es><img src="/images/mobile-code-es.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 60.0%; width: 57.3%" /></Es>
 
 ---
 
@@ -3056,8 +3056,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s113-114-0-en.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 65.9%; width: 57.3%" /></En>
-<Es><img src="/images/10/s113-114-0-es.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 65.9%; width: 57.3%" /></Es>
+<En><img src="/images/code-on-demand-en.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 65.9%; width: 57.3%" /></En>
+<Es><img src="/images/code-on-demand-es.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 65.9%; width: 57.3%" /></Es>
 
 ---
 
@@ -3123,8 +3123,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s115-116-0-en.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 48.1%" /></En>
-<Es><img src="/images/10/s115-116-0-es.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 47.6%" /></Es>
+<En><img src="/images/code-on-demand-2-en.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 48.1%" /></En>
+<Es><img src="/images/code-on-demand-2-es.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 47.6%" /></Es>
 
 ---
 
@@ -3170,8 +3170,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s117-118-0-en.png" class="absolute mix-blend-multiply" style="left: 26.5%; top: 32.7%; width: 56.1%" /></En>
-<Es><img src="/images/10/s117-118-0-es.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 51.2%; width: 56.1%" /></Es>
+<En><img src="/images/remote-evaluation-en.png" class="absolute mix-blend-multiply" style="left: 26.5%; top: 32.7%; width: 56.1%" /></En>
+<Es><img src="/images/remote-evaluation-es.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 51.2%; width: 56.1%" /></Es>
 
 ---
 
@@ -3273,8 +3273,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s121-122-0-en.png" class="absolute mix-blend-multiply" style="left: 49.8%; top: 37.1%; width: 42.4%" /></En>
-<Es><img src="/images/10/s121-122-0-es.png" class="absolute mix-blend-multiply" style="left: 35.8%; top: 54.7%; width: 42.4%" /></Es>
+<En><img src="/images/mobile-agents-en.png" class="absolute mix-blend-multiply" style="left: 49.8%; top: 37.1%; width: 42.4%" /></En>
+<Es><img src="/images/mobile-agents-es.png" class="absolute mix-blend-multiply" style="left: 35.8%; top: 54.7%; width: 42.4%" /></Es>
 
 ---
 
@@ -3297,10 +3297,10 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s122-123-0-en.png" class="absolute mix-blend-multiply" style="left: 43.8%; top: 53.5%; width: 25.8%" /></En>
-<Es><img src="/images/10/s122-123-0-es.png" class="absolute mix-blend-multiply" style="left: 25.9%; top: 64.2%; width: 25.8%" /></Es>
-<En><img src="/images/10/s122-123-1-en.png" class="absolute mix-blend-multiply" style="left: 69.2%; top: 64.2%; width: 27.2%" /></En>
-<Es><img src="/images/10/s122-123-1-es.png" class="absolute mix-blend-multiply" style="left: 51.0%; top: 77.3%; width: 27.2%" /></Es>
+<En><img src="/images/mobile-agents-2-en.png" class="absolute mix-blend-multiply" style="left: 43.8%; top: 53.5%; width: 25.8%" /></En>
+<Es><img src="/images/mobile-agents-2-es.png" class="absolute mix-blend-multiply" style="left: 25.9%; top: 64.2%; width: 25.8%" /></Es>
+<En><img src="/images/mobile-agents-3-en.png" class="absolute mix-blend-multiply" style="left: 69.2%; top: 64.2%; width: 27.2%" /></En>
+<Es><img src="/images/mobile-agents-3-es.png" class="absolute mix-blend-multiply" style="left: 51.0%; top: 77.3%; width: 27.2%" /></Es>
 
 ---
 
@@ -3323,10 +3323,10 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s123-124-0-en.png" class="absolute mix-blend-multiply" style="left: 43.8%; top: 54.8%; width: 25.8%" /></En>
-<Es><img src="/images/10/s122-123-0-es.png" class="absolute mix-blend-multiply" style="left: 25.9%; top: 64.2%; width: 25.8%" /></Es>
-<En><img src="/images/10/s123-124-1-en.png" class="absolute mix-blend-multiply" style="left: 69.2%; top: 65.5%; width: 27.2%" /></En>
-<Es><img src="/images/10/s122-123-1-es.png" class="absolute mix-blend-multiply" style="left: 51.0%; top: 77.3%; width: 27.2%" /></Es>
+<En><img src="/images/mobile-agents-4-en.png" class="absolute mix-blend-multiply" style="left: 43.8%; top: 54.8%; width: 25.8%" /></En>
+<Es><img src="/images/mobile-agents-2-es.png" class="absolute mix-blend-multiply" style="left: 25.9%; top: 64.2%; width: 25.8%" /></Es>
+<En><img src="/images/mobile-agents-5-en.png" class="absolute mix-blend-multiply" style="left: 69.2%; top: 65.5%; width: 27.2%" /></En>
+<Es><img src="/images/mobile-agents-3-es.png" class="absolute mix-blend-multiply" style="left: 51.0%; top: 77.3%; width: 27.2%" /></Es>
 
 ---
 
@@ -3370,8 +3370,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/10/s124-125-0-en.png" class="absolute mix-blend-multiply" style="left: 53.2%; top: 19.0%; width: 37.6%" /></En>
-<Es><img src="/images/10/s124-125-0-es.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 40.7%" /></Es>
+<En><img src="/images/mobile-agents-6-en.png" class="absolute mix-blend-multiply" style="left: 53.2%; top: 19.0%; width: 37.6%" /></En>
+<Es><img src="/images/mobile-agents-6-es.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 40.7%" /></Es>
 
 ---
 
@@ -3394,8 +3394,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<img src="/images/10/s125-x-0.png" class="absolute mix-blend-multiply" style="left: 44.4%; top: 20.4%; width: 25.8%" />
-<img src="/images/10/s125-x-1.png" class="absolute mix-blend-multiply" style="left: 69.8%; top: 31.1%; width: 27.2%" />
+<img src="/images/mobile-agents-7.png" class="absolute mix-blend-multiply" style="left: 44.4%; top: 20.4%; width: 25.8%" />
+<img src="/images/mobile-agents-8.png" class="absolute mix-blend-multiply" style="left: 69.8%; top: 31.1%; width: 27.2%" />
 
 ---
 

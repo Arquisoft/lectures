@@ -10,6 +10,7 @@ import { t } from './composables/useLang'
   >
     {{ t('Software architecture', 'Arquitectura del software') }}
   </div>
+  <SlideZoom />
 </template>
 
 <style>

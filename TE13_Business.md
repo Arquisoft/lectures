@@ -24,11 +24,11 @@ authors:
 
 # <T en="Role of software architect" es="Rol arquitecto de software" />
 
-<En><img src="/images/13/s002-002-0-en.jpg" class="absolute mix-blend-multiply" style="left: 13.9%; top: 15.0%; width: 73.3%" /></En>
-<Es><img src="/images/13/s002-002-0-es.jpg" class="absolute mix-blend-multiply" style="left: 13.9%; top: 15.0%; width: 73.3%" /></Es>
-<En><img src="/images/13/s002-002-1-en.png" class="absolute mix-blend-multiply" style="left: 13.9%; top: 54.5%; width: 73.2%" /></En>
-<Es><img src="/images/13/s002-002-1-es.png" class="absolute mix-blend-multiply" style="left: 13.9%; top: 54.5%; width: 73.2%" /></Es>
-<img src="/images/13/s002-002-2.png" class="absolute mix-blend-multiply" style="left: 48.3%; top: 96.6%; width: 40.8%" />
+<En><img src="/images/role-of-software-architect-en.jpg" class="absolute mix-blend-multiply" style="left: 13.9%; top: 15.0%; width: 73.3%" /></En>
+<Es><img src="/images/role-of-software-architect-es.jpg" class="absolute mix-blend-multiply" style="left: 13.9%; top: 15.0%; width: 73.3%" /></Es>
+<En><img src="/images/role-of-software-architect-2-en.png" class="absolute mix-blend-multiply" style="left: 13.9%; top: 54.5%; width: 73.2%" /></En>
+<Es><img src="/images/role-of-software-architect-2-es.png" class="absolute mix-blend-multiply" style="left: 13.9%; top: 54.5%; width: 73.2%" /></Es>
+<img src="/images/role-of-software-architect-3.png" class="absolute mix-blend-multiply" style="left: 48.3%; top: 96.6%; width: 40.8%" />
 
 ---
 
@@ -62,9 +62,9 @@ authors:
 
 </Es>
 
-<img src="/images/13/s003-003-0.png" class="absolute mix-blend-multiply" style="left: 79.8%; top: 5.6%; width: 6.7%" />
-<En><img src="/images/13/s003-003-1-en.png" class="absolute mix-blend-multiply" style="left: 51.4%; top: 74.7%; width: 48.4%" /></En>
-<Es><img src="/images/13/s003-003-1-es.png" class="absolute mix-blend-multiply" style="left: 36.1%; top: 79.2%; width: 50.0%" /></Es>
+<img src="/images/role-of-software-architect-review.png" class="absolute mix-blend-multiply" style="left: 79.8%; top: 5.6%; width: 6.7%" />
+<En><img src="/images/role-of-software-architect-review-2-en.png" class="absolute mix-blend-multiply" style="left: 51.4%; top: 74.7%; width: 48.4%" /></En>
+<Es><img src="/images/role-of-software-architect-review-2-es.png" class="absolute mix-blend-multiply" style="left: 36.1%; top: 79.2%; width: 50.0%" /></Es>
 
 ---
 
@@ -95,7 +95,7 @@ authors:
 
 </Es>
 
-<img src="/images/13/s004-004-0.jpg" class="absolute mix-blend-multiply" style="left: 72.3%; top: 69.7%; width: 13.2%" />
+<img src="/images/understand-and-navigate-politics.jpg" class="absolute mix-blend-multiply" style="left: 72.3%; top: 69.7%; width: 13.2%" />
 
 ---
 
@@ -148,7 +148,7 @@ authors:
 
 </Es>
 
-<img src="/images/13/s004-004-0.jpg" class="absolute mix-blend-multiply" style="left: 81.6%; top: 69.5%; width: 13.2%" />
+<img src="/images/understand-and-navigate-politics.jpg" class="absolute mix-blend-multiply" style="left: 81.6%; top: 69.5%; width: 13.2%" />
 
 ---
 
@@ -181,8 +181,8 @@ authors:
 
 </Es>
 
-<En><img src="/images/13/s006-006-0-en.png" class="absolute mix-blend-multiply" style="left: 77.8%; top: 93.1%; width: 21.9%" /></En>
-<Es><img src="/images/13/s006-006-0-es.png" class="absolute mix-blend-multiply" style="left: 78.9%; top: 7.4%; width: 6.7%" /></Es>
+<En><img src="/images/other-architects-en.png" class="absolute mix-blend-multiply" style="left: 77.8%; top: 93.1%; width: 21.9%" /></En>
+<Es><img src="/images/other-architects-es.png" class="absolute mix-blend-multiply" style="left: 78.9%; top: 7.4%; width: 6.7%" /></Es>
 
 ---
 
@@ -215,8 +215,8 @@ authors:
 
 </Es>
 
-<En><img src="/images/13/s007-007-0-en.jpg" class="absolute mix-blend-multiply" style="left: 61.7%; top: 56.2%; width: 35.4%" /></En>
-<Es><img src="/images/13/s007-007-0-es.jpg" class="absolute mix-blend-multiply" style="left: 60.8%; top: 60.2%; width: 35.4%" /></Es>
+<En><img src="/images/enterprise-architecture-en.jpg" class="absolute mix-blend-multiply" style="left: 61.7%; top: 56.2%; width: 35.4%" /></En>
+<Es><img src="/images/enterprise-architecture-es.jpg" class="absolute mix-blend-multiply" style="left: 60.8%; top: 60.2%; width: 35.4%" /></Es>
 
 ---
 
@@ -235,7 +235,7 @@ authors:
 
 </Es>
 
-<img src="/images/13/s008-008-0.png" class="absolute mix-blend-multiply" style="left: 15.2%; top: 30.1%; width: 72.9%" />
+<img src="/images/zachman-framework.png" class="absolute mix-blend-multiply" style="left: 15.2%; top: 30.1%; width: 72.9%" />
 
 ---
 
@@ -265,8 +265,8 @@ authors:
 
 </Es>
 
-<En><img src="/images/13/s009-009-0-en.jpg" class="absolute mix-blend-multiply" style="left: 56.0%; top: 18.7%; width: 33.8%" /></En>
-<Es><img src="/images/13/s009-009-0-es.jpg" class="absolute mix-blend-multiply" style="left: 56.5%; top: 23.8%; width: 31.0%" /></Es>
+<En><img src="/images/togaf-the-open-group-architecture-framework-en.jpg" class="absolute mix-blend-multiply" style="left: 56.0%; top: 18.7%; width: 33.8%" /></En>
+<Es><img src="/images/togaf-the-open-group-architecture-framework-es.jpg" class="absolute mix-blend-multiply" style="left: 56.5%; top: 23.8%; width: 31.0%" /></Es>
 
 ---
 
@@ -295,8 +295,8 @@ authors:
 
 </Es>
 
-<En><img src="/images/13/s010-010-0-en.jpg" class="absolute mix-blend-multiply" style="left: 70.4%; top: 37.5%; width: 27.6%" /></En>
-<Es><img src="/images/13/s010-010-0-es.jpg" class="absolute mix-blend-multiply" style="left: 73.0%; top: 47.5%; width: 24.9%" /></Es>
+<En><img src="/images/uaf-unified-architecture-framework-en.jpg" class="absolute mix-blend-multiply" style="left: 70.4%; top: 37.5%; width: 27.6%" /></En>
+<Es><img src="/images/uaf-unified-architecture-framework-es.jpg" class="absolute mix-blend-multiply" style="left: 73.0%; top: 47.5%; width: 24.9%" /></Es>
 
 ---
 
@@ -325,9 +325,9 @@ authors:
 
 </Es>
 
-<En><img src="/images/13/s011-011-0-en.png" class="absolute mix-blend-multiply" style="left: 64.9%; top: 7.7%; width: 31.9%" /></En>
-<Es><img src="/images/13/s011-011-0-es.png" class="absolute mix-blend-multiply" style="left: 76.1%; top: 5.5%; width: 22.6%" /></Es>
-<img src="/images/13/s011-011-1.png" class="absolute mix-blend-multiply" style="left: 73.2%; top: 55.1%; width: 22.6%" />
+<En><img src="/images/sysml-en.png" class="absolute mix-blend-multiply" style="left: 64.9%; top: 7.7%; width: 31.9%" /></En>
+<Es><img src="/images/sysml-es.png" class="absolute mix-blend-multiply" style="left: 76.1%; top: 5.5%; width: 22.6%" /></Es>
+<img src="/images/sysml-2.png" class="absolute mix-blend-multiply" style="left: 73.2%; top: 55.1%; width: 22.6%" />
 
 ---
 
@@ -360,8 +360,8 @@ authors:
 
 </Es>
 
-<En><img src="/images/13/s012-012-0-en.jpg" class="absolute mix-blend-multiply" style="left: 70.1%; top: 5.5%; width: 28.4%" /></En>
-<Es><img src="/images/13/s012-012-0-es.jpg" class="absolute mix-blend-multiply" style="left: 70.1%; top: 5.5%; width: 28.6%" /></Es>
+<En><img src="/images/soft-skills-en.jpg" class="absolute mix-blend-multiply" style="left: 70.1%; top: 5.5%; width: 28.4%" /></En>
+<Es><img src="/images/soft-skills-es.jpg" class="absolute mix-blend-multiply" style="left: 70.1%; top: 5.5%; width: 28.6%" /></Es>
 
 ---
 
@@ -378,8 +378,8 @@ authors:
 
 </Es>
 
-<En><img src="/images/13/s013-013-0-en.jpg" class="absolute mix-blend-multiply" style="left: 20.5%; top: 30.3%; width: 57.8%" /></En>
-<Es><img src="/images/13/s013-013-0-es.png" class="absolute mix-blend-multiply" style="left: 21.4%; top: 30.9%; width: 58.0%" /></Es>
+<En><img src="/images/software-architecture-and-trends-en.jpg" class="absolute mix-blend-multiply" style="left: 20.5%; top: 30.3%; width: 57.8%" /></En>
+<Es><img src="/images/software-architecture-and-trends-es.png" class="absolute mix-blend-multiply" style="left: 21.4%; top: 30.9%; width: 58.0%" /></Es>
 
 ---
 
@@ -414,11 +414,11 @@ authors:
 
 # InfoQ Software architecture trends
 
-<En><img src="/images/13/s015-015-0-en.jpg" class="absolute mix-blend-multiply" style="left: 20.4%; top: 16.1%; width: 50.2%" /></En>
-<En><img src="/images/13/s015-015-1-en.png" class="absolute mix-blend-multiply" style="left: 76.3%; top: 53.0%; width: 5.1%" /></En>
-<En><img src="/images/13/s015-015-2-en.jpg" class="absolute mix-blend-multiply" style="left: 20.1%; top: 62.0%; width: 49.7%" /></En>
-<En><img src="/images/13/s015-015-3-en.png" class="absolute mix-blend-multiply" style="left: 76.4%; top: 89.8%; width: 5.1%" /></En>
-<Es><img src="/images/13/s015-015-0-es.jpg" class="absolute mix-blend-multiply" style="left: 20.4%; top: 16.1%; width: 54.1%" /></Es>
+<En><img src="/images/infoq-software-architecture-trends-en.jpg" class="absolute mix-blend-multiply" style="left: 20.4%; top: 16.1%; width: 50.2%" /></En>
+<En><img src="/images/infoq-software-architecture-trends-2-en.png" class="absolute mix-blend-multiply" style="left: 76.3%; top: 53.0%; width: 5.1%" /></En>
+<En><img src="/images/infoq-software-architecture-trends-3-en.jpg" class="absolute mix-blend-multiply" style="left: 20.1%; top: 62.0%; width: 49.7%" /></En>
+<En><img src="/images/infoq-software-architecture-trends-4-en.png" class="absolute mix-blend-multiply" style="left: 76.4%; top: 89.8%; width: 5.1%" /></En>
+<Es><img src="/images/infoq-software-architecture-trends-es.jpg" class="absolute mix-blend-multiply" style="left: 20.4%; top: 16.1%; width: 54.1%" /></Es>
 
 ---
 layout: section
@@ -459,16 +459,16 @@ Taxonomía de software empresarial
 
 </Es>
 
-<img src="/images/13/s017-017-0.jpg" class="absolute mix-blend-multiply" style="left: 41.1%; top: 47.4%; width: 41.2%" />
+<img src="/images/enterprise-software.jpg" class="absolute mix-blend-multiply" style="left: 41.1%; top: 47.4%; width: 41.2%" />
 
 ---
 
 # <T en="Enterprise information systems" es="Sistemas información empresarial" />
 
-<En><img src="/images/13/s018-018-0-en.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></En>
-<Es><img src="/images/13/s018-018-0-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></Es>
-<En><img src="/images/13/s018-018-1-en.png" class="absolute mix-blend-multiply" style="left: 15.8%; top: 32.7%; width: 71.0%" /></En>
-<Es><img src="/images/13/s018-018-1-es.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" /></Es>
+<En><img src="/images/enterprise-information-systems-en.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></En>
+<Es><img src="/images/enterprise-information-systems-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></Es>
+<En><img src="/images/enterprise-information-systems-2-en.png" class="absolute mix-blend-multiply" style="left: 15.8%; top: 32.7%; width: 71.0%" /></En>
+<Es><img src="/images/enterprise-information-systems-2-es.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" /></Es>
 
 ---
 
@@ -535,8 +535,8 @@ Taxonomía de software empresarial
 
 </Es>
 
-<En><img src="/images/13/s020-020-0-en.png" class="absolute mix-blend-multiply" style="left: 48.8%; top: 18.0%; width: 51.1%" /></En>
-<Es><img src="/images/13/s020-020-0-es.png" class="absolute mix-blend-multiply" style="left: 49.8%; top: 19.1%; width: 49.4%" /></Es>
+<En><img src="/images/erp-en.png" class="absolute mix-blend-multiply" style="left: 48.8%; top: 18.0%; width: 51.1%" /></En>
+<Es><img src="/images/erp-es.png" class="absolute mix-blend-multiply" style="left: 49.8%; top: 19.1%; width: 49.4%" /></Es>
 
 ---
 
@@ -573,16 +573,16 @@ Taxonomía de software empresarial
 
 </Es>
 
-<img src="/images/13/s021-021-0.png" class="absolute mix-blend-multiply" style="left: 29.4%; top: 95.5%; width: 55.7%" />
+<img src="/images/erp-2.png" class="absolute mix-blend-multiply" style="left: 29.4%; top: 95.5%; width: 55.7%" />
 
 ---
 
 # <T en="Enterprise information systems" es="Sistemas información empresarial" />
 
-<En><img src="/images/13/s022-022-0-en.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></En>
-<Es><img src="/images/13/s022-022-0-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></Es>
-<En><img src="/images/13/s022-022-1-en.png" class="absolute mix-blend-multiply" style="left: 15.8%; top: 32.7%; width: 71.0%" /></En>
-<Es><img src="/images/13/s022-022-1-es.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" /></Es>
+<En><img src="/images/enterprise-information-systems-3-en.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></En>
+<Es><img src="/images/enterprise-information-systems-3-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></Es>
+<En><img src="/images/enterprise-information-systems-4-en.png" class="absolute mix-blend-multiply" style="left: 15.8%; top: 32.7%; width: 71.0%" /></En>
+<Es><img src="/images/enterprise-information-systems-4-es.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" /></Es>
 
 ---
 
@@ -618,7 +618,7 @@ Taxonomía de software empresarial
 
 </Es>
 
-<img src="/images/13/s023-023-0.png" class="absolute mix-blend-multiply" style="left: 78.6%; top: 74.7%; width: 18.1%" />
+<img src="/images/crm-customer-relationship-management.png" class="absolute mix-blend-multiply" style="left: 78.6%; top: 74.7%; width: 18.1%" />
 
 ---
 
@@ -651,8 +651,8 @@ Taxonomía de software empresarial
 
 </Es>
 
-<En><img src="/images/13/s024-024-0-en.png" class="absolute mix-blend-multiply" style="left: 47.4%; top: 22.7%; width: 40.4%" /></En>
-<Es><img src="/images/13/s024-024-0-es.png" class="absolute mix-blend-multiply" style="left: 49.6%; top: 15.0%; width: 49.9%" /></Es>
+<En><img src="/images/crm-customer-relationship-management-2-en.png" class="absolute mix-blend-multiply" style="left: 47.4%; top: 22.7%; width: 40.4%" /></En>
+<Es><img src="/images/crm-customer-relationship-management-2-es.png" class="absolute mix-blend-multiply" style="left: 49.6%; top: 15.0%; width: 49.9%" /></Es>
 
 ---
 
@@ -685,16 +685,16 @@ Taxonomía de software empresarial
 
 </Es>
 
-<img src="/images/13/s025-025-0.png" class="absolute mix-blend-multiply" style="left: 16.2%; top: 74.7%; width: 71.6%" />
+<img src="/images/crm-customer-relationship-management-3.png" class="absolute mix-blend-multiply" style="left: 16.2%; top: 74.7%; width: 71.6%" />
 
 ---
 
 # <T en="Enterprise information systems" es="Sistemas información empresarial" />
 
-<En><img src="/images/13/s018-018-0-en.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></En>
-<Es><img src="/images/13/s018-018-0-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></Es>
-<En><img src="/images/13/s026-026-1-en.png" class="absolute mix-blend-multiply" style="left: 15.8%; top: 32.7%; width: 71.0%" /></En>
-<Es><img src="/images/13/s026-026-1-es.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" /></Es>
+<En><img src="/images/enterprise-information-systems-en.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></En>
+<Es><img src="/images/enterprise-information-systems-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></Es>
+<En><img src="/images/enterprise-information-systems-5-en.png" class="absolute mix-blend-multiply" style="left: 15.8%; top: 32.7%; width: 71.0%" /></En>
+<Es><img src="/images/enterprise-information-systems-5-es.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" /></Es>
 
 ---
 
@@ -722,7 +722,7 @@ Taxonomía de software empresarial
 
 </Es>
 
-<img src="/images/13/s027-027-0.png" class="absolute mix-blend-multiply" style="left: 67.7%; top: 65.3%; width: 16.6%" />
+<img src="/images/scm-supply-chain-management.png" class="absolute mix-blend-multiply" style="left: 67.7%; top: 65.3%; width: 16.6%" />
 
 ---
 
@@ -755,17 +755,17 @@ Taxonomía de software empresarial
 
 </Es>
 
-<En><img src="/images/13/s028-028-0-en.png" class="absolute mix-blend-multiply" style="left: 49.8%; top: 22.2%; width: 44.2%" /></En>
-<Es><img src="/images/13/s028-028-0-es.png" class="absolute mix-blend-multiply" style="left: 48.7%; top: 23.0%; width: 42.6%" /></Es>
+<En><img src="/images/scm-supply-chain-management-2-en.png" class="absolute mix-blend-multiply" style="left: 49.8%; top: 22.2%; width: 44.2%" /></En>
+<Es><img src="/images/scm-supply-chain-management-2-es.png" class="absolute mix-blend-multiply" style="left: 48.7%; top: 23.0%; width: 42.6%" /></Es>
 
 ---
 
 # <T en="Enterprise information systems" es="Sistemas información empresarial" />
 
-<En><img src="/images/13/s018-018-0-en.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></En>
-<Es><img src="/images/13/s018-018-0-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></Es>
-<En><img src="/images/13/s029-029-1-en.png" class="absolute mix-blend-multiply" style="left: 15.8%; top: 32.7%; width: 71.0%" /></En>
-<Es><img src="/images/13/s029-029-1-es.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" /></Es>
+<En><img src="/images/enterprise-information-systems-en.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></En>
+<Es><img src="/images/enterprise-information-systems-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></Es>
+<En><img src="/images/enterprise-information-systems-6-en.png" class="absolute mix-blend-multiply" style="left: 15.8%; top: 32.7%; width: 71.0%" /></En>
+<Es><img src="/images/enterprise-information-systems-6-es.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" /></Es>
 
 ---
 
@@ -796,16 +796,16 @@ Taxonomía de software empresarial
 
 </Es>
 
-<img src="/images/13/s030-030-0.jpg" class="absolute mix-blend-multiply" style="left: 58.4%; top: 56.6%; width: 27.7%" />
+<img src="/images/wms-warehouse-management-software.jpg" class="absolute mix-blend-multiply" style="left: 58.4%; top: 56.6%; width: 27.7%" />
 
 ---
 
 # <T en="Emterprise information systems" es="Sistemas información empresarial" />
 
-<En><img src="/images/13/s018-018-0-en.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></En>
-<Es><img src="/images/13/s018-018-0-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></Es>
-<En><img src="/images/13/s031-031-1-en.png" class="absolute mix-blend-multiply" style="left: 15.8%; top: 32.7%; width: 71.0%" /></En>
-<Es><img src="/images/13/s031-031-1-es.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" /></Es>
+<En><img src="/images/enterprise-information-systems-en.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></En>
+<Es><img src="/images/enterprise-information-systems-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></Es>
+<En><img src="/images/enterprise-information-systems-intro-en.png" class="absolute mix-blend-multiply" style="left: 15.8%; top: 32.7%; width: 71.0%" /></En>
+<Es><img src="/images/enterprise-information-systems-intro-es.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" /></Es>
 
 ---
 
@@ -928,10 +928,10 @@ Taxonomía de software empresarial
 
 # <T en="Enterprise information systems" es="Sistemas información empresarial" />
 
-<En><img src="/images/13/s018-018-0-en.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></En>
-<Es><img src="/images/13/s018-018-0-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></Es>
-<En><img src="/images/13/s036-036-1-en.png" class="absolute mix-blend-multiply" style="left: 15.8%; top: 32.7%; width: 71.0%" /></En>
-<Es><img src="/images/13/s036-036-1-es.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" /></Es>
+<En><img src="/images/enterprise-information-systems-en.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></En>
+<Es><img src="/images/enterprise-information-systems-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></Es>
+<En><img src="/images/enterprise-information-systems-7-en.png" class="absolute mix-blend-multiply" style="left: 15.8%; top: 32.7%; width: 71.0%" /></En>
+<Es><img src="/images/enterprise-information-systems-7-es.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" /></Es>
 
 ---
 
@@ -1086,16 +1086,16 @@ Taxonomía de software empresarial
 
 </Es>
 
-<img src="/images/13/s042-042-0.jpg" class="absolute mix-blend-multiply" style="left: 46.2%; top: 18.0%; width: 52.6%" />
+<img src="/images/bpmn-example.jpg" class="absolute mix-blend-multiply" style="left: 46.2%; top: 18.0%; width: 52.6%" />
 
 ---
 
 # <T en="Enterprise information systems" es="Sistemas información empresarial" />
 
-<En><img src="/images/13/s018-018-0-en.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></En>
-<Es><img src="/images/13/s018-018-0-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></Es>
-<En><img src="/images/13/s043-043-1-en.png" class="absolute mix-blend-multiply" style="left: 15.8%; top: 32.7%; width: 71.0%" /></En>
-<Es><img src="/images/13/s043-043-1-es.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" /></Es>
+<En><img src="/images/enterprise-information-systems-en.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></En>
+<Es><img src="/images/enterprise-information-systems-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></Es>
+<En><img src="/images/enterprise-information-systems-8-en.png" class="absolute mix-blend-multiply" style="left: 15.8%; top: 32.7%; width: 71.0%" /></En>
+<Es><img src="/images/enterprise-information-systems-8-es.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" /></Es>
 
 ---
 
@@ -1130,7 +1130,7 @@ Taxonomía de software empresarial
 
 </Es>
 
-<En><img src="/images/13/s044-044-0-en.png" class="absolute mix-blend-multiply" style="left: 55.2%; top: 47.3%; width: 31.9%" /></En>
+<En><img src="/images/plm-product-lifecycle-management-en.png" class="absolute mix-blend-multiply" style="left: 55.2%; top: 47.3%; width: 31.9%" /></En>
 
 ---
 
@@ -1155,17 +1155,17 @@ Taxonomía de software empresarial
 
 </Es>
 
-<img src="/images/13/s045-x-0.png" class="absolute mix-blend-multiply" style="left: 48.7%; top: 35.5%; width: 37.9%" />
-<img src="/images/13/s045-x-1.png" class="absolute mix-blend-multiply" style="left: 64.8%; top: 95.4%; width: 22.2%" />
+<img src="/images/plm-product-lifecycle-management-2.png" class="absolute mix-blend-multiply" style="left: 48.7%; top: 35.5%; width: 37.9%" />
+<img src="/images/plm-product-lifecycle-management-3.png" class="absolute mix-blend-multiply" style="left: 64.8%; top: 95.4%; width: 22.2%" />
 
 ---
 
 # <T en="Enterprise Information Systems" es="Sistemas información empresarial" />
 
-<En><img src="/images/13/s018-018-0-en.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></En>
-<Es><img src="/images/13/s018-018-0-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></Es>
-<En><img src="/images/13/s046-045-1-en.png" class="absolute mix-blend-multiply" style="left: 15.8%; top: 32.7%; width: 71.0%" /></En>
-<Es><img src="/images/13/s046-045-1-es.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" /></Es>
+<En><img src="/images/enterprise-information-systems-en.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></En>
+<Es><img src="/images/enterprise-information-systems-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></Es>
+<En><img src="/images/enterprise-information-systems-9-en.png" class="absolute mix-blend-multiply" style="left: 15.8%; top: 32.7%; width: 71.0%" /></En>
+<Es><img src="/images/enterprise-information-systems-9-es.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" /></Es>
 
 ---
 
@@ -1200,8 +1200,8 @@ Taxonomía de software empresarial
 
 # <T en="Enterprise Application Integration" es="Sistemas información empresarial" />
 
-<img src="/images/13/s018-018-0-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" />
-<img src="/images/13/s048-047-1.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" />
+<img src="/images/enterprise-information-systems-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" />
+<img src="/images/enterprise-application-integration.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" />
 
 ---
 
@@ -1254,7 +1254,7 @@ layout: section
 
 </Es>
 
-<img src="/images/13/s051-049-0.jpg" class="absolute mix-blend-multiply" style="left: 30.3%; top: 70.6%; width: 38.0%" />
+<img src="/images/software-product-lines.jpg" class="absolute mix-blend-multiply" style="left: 30.3%; top: 70.6%; width: 38.0%" />
 
 ---
 
@@ -1283,8 +1283,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/13/s052-050-0-en.jpg" class="absolute mix-blend-multiply" style="left: 48.0%; top: 70.6%; width: 37.9%" /></En>
-<Es><img src="/images/13/s051-049-0.jpg" class="absolute mix-blend-multiply" style="left: 30.3%; top: 70.6%; width: 38.0%" /></Es>
+<En><img src="/images/software-product-lines-2-en.jpg" class="absolute mix-blend-multiply" style="left: 48.0%; top: 70.6%; width: 37.9%" /></En>
+<Es><img src="/images/software-product-lines.jpg" class="absolute mix-blend-multiply" style="left: 30.3%; top: 70.6%; width: 38.0%" /></Es>
 
 ---
 layout: section
@@ -1348,7 +1348,7 @@ layout: section
 
 </Es>
 
-<img src="/images/13/s055-053-0.png" class="absolute mix-blend-multiply" style="left: 23.9%; top: 96.2%; width: 64.8%" />
+<img src="/images/service-level-terminology.png" class="absolute mix-blend-multiply" style="left: 23.9%; top: 96.2%; width: 64.8%" />
 
 ---
 
@@ -1387,8 +1387,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/13/s056-054-0-en.png" class="absolute mix-blend-multiply" style="left: 64.9%; top: 78.0%; width: 31.8%" /></En>
-<Es><img src="/images/13/s056-054-0-es.png" class="absolute mix-blend-multiply" style="left: 53.1%; top: 75.7%; width: 31.8%" /></Es>
+<En><img src="/images/service-governance-en.png" class="absolute mix-blend-multiply" style="left: 64.9%; top: 78.0%; width: 31.8%" /></En>
+<Es><img src="/images/service-governance-es.png" class="absolute mix-blend-multiply" style="left: 53.1%; top: 75.7%; width: 31.8%" /></Es>
 
 ---
 
@@ -1419,8 +1419,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/13/s057-055-0-en.jpg" class="absolute mix-blend-multiply" style="left: 46.6%; top: 48.8%; width: 51.7%" /></En>
-<Es><img src="/images/13/s057-055-0-es.jpg" class="absolute mix-blend-multiply" style="left: 52.8%; top: 49.8%; width: 47.3%" /></Es>
+<En><img src="/images/software-evolution-en.jpg" class="absolute mix-blend-multiply" style="left: 46.6%; top: 48.8%; width: 51.7%" /></En>
+<Es><img src="/images/software-evolution-es.jpg" class="absolute mix-blend-multiply" style="left: 52.8%; top: 49.8%; width: 47.3%" /></Es>
 
 ---
 
@@ -1453,10 +1453,10 @@ layout: section
 
 </Es>
 
-<En><img src="/images/13/s058-056-0-en.jpg" class="absolute mix-blend-multiply" style="left: 84.9%; top: 5.5%; width: 13.0%" /></En>
-<Es><img src="/images/13/s058-056-0-es.jpg" class="absolute mix-blend-multiply" style="left: 89.5%; top: 8.0%; width: 10.0%" /></Es>
-<En><img src="/images/13/s058-056-1-en.jpg" class="absolute mix-blend-multiply" style="left: 46.0%; top: 56.3%; width: 50.4%" /></En>
-<Es><img src="/images/13/s058-056-1-es.jpg" class="absolute mix-blend-multiply" style="left: 52.7%; top: 71.1%; width: 33.4%" /></Es>
+<En><img src="/images/lehman-s-laws-of-software-evolution-en.jpg" class="absolute mix-blend-multiply" style="left: 84.9%; top: 5.5%; width: 13.0%" /></En>
+<Es><img src="/images/lehman-s-laws-of-software-evolution-es.jpg" class="absolute mix-blend-multiply" style="left: 89.5%; top: 8.0%; width: 10.0%" /></Es>
+<En><img src="/images/lehman-s-laws-of-software-evolution-2-en.jpg" class="absolute mix-blend-multiply" style="left: 46.0%; top: 56.3%; width: 50.4%" /></En>
+<Es><img src="/images/lehman-s-laws-of-software-evolution-2-es.jpg" class="absolute mix-blend-multiply" style="left: 52.7%; top: 71.1%; width: 33.4%" /></Es>
 
 ---
 
@@ -1483,8 +1483,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/13/s059-057-0-en.jpg" class="absolute mix-blend-multiply" style="left: 66.7%; top: 55.6%; width: 29.2%" /></En>
-<Es><img src="/images/13/s059-057-0-es.jpg" class="absolute mix-blend-multiply" style="left: 61.9%; top: 62.8%; width: 23.4%" /></Es>
+<En><img src="/images/software-refactoring-en.jpg" class="absolute mix-blend-multiply" style="left: 66.7%; top: 55.6%; width: 29.2%" /></En>
+<Es><img src="/images/software-refactoring-es.jpg" class="absolute mix-blend-multiply" style="left: 61.9%; top: 62.8%; width: 23.4%" /></Es>
 
 ---
 
@@ -1521,7 +1521,7 @@ layout: section
 
 </Es>
 
-<img src="/images/13/s060-058-0.jpg" class="absolute mix-blend-multiply" style="left: 69.5%; top: 68.2%; width: 16.5%" />
+<img src="/images/legacy-projects.jpg" class="absolute mix-blend-multiply" style="left: 69.5%; top: 68.2%; width: 16.5%" />
 
 ---
 
@@ -1542,8 +1542,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/13/s061-059-0-en.png" class="absolute mix-blend-multiply" style="left: 42.9%; top: 50.5%; width: 54.1%" /></En>
-<Es><img src="/images/13/s061-059-0-es.png" class="absolute mix-blend-multiply" style="left: 27.0%; top: 55.5%; width: 55.6%" /></Es>
+<En><img src="/images/behavioral-code-analysis-en.png" class="absolute mix-blend-multiply" style="left: 42.9%; top: 50.5%; width: 54.1%" /></En>
+<Es><img src="/images/behavioral-code-analysis-es.png" class="absolute mix-blend-multiply" style="left: 27.0%; top: 55.5%; width: 55.6%" /></Es>
 
 ---
 
@@ -1562,8 +1562,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/13/s062-060-0-en.jpg" class="absolute mix-blend-multiply" style="left: 15.6%; top: 34.8%; width: 83.4%" /></En>
-<Es><img src="/images/13/s062-060-0-es.jpg" class="absolute mix-blend-multiply" style="left: 15.5%; top: 33.8%; width: 84.2%" /></Es>
+<En><img src="/images/behavioral-code-analysis-2-en.jpg" class="absolute mix-blend-multiply" style="left: 15.6%; top: 34.8%; width: 83.4%" /></En>
+<Es><img src="/images/behavioral-code-analysis-2-es.jpg" class="absolute mix-blend-multiply" style="left: 15.5%; top: 33.8%; width: 84.2%" /></Es>
 
 ---
 
@@ -1584,8 +1584,8 @@ layout: section
 
 </Es>
 
-<En><img src="/images/13/s063-061-0-en.jpg" class="absolute mix-blend-multiply" style="left: 66.4%; top: 37.6%; width: 30.5%" /></En>
-<Es><img src="/images/13/s063-061-0-es.jpg" class="absolute mix-blend-multiply" style="left: 68.5%; top: 43.5%; width: 28.4%" /></Es>
+<En><img src="/images/evolutionary-architectures-en.jpg" class="absolute mix-blend-multiply" style="left: 66.4%; top: 37.6%; width: 30.5%" /></En>
+<Es><img src="/images/evolutionary-architectures-es.jpg" class="absolute mix-blend-multiply" style="left: 68.5%; top: 43.5%; width: 28.4%" /></Es>
 
 ---
 layout: section

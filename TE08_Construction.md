@@ -67,7 +67,7 @@ layout: section
 
 - <T en="Configuration management" es="Gestión de configuraciones" />
 
-<img src="/images/08/construction.jpg" class="absolute right-16 top-20 h-96 shadow" />
+<img src="/images/construction.jpg" class="absolute right-16 top-20 h-96 shadow" />
 
 ---
 
@@ -120,7 +120,7 @@ layout: section
 </div>
 </div>
 
-<img src="/images/08/saap-saas.jpg" class="absolute left-1/2 -translate-x-1/2 bottom-6 h-48" />
+<img src="/images/saap-saas.jpg" class="absolute left-1/2 -translate-x-1/2 bottom-6 h-48" />
 
 ---
 
@@ -205,7 +205,7 @@ layout: section
 
 </Es>
 
-<img src="/images/08/piecemeal.jpg" class="absolute right-12 bottom-10 h-56" />
+<img src="/images/piecemeal.jpg" class="absolute right-12 bottom-10 h-56" />
 
 ---
 
@@ -301,7 +301,7 @@ layout: section
 
 </Es>
 
-<img src="/images/08/books.png" class="absolute right-16 top-24 h-52" />
+<img src="/images/books.png" class="absolute right-16 top-24 h-52" />
 
 ---
 
@@ -361,7 +361,7 @@ layout: section
 
 </Es>
 
-<img src="/images/08/rup-es.gif" class="mx-auto h-72" />
+<img src="/images/rup-es.gif" class="mx-auto h-72" />
 
 <div class="text-xs text-right"><T en="Source" es="Fuente" />: Wikipedia. <a href="http://es.wikipedia.org/wiki/Archivo:Rup_espanol.gif">http://es.wikipedia.org/wiki/Archivo:Rup_espanol.gif</a></div>
 
@@ -560,7 +560,7 @@ layout: section
 
 </Es>
 
-<img src="/images/08/tdd.png" class="absolute right-24 top-24 h-32" />
+<img src="/images/tdd.png" class="absolute right-24 top-24 h-32" />
 
 ---
 
@@ -625,7 +625,7 @@ layout: section
   <div class="q q4"><T en="Nonfunctional Acceptance testing (capacity, security,…)" es="Pruebas aceptación no funcional (capacidad, seguridad,…)" /><b><T en="Manual/ Automated" es="Manuales/ Automáticas" /></b></div>
 </div>
 
-<img src="/images/08/tdd.png" class="absolute left-20 bottom-14 h-20" />
+<img src="/images/tdd.png" class="absolute left-20 bottom-14 h-20" />
 <div class="absolute left-14 bottom-6 text-[0.55rem] font-serif"><T en="Source" es="Fuente" />: Continuous delivery, J. Humble, D. Farley, 2010</div>
 
 <style>
@@ -779,7 +779,7 @@ Feature: Buscar cursos
 
 </div>
 
-<img src="/images/08/test-doubles.jpg" class="absolute right-12 top-20 h-40" />
+<img src="/images/test-doubles.jpg" class="absolute right-12 top-20 h-40" />
 
 ---
 
@@ -788,17 +788,17 @@ Feature: Buscar cursos
 <div class="envs">
   <div class="env dev">
     <div class="ttl"><T en="Development environment" es="Entorno de desarrollo" /></div>
-    <div class="ppl"><img src="/images/08/person1.png" /><img src="/images/08/person2.png" /><img src="/images/08/person1.png" /></div>
-    <div class="srv"><img src="/images/08/server.png" /><T en="Version Control" es="Control de versiones" /></div>
+    <div class="ppl"><img src="/images/person1.png" /><img src="/images/stakeholder1.png" /><img src="/images/person1.png" /></div>
+    <div class="srv"><img src="/images/server.png" /><T en="Version Control" es="Control de versiones" /></div>
   </div>
   <div class="env test">
     <div class="ttl"><T en="Testing Environments" es="Entorno de pruebas" /></div>
-    <div class="ppl"><img src="/images/08/person2.png" /><img src="/images/08/person2.png" /></div>
-    <div class="srv two"><span><img src="/images/08/server.png" /><T en="Testing Server" es="Servidor pruebas" /></span><span><img src="/images/08/server.png" /><T en="Integration Server" es="Servidor integración" /></span></div>
+    <div class="ppl"><img src="/images/stakeholder1.png" /><img src="/images/stakeholder1.png" /></div>
+    <div class="srv two"><span><img src="/images/server.png" /><T en="Testing Server" es="Servidor pruebas" /></span><span><img src="/images/server.png" /><T en="Integration Server" es="Servidor integración" /></span></div>
   </div>
   <div class="env prod">
     <div class="ttl"><T en="Production Environment" es="Entorno de producción" /></div>
-    <img src="/images/08/server-farm.gif" class="farm" />
+    <img src="/images/server-farm.gif" class="farm" />
     <div class="srv"><T en="Production Server" es="Servidor producción" /><br><T en="Server farm" es="Granja servidores" /></div>
   </div>
 </div>
@@ -842,7 +842,7 @@ Feature: Buscar cursos
 
 </Es>
 
-<div class="absolute right-16 top-6 flex"><img src="/images/08/person1.png" class="h-20" /><img src="/images/08/person2.png" class="h-20 -ml-6" /></div>
+<div class="absolute right-16 top-6 flex"><img src="/images/person1.png" class="h-20" /><img src="/images/stakeholder1.png" class="h-20 -ml-6" /></div>
 
 ---
 
@@ -867,7 +867,7 @@ Feature: Buscar cursos
 
 </Es>
 
-<img src="/images/08/scissors.png" class="absolute right-24 top-20 h-36" />
+<img src="/images/scissors.png" class="absolute right-24 top-20 h-36" />
 
 ---
 
@@ -892,7 +892,7 @@ Feature: Buscar cursos
 
 </Es>
 
-<img src="/images/08/ok.png" class="absolute right-16 top-20 h-28" />
+<img src="/images/ok.png" class="absolute right-16 top-20 h-28" />
 
 ---
 
@@ -915,7 +915,7 @@ Feature: Buscar cursos
 
 </Es>
 
-<img src="/images/08/keys.jpg" class="absolute right-24 bottom-16 h-36" />
+<img src="/images/keys.jpg" class="absolute right-24 bottom-16 h-36" />
 
 ---
 
@@ -946,7 +946,7 @@ Feature: Buscar cursos
 
 </div>
 
-<img src="/images/08/continuous-integration.png" class="absolute right-10 top-28 w-64" />
+<img src="/images/continuous-integration.png" class="absolute right-10 top-28 w-64" />
 
 ---
 
@@ -1001,11 +1001,11 @@ Feature: Buscar cursos
 </Es>
 
 <div class="ci-diag">
-  <div class="team"><img src="/images/08/person1.png" /><img src="/images/08/person1.png" /><br><T en="Development Team" es="Equipo de desarrollo" /></div>
+  <div class="team"><img src="/images/person1.png" /><img src="/images/person1.png" /><br><T en="Development Team" es="Equipo de desarrollo" /></div>
   <div class="arr a1">⟵ checkout/commit ⟶</div>
-  <div class="repo"><img src="/images/08/server2.png" /><br><T en="Central Code repository" es="Repositorio central de código" /></div>
-  <div class="ci"><img src="/images/08/ci-web.png" /><br><T en="Continuous Integration" es="Integración continua" /> · <T en="Web Interface" es="Interfaz web" /></div>
-  <div class="rep"><img src="/images/08/reports.png" /><br><T en="Reports" es="Informes" /></div>
+  <div class="repo"><img src="/images/server2.png" /><br><T en="Central Code repository" es="Repositorio central de código" /></div>
+  <div class="ci"><img src="/images/ci-web.png" /><br><T en="Continuous Integration" es="Integración continua" /> · <T en="Web Interface" es="Interfaz web" /></div>
+  <div class="rep"><img src="/images/reports.png" /><br><T en="Reports" es="Informes" /></div>
   <div class="arr a2">↻</div>
 </div>
 
@@ -1045,7 +1045,7 @@ Feature: Buscar cursos
 
 </Es>
 
-<img src="/images/08/talking.png" class="absolute right-20 bottom-20 h-36" />
+<img src="/images/talking.png" class="absolute right-20 bottom-20 h-36" />
 
 ---
 
@@ -1073,7 +1073,7 @@ Feature: Buscar cursos
 
 </Es>
 
-<img src="/images/08/delivery.png" class="absolute right-20 top-20 h-36" />
+<img src="/images/delivery.png" class="absolute right-20 top-20 h-36" />
 
 ---
 
@@ -1096,7 +1096,7 @@ Feature: Buscar cursos
 
 </Es>
 
-<img src="/images/08/clock.png" class="absolute right-24 top-20 h-32" />
+<img src="/images/clock.png" class="absolute right-24 top-20 h-32" />
 
 ---
 
@@ -1131,7 +1131,7 @@ Feature: Buscar cursos
 
 </div>
 
-<img src="/images/08/clean-code.png" class="absolute right-12 top-20 h-52" />
+<img src="/images/clean-code.png" class="absolute right-12 top-20 h-52" />
 <div class="absolute right-12 top-74 text-[0.55rem]"><T en="Source" es="Fuente" />: Clean Code. Robert Martin</div>
 
 ---
@@ -1165,7 +1165,7 @@ Feature: Buscar cursos
 
 </Es>
 
-<img src="/images/08/scrum.jpg" class="absolute right-24 top-24 h-44 shadow" />
+<img src="/images/scrum.jpg" class="absolute right-24 top-24 h-44 shadow" />
 
 ---
 layout: section
@@ -1281,7 +1281,7 @@ flowchart LR
 
 </div>
 
-<img src="/images/08/package.png" class="absolute right-20 bottom-20 h-40" />
+<img src="/images/package.png" class="absolute right-20 bottom-20 h-40" />
 
 ---
 
@@ -1436,7 +1436,7 @@ flowchart LR
 
 </Es>
 
-<img src="/images/08/enso.jpg" class="absolute right-28 top-20 h-28" />
+<img src="/images/enso.jpg" class="absolute right-28 top-20 h-28" />
 
 <div class="absolute right-12 top-56 border border-black bg-gray-100 px-3 py-1 text-sm font-serif shadow">
 <b><T en="Wabi-sabi philosophy" es="Filosofía Wabi-sabi" /></b><br>
@@ -1554,10 +1554,10 @@ layout: section
 </div>
 
 <div class="coding-diag">
-  <div class="p"><img src="/images/08/person2.png" /><T en="Programmer" es="Programador" /></div>
+  <div class="p"><img src="/images/stakeholder1.png" /><T en="Programmer" es="Programador" /></div>
   <div class="prog"><T en="Program" es="Programa" /></div>
   <div class="c">🖥<br><T en="Computer" es="Ordenador" /></div>
-  <div class="o"><img src="/images/08/person3.png" /><T en="Other programmers & maintainers" es="Otros programadores y personas de mantenimiento" /></div>
+  <div class="o"><img src="/images/stakeholder4.png" /><T en="Other programmers & maintainers" es="Otros programadores y personas de mantenimiento" /></div>
 </div>
 
 <style>
@@ -1899,7 +1899,7 @@ layout: section
 </Es>
 
 <div class="absolute left-48 bottom-10 border border-black px-2 text-xs font-serif"><T en="More information" es="Más información" />:<br><a href="http://rogerdudler.github.com/git-guide/">http://rogerdudler.github.com/git-guide/</a></div>
-<img src="/images/08/git.png" class="absolute right-48 bottom-8 h-14" />
+<img src="/images/git.png" class="absolute right-48 bottom-8 h-14" />
 
 ---
 
@@ -2077,7 +2077,7 @@ layout: section
 </Es>
 
 <div class="absolute right-10 bottom-6 w-80 text-[0.55rem]">
-  <img src="/images/08/firefox-deps.png" />
+  <img src="/images/firefox-deps.png" />
   <T en="Mozilla Firefox dependency graph" es="Grafo de dependencias de Mozilla Firefox" /><br>
   <T en="Source" es="Fuente" />: The purely functional deployment model. E. Dolstra (PhD Thesis, 2006)
 </div>
@@ -2462,7 +2462,7 @@ layout: section
 </Es>
 
 <div class="absolute right-48 bottom-10 text-center text-xs font-serif">
-  <img src="/images/08/jason-van-zyl.jpg" class="h-40 mx-auto" />
+  <img src="/images/jason-van-zyl.jpg" class="h-40 mx-auto" />
   Jason van Zyl<br><T en="Creator of Maven" es="Creador Maven" />
 </div>
 
@@ -2493,7 +2493,7 @@ layout: section
 
 </Es>
 
-<img src="/images/08/maven.jpg" class="absolute right-12 bottom-10 h-10" />
+<img src="/images/maven.jpg" class="absolute right-12 bottom-10 h-10" />
 
 ---
 
@@ -2551,7 +2551,7 @@ layout: section
 </Es>
 
 <div class="ml-40 mt-4 font-mono text-sm">
-  <img src="/images/08/central-repository.png" class="h-6" />
+  <img src="/images/central-repository.png" class="h-6" />
   <a href="http://search.maven.org/">http://search.maven.org/</a><br><br>
   <span class="font-serif text-base"><T en="Other repositories" es="Otros repositorios" />:</span><br>
   <a href="https://bintray.com/">https://bintray.com/</a>

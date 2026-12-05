@@ -392,8 +392,8 @@ Un punto de vista es desde dónde estás mirando
 </Es>
 
 <div class="flex gap-6 justify-center mt-2">
-  <img src="/images/03/sketch-1.jpg" class="h-36 shadow-lg">
-  <img src="/images/03/sketch-2.jpg" class="h-36 shadow-lg">
+  <img src="/images/sketch-1.jpg" class="h-36 shadow-lg">
+  <img src="/images/sketch-2.jpg" class="h-36 shadow-lg">
 </div>
 <p class="text-xs text-center mt-1"><T en="Source" es="Fuente" />: <a href="https://c4model.com/">https://c4model.com/</a></p>
 
@@ -439,12 +439,12 @@ flowchart LR
 
 <div class="grid grid-cols-2 gap-4 mt-3 text-xs">
 <div>
-  <img src="/images/03/twitter-whiteboard.jpg" class="h-56 mx-auto">
+  <img src="/images/twitter-whiteboard.jpg" class="h-56 mx-auto">
   <T en="Original post by Elon Musk" es="Post original de Elon Musk" />:<br>
   <a href="https://x.com/elonmusk/status/1593899029531803649">https://x.com/elonmusk/status/1593899029531803649</a>
 </div>
 <div>
-  <img src="/images/03/twitter-bytebytego.jpg" class="h-56 mx-auto">
+  <img src="/images/twitter-bytebytego.jpg" class="h-56 mx-auto">
   <T en="ByteByteGo diagram" es="Diagrama de ByteByteGo" />:<br>
   <a href="https://x.com/alexxubyte/status/1594008281340530688">https://x.com/alexxubyte/status/1594008281340530688</a>
 </div>
@@ -482,7 +482,7 @@ User <-- Manager : ok
 @enduml
 ```
 
-<img src="/images/03/plantuml-sequence.png" class="h-52 mx-auto">
+<img src="/images/plantuml-sequence.png" class="h-52 mx-auto">
 
 </div>
 
@@ -793,7 +793,7 @@ User <-- Manager : ok
     8.- Crosscutting concepts<br>9.- Architectural decisions<br>10.- Quality requirements<br>11.- Risks and technical debt
   </div>
   <div style="grid-row: 3; grid-column: 2" class="pl-3">12.- Glossary</div>
-  <img src="/images/03/filing-cabinet.png" class="cabinet">
+  <img src="/images/filing-cabinet.png" class="cabinet">
 </div>
 
 <p class="text-xs text-right"><T en="Picture source" es="Fuente imagen" />: <a href="https://commons.wikimedia.org/wiki/File:Ficherosclasicoscatalogo.JPG">Wikimedia Commons</a></p>
@@ -826,7 +826,7 @@ User <-- Manager : ok
 
 </Es>
 
-<img src="/images/03/arc42-intro.png" class="h-36 mx-auto mt-6">
+<img src="/images/arc42-intro.png" class="h-36 mx-auto mt-6">
 <p class="text-xs text-right"><T en="Picture source" es="Fuente imagen" />: <a href="https://arc42.org/overview/">https://arc42.org/overview/</a></p>
 
 ---
@@ -976,7 +976,7 @@ User <-- Manager : ok
 | | |
 
 </div>
-<img src="/images/03/arc42-constraints.png" class="h-32 mx-auto">
+<img src="/images/arc42-constraints.png" class="h-32 mx-auto">
 </div>
 
 ---
@@ -1000,7 +1000,7 @@ User <-- Manager : ok
 
 </Es>
 
-<img src="/images/03/arc42-context.png" class="h-32 ml-auto mr-12 mt-8">
+<img src="/images/arc42-context.png" class="h-32 ml-auto mr-12 mt-8">
 
 ---
 
@@ -1062,7 +1062,7 @@ NOTA:<br>El diagrama de contexto técnico es opcional<br>Muchas veces basta con 
 
 # <T en="Business context vs technical context" es="Contexto de negocio vs contexto técnico" />
 
-<img src="/images/03/business-vs-technical-context.png" class="h-90 mx-auto">
+<img src="/images/business-vs-technical-context.png" class="h-90 mx-auto">
 
 ---
 
@@ -1097,7 +1097,7 @@ NOTA:<br>El diagrama de contexto técnico es opcional<br>Muchas veces basta con 
 </Es>
 
 </div>
-<img src="/images/03/lightbulb.png" class="h-36 mx-auto">
+<img src="/images/lightbulb.png" class="h-36 mx-auto">
 </div>
 
 ---
@@ -1131,7 +1131,7 @@ NOTA:<br>El diagrama de contexto técnico es opcional<br>Muchas veces basta con 
 </Es>
 
 </div>
-<img src="/images/03/arc42-building-blocks.png" class="h-60 mx-auto">
+<img src="/images/arc42-building-blocks.png" class="h-60 mx-auto">
 </div>
 
 ---
@@ -1173,7 +1173,7 @@ NOTA:<br>El diagrama de contexto técnico es opcional<br>Muchas veces basta con 
 </Es>
 
 </div>
-<img src="/images/03/arc42-runtime.png" class="w-full">
+<img src="/images/arc42-runtime.png" class="w-full">
 </div>
 
 ---
@@ -1203,7 +1203,7 @@ NOTA:<br>El diagrama de contexto técnico es opcional<br>Muchas veces basta con 
 </Es>
 
 </div>
-<img src="/images/03/arc42-deployment.png" class="h-48 mx-auto">
+<img src="/images/arc42-deployment.png" class="h-48 mx-auto">
 </div>
 
 ---
@@ -1233,7 +1233,7 @@ NOTA:<br>El diagrama de contexto técnico es opcional<br>Muchas veces basta con 
 </Es>
 
 </div>
-<img src="/images/03/arc42-crosscutting.png" class="h-48 mx-auto">
+<img src="/images/arc42-crosscutting.png" class="h-48 mx-auto">
 </div>
 
 ---
@@ -1259,7 +1259,7 @@ NOTA:<br>El diagrama de contexto técnico es opcional<br>Muchas veces basta con 
 
 </Es>
 
-<img src="/images/03/arc42-decisions.png" class="h-36 ml-auto mr-12">
+<img src="/images/arc42-decisions.png" class="h-36 ml-auto mr-12">
 
 ---
 
@@ -1280,7 +1280,7 @@ NOTA:<br>El diagrama de contexto técnico es opcional<br>Muchas veces basta con 
 
 </Es>
 
-<img src="/images/03/arc42-quality-scenarios.png" class="h-44 ml-auto mr-12 mt-4">
+<img src="/images/arc42-quality-scenarios.png" class="h-44 ml-auto mr-12 mt-4">
 
 ---
 
@@ -1338,7 +1338,7 @@ NOTA:<br>El diagrama de contexto técnico es opcional<br>Muchas veces basta con 
 </Es>
 
 </div>
-<img src="/images/03/arc42-quality-scenarios.png" class="w-full">
+<img src="/images/arc42-quality-scenarios.png" class="w-full">
 </div>
 
 ---
@@ -1366,7 +1366,7 @@ NOTA:<br>El diagrama de contexto técnico es opcional<br>Muchas veces basta con 
 
 </Es>
 
-<img src="/images/03/arc42-risks.png" class="h-32 ml-auto mr-16">
+<img src="/images/arc42-risks.png" class="h-32 ml-auto mr-16">
 
 ---
 

@@ -48,9 +48,9 @@ authors:
 </Es>
 
 <div class="absolute bottom-10 left-16 right-16 flex items-end justify-between">
-  <img src="/images/07/ruins.png" class="h-24" />
-  <div class="text-center text-xs"><img src="/images/07/architect.png" class="h-20 mx-auto" /><T en="Architect" es="Arquitecto" /></div>
-  <img src="/images/07/city.png" class="h-32" />
+  <img src="/images/ruins-architecturetechniques.png" class="h-24" />
+  <div class="text-center text-xs"><img src="/images/architect-architecturetechniques.png" class="h-20 mx-auto" /><T en="Architect" es="Arquitecto" /></div>
+  <img src="/images/city-architecturetechniques.png" class="h-32" />
 </div>
 
 ---
@@ -59,7 +59,7 @@ authors:
 
 <div class="role">
   <div class="stk">
-    <div class="people"><img src="/images/07/stakeholder1.png" /><img src="/images/07/stakeholder2.png" /><img src="/images/07/stakeholder3.png" /><img src="/images/07/stakeholder4.png" /></div>
+    <div class="people"><img src="/images/stakeholder1.png" /><img src="/images/stakeholder2.png" /><img src="/images/stakeholder3.png" /><img src="/images/stakeholder4.png" /></div>
     Stakeholders
   </div>
   <div class="arr a1">➡</div>
@@ -71,7 +71,7 @@ authors:
     <T en="Concerns" es="Preocupaciones" />
   </div>
   <div class="comm">
-    <img src="/images/07/community.png" />
+    <img src="/images/community.png" />
     <div class="box"><T en="Community Experience" es="Experiencia de la comunidad" /></div>
   </div>
   <div class="arr a2">➡</div>
@@ -79,7 +79,7 @@ authors:
     <T en="Tactics" es="Tácticas" /><br><T en="Styles" es="Estilos" /><br><T en="Patterns" es="Patrones" /><br><T en="Anti-patterns" es="Anti-patrones" /><br>. . .
   </div>
   <div class="arch">
-    <img src="/images/07/architect.png" />
+    <img src="/images/architect-architecturetechniques.png" />
     <T en="Software Architect" es="Arquitecto de Software" />
   </div>
   <div class="arr a3">➘</div>
@@ -202,7 +202,7 @@ authors:
 </Es>
 
 <div class="absolute left-24 bottom-10 flex items-end gap-2">
-  <img src="/images/07/sa-in-practice.jpg" class="h-32" />
+  <img src="/images/sa-in-practice.jpg" class="h-32" />
   <div class="text-xs font-mono">
     <a href="http://www.ece.ubc.ca/~matei/EECE417/BASS/ch05lev1sec1.html">http://www.ece.ubc.ca/~matei/EECE417/BASS/ch05lev1sec1.html</a><br>
     <a href="https://www.cs.unb.ca/~wdu/cs6075w10/sa2.htm">https://www.cs.unb.ca/~wdu/cs6075w10/sa2.htm</a>
@@ -235,7 +235,7 @@ authors:
 
 </Es>
 
-<img src="/images/07/notre-dame.png" class="absolute right-16 bottom-10 h-40" />
+<img src="/images/notre-dame.png" class="absolute right-16 bottom-10 h-40" />
 
 ---
 
@@ -264,7 +264,7 @@ authors:
 
 </Es>
 
-<img src="/images/07/skyscrapers.png" class="absolute right-8 bottom-2 h-24" />
+<img src="/images/skyscrapers.png" class="absolute right-8 bottom-2 h-24" />
 
 ---
 
@@ -301,8 +301,8 @@ authors:
 
 </div>
 
-<img src="/images/07/stairs.png" class="absolute right-24 top-24 h-32" />
-<img src="/images/07/balcony.png" class="absolute right-20 bottom-10 h-28" />
+<img src="/images/stairs.png" class="absolute right-24 top-24 h-32" />
+<img src="/images/balcony.png" class="absolute right-20 bottom-10 h-28" />
 
 ---
 
@@ -392,7 +392,7 @@ authors:
 ---
 
 <div class="flex items-end gap-4 h-full -mt-4">
-  <img src="/images/07/pattern-language.png" class="h-[30rem]" />
+  <img src="/images/pattern-language.png" class="h-[30rem]" />
   <div class="text-xs pb-10">
     <T en="Example of pattern language" es="Ejemplo de lenguaje de patrones" /><br>
     <T en="Source:" es="Fuente:" /> "SOA with REST" book
@@ -468,7 +468,7 @@ authors:
 
 </div>
 <div class="-mt-14">
-  <img src="/images/07/reference-architecture.png" class="h-[23rem]" />
+  <img src="/images/reference-architecture.png" class="h-[23rem]" />
   <div class="text-[0.6rem]"><T en="Source:" es="Fuente:" /> Microsoft Application Architecture Guide, 2nd Ed.</div>
 </div>
 </div>
@@ -500,7 +500,7 @@ authors:
 
 </Es>
 
-<img src="/images/07/dssa.png" class="absolute right-12 bottom-10 h-32" />
+<img src="/images/dssa.png" class="absolute right-12 bottom-10 h-32" />
 
 ---
 

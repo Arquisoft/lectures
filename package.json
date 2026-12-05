@@ -4,8 +4,8 @@
   "type": "module",
   "description": "Bilingual (English/Spanish) Slidev lecture notes for the Software Architecture course",
   "scripts": {
-    "dev": "slidev slides01.md --open",
-    "dev:es": "cross-env VITE_SLIDES_LANG=es slidev slides01.md --open",
+    "dev": "slidev TE01_Presentation.md --open",
+    "dev:es": "cross-env VITE_SLIDES_LANG=es slidev TE01_Presentation.md --open",
     "export": "node scripts/export.mjs",
     "export:en": "node scripts/export.mjs --lang en",
     "export:es": "node scripts/export.mjs --lang es",
