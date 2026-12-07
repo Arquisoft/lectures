@@ -7,6 +7,7 @@ import assert from 'node:assert/strict'
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { basename, join } from 'node:path'
 import { describe, test } from 'node:test'
+import { mermaidFor, splitMermaid } from '../setup/mermaid-lang.mjs'
 import { headmatter, lectures, listFiles, readDeck, root, slides } from './lib/decks.mjs'
 
 const IMAGE_DIR = join(root, 'public', 'images')
@@ -121,6 +122,15 @@ for (const lecture of lectures) {
       }
     })
 
+    test('<T> in a Mermaid diagram is <T en="…" es="…" />', () => {
+      // setup/mermaid-lang.mjs only recognises this exact form.
+      for (const m of raw.matchAll(/^```mermaid[^\n]*\n([\s\S]*?)^```/gm)) {
+        const line = raw.slice(0, m.index).split('\n').length
+        const rest = m[1].replace(/<T\s+en="[^"]+"\s+es="[^"]+"\s*\/>/g, '')
+        assert.doesNotMatch(rest, /<T\s/, `${lecture.file}:${line}: write <T en="…" es="…" /> in diagrams`)
+      }
+    })
+
     test('referenced images exist', () => {
       for (const s of deckSlides) {
         for (const [, ref] of `${JSON.stringify(s.frontmatter)}\n${s.body}`.matchAll(/\/images\/([^"'`)\s>]+)/g)) {
@@ -133,6 +143,33 @@ for (const lecture of lectures) {
     })
   })
 }
+
+describe('bilingual Mermaid diagrams (setup/mermaid-lang.mjs)', () => {
+  const diagram = '```mermaid {scale: 0.8}\nflowchart LR\n  A[<T en="Question" es="Pregunta" />] -->|<T en="to" es="a" />| B[LLM]\n```'
+
+  test('a diagram with <T> becomes an <En> block and an <Es> block', () => {
+    const out = splitMermaid(`# Title\n\n${diagram}\n\nText`)
+    assert.match(out, /<En>\n\n```mermaid \{scale: 0\.8\}\n[\s\S]*A\[Question\] -->\|to\| B\[LLM\]\n```\n\n<\/En>/)
+    assert.match(out, /<Es>\n\n```mermaid \{scale: 0\.8\}\n[\s\S]*A\[Pregunta\] -->\|a\| B\[LLM\]\n```\n\n<\/Es>/)
+    assert.ok(out.startsWith('# Title\n\n') && out.endsWith('\n\nText'), 'text around the diagram does not change')
+    assert.doesNotMatch(out, /<T\s/)
+  })
+
+  test('a diagram without <T> does not change', () => {
+    const plain = '```mermaid\nflowchart LR\n  A --> B\n```'
+    assert.equal(splitMermaid(plain), plain)
+  })
+
+  test('<T> outside diagrams does not change', () => {
+    const md = '# <T en="Title" es="Título" />\n\n```js\nconst x = \'<T en="a" es="b" />\'\n```'
+    assert.equal(splitMermaid(md), md)
+  })
+
+  test('mermaidFor selects one language', () => {
+    assert.equal(mermaidFor('A[<T en="Yes" es="Sí" />]', 'es'), 'A[Sí]')
+    assert.equal(mermaidFor('A[<T en="Yes" es="Sí" />]', 'en'), 'A[Yes]')
+  })
+})
 
 describe('public/images', () => {
   const files = readdirSync(IMAGE_DIR, { withFileTypes: true })

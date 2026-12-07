@@ -35,13 +35,22 @@ hand, run `git config core.hooksPath .githooks`.
 Bilingual (English/Spanish) [Slidev](https://sli.dev/) slides for the Software
 Architecture course. See `README.md` for details.
 
-- One markdown file per lecture: `TE01_Presentation.md` … `TE13_Business.md`.
-  The list, with the PDF names, is in `lectures.json`.
+- One markdown file per lecture: `TE01_Presentation.md` …
+  `TE14_SoftwareArchitecture_AI.md`. The list, with the PDF names, is in
+  `lectures.json`.
 - Every lecture file contains both languages.
   - Short text uses `<T en="…" es="…" />`.
   - Blocks of markdown go inside `<En>` … `</En>` and `<Es>` … `</Es>`, with
     blank lines inside the tags.
+  - Put a blank line between a closing `</En>` or `</Es>` and the next
+    code block. Without it, the code block shows as plain text.
   - Shared content (layout, diagrams, code, images) is written once.
+  - In Mermaid diagrams, write each label that contains words as
+    `<T en="…" es="…" />`, for example
+    `A[<T en="Question" es="Pregunta" />] -->|<T en="yes" es="sí" />| B[LLM]`.
+    Labels that are the same in both languages (`LLM`, code, names) need no
+    `<T>`. `setup/preparser.ts` makes an English and a Spanish copy of each
+    diagram that contains `<T>`. Do not write two copies of a diagram.
   - In Vue components, use `t('English', 'Español')` from
     `composables/useLang.ts`.
 - When adding or changing text, always update **both** languages.
@@ -53,6 +62,40 @@ Architecture course. See `README.md` for details.
   - Reuse an existing image before adding a duplicate.
 - Do not commit the original PowerPoint files. `ppts/` and `*.pptx` are
   ignored.
+
+## Writing style (mandatory)
+
+Write the English text in **Simplified Technical English** (ASD-STE100).
+Write the Spanish text with the same structure and the same simple style.
+
+- Use short sentences: 20 words or fewer for instructions, 25 words or fewer
+  for descriptions.
+- Write one idea in each sentence.
+- Use the active voice and the present tense. Write instructions in the
+  imperative ("Validate the output").
+- Use simple, common words. Do not use idioms, metaphors or slang.
+- Use one term for one concept, and use it in all slides (for example, do
+  not mix "orchestrator" and "agent controller" for the same component).
+- Do not use a word with more than one meaning when a word with one meaning
+  is available.
+- Explain an abbreviation the first time that you use it.
+- In Spanish, keep established English technical terms in italics when they
+  are common in the field (*prompt*, *token*, *embedding*), and give the
+  Spanish term the first time when there is one.
+
+Make the slides look like the other lectures:
+
+- A title and short bullet points, with one level of sub-points.
+- Use phrases in bullet points, not paragraphs. Do not end a phrase with a
+  full stop. A full sentence (for example a bold key message) ends with one.
+- Six to eight bullet points on a slide is the maximum. Split a long slide
+  into two.
+- Use a table to compare options, and a diagram to show a structure or flow.
+- Use at most one bold key message for each slide.
+- Start each part of a lecture with a `layout: section` slide, and end the
+  lecture with an "End of presentation" / "Fin" section slide.
+- Check that each slide fits on the page in both languages. Spanish text is
+  usually longer.
 
 ## Commands
 

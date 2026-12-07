@@ -3,7 +3,7 @@
 Lecture notes of the Software Architecture course, written with [Slidev](https://sli.dev/).
 
 Every lecture is **one markdown file containing both English and Spanish**
-(`TE01_Presentation.md` … `TE13_Business.md`, named after the original PowerPoint decks). Layouts, diagrams, images and code blocks are
+(`TE01_Presentation.md` … `TE14_SoftwareArchitecture_AI.md`, named after the original PowerPoint decks). Layouts, diagrams, images and code blocks are
 written once; only the text is translated. PDFs are generated for each language.
 
 ## Quick start
@@ -104,6 +104,7 @@ external request, so they don't depend on the network or on machine speed.
 | Short text (titles, labels, table cells) | `# <T en="Lecturers" es="Profesores" />` |
 | Blocks of markdown (lists, paragraphs, tables) | `<En>` … `</En>` and `<Es>` … `</Es>` |
 | Shared content (code, diagrams, images, math, layout) | write it once, outside `<En>`/`<Es>` |
+| Text in Mermaid diagrams | `A[<T en="Question" es="Pregunta" />]`, see below |
 | Strings inside Vue components | `t('Lecture', 'Tema')` from `composables/useLang.ts` |
 
 Leave **blank lines** inside `<En>`/`<Es>` so Slidev parses the markdown:
@@ -134,13 +135,30 @@ flowchart TB
 ```
 ````
 
+In a Mermaid diagram, write each label with words as `<T en="…" es="…" />`.
+`setup/preparser.ts` turns the diagram into an English copy inside `<En>` and
+a Spanish copy inside `<Es>`, so the diagram is written only once:
+
+````md
+```mermaid
+flowchart LR
+  Q[<T en="Question" es="Pregunta" />] -->|<T en="sends" es="envía" />| M[LLM]
+```
+````
+
+Leave a blank line between `</Es>` and a following code block, or the code
+block shows as plain text.
+
+Write the text in Simplified Technical English and plain Spanish, and keep
+the slide style of the other lectures. AGENTS.md gives the rules.
+
 Speaker notes (HTML comments at the end of a slide) are plain text. Write both
 languages in them if you need notes.
 
 ## Project structure
 
 ```
-TE01_Presentation.md … TE13_Business.md   one bilingual deck per lecture
+TE01_Presentation.md … TE14_…_AI.md      one bilingual deck per lecture
 lectures.json               lecture ids + EN/ES names used for the PDF filenames
 composables/useLang.ts      shared reactive `lang` ref, toggleLang(), t(), ?lang= sync
 components/En.vue, Es.vue   show their content only in that language
@@ -151,6 +169,7 @@ global-top.vue / global-bottom.vue  running header and slide number
 components/SlideZoom.vue    image lightbox and zoom while presenting
 setup/shortcuts.ts          `L` key toggles the language
 setup/main.ts               keeps ?lang= in the URL in sync with the router
+setup/preparser.ts          bilingual Mermaid diagrams (logic in setup/mermaid-lang.mjs)
 style.css                   shared styling
 public/images/              all images (one flat folder, shared between lectures;
                             -en/-es suffix for language-specific versions)
@@ -161,5 +180,5 @@ components/AutomationHooks.vue  read-only deck handle used by the browser tests
 pdf/EN, pdf/ES              generated PDFs
 ```
 
-All 13 lectures have been ported from the original PowerPoint decks. The
+Lectures 1–13 have been ported from the original PowerPoint decks. The
 original `.pptx` files are not kept in the repository (`ppts/` is ignored).
