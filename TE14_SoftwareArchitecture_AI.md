@@ -27,6 +27,7 @@ authors:
 
 <En>
 
+- Describe how software development approaches evolve
 - Explain the role of an LLM in a software system
 - Read a reference architecture for an LLM application
 - Select RAG, GraphRAG, workflows or agents
@@ -38,6 +39,7 @@ authors:
 </En>
 <Es>
 
+- Describir cómo evolucionan los enfoques de desarrollo de software
 - Explicar el papel de un LLM en un sistema software
 - Interpretar una arquitectura de referencia para una aplicación con LLM
 - Elegir entre RAG, GraphRAG, flujos de trabajo o agentes
@@ -78,8 +80,149 @@ authors:
 </Es>
 
 ---
+layout: section
+---
 
-# <T en="A short history" es="Breve historia" />
+# <T en="From programming to AI agents" es="De la programación a los agentes de IA" />
+
+---
+
+# <T en="Evolution of software development" es="Evolución del desarrollo de software" />
+
+<div class="text-sm">
+
+<En>
+
+| Period | Approach | Main idea |
+|---|---|---|
+| 1950s | Machine code, assembler | Program the hardware directly |
+| 1960s | High-level languages, NATO conference (1968) | Software engineering starts as a discipline |
+| 1970s | Structured programming, waterfall | Control complexity with structure and phases |
+| 1980s–1990s | Object orientation, CASE tools, UML | Model the problem domain |
+| 2000s | Agile methods, open source | Short iterations and fast feedback |
+| 2010s | DevOps, cloud, continuous delivery | Automate build, test and deployment |
+| 2020s | AI assistants and coding agents | Generate code from intent |
+
+**Each step increases the level of abstraction.**
+
+</En>
+<Es>
+
+| Periodo | Enfoque | Idea principal |
+|---|---|---|
+| Años 50 | Código máquina, ensamblador | Programar el *hardware* directamente |
+| Años 60 | Lenguajes de alto nivel, conferencia de la OTAN (1968) | Nace la ingeniería del software como disciplina |
+| Años 70 | Programación estructurada, cascada | Controlar la complejidad con estructura y fases |
+| Años 80–90 | Orientación a objetos, herramientas CASE, UML | Modelar el dominio del problema |
+| Años 2000 | Métodos ágiles, código abierto | Iteraciones cortas y realimentación rápida |
+| Años 2010 | DevOps, nube, entrega continua | Automatizar construcción, pruebas y despliegue |
+| Años 2020 | Asistentes de IA y agentes de programación | Generar código a partir de la intención |
+
+**Cada paso aumenta el nivel de abstracción.**
+
+</Es>
+
+</div>
+
+---
+
+# <T en="Programming in natural language: an old goal" es="Programar en lenguaje natural: un objetivo antiguo" />
+
+<div class="text-sm">
+
+<En>
+
+| Approach | Period | Promise | Result |
+|---|---|---|---|
+| COBOL | 1959 | Code similar to English, for business users | Programmers still write the code |
+| 4GL (fourth-generation languages) | 1970s–1980s | Programs without programmers (SQL, report generators) | Good for narrow domains |
+| MDA (Model-Driven Architecture) | 2001 | Generate code from models | Models become as complex as code |
+| Low-code / no-code | 2010s | Applications without code | Simple applications, vendor lock-in |
+| Spec-driven development | 2025– | Agents generate code from specifications | Open question |
+
+**Each attempt moves the problem: we still need a precise specification.**
+
+</En>
+<Es>
+
+| Enfoque | Periodo | Promesa | Resultado |
+|---|---|---|---|
+| COBOL | 1959 | Código parecido al inglés, para usuarios de negocio | Los programadores siguen escribiendo el código |
+| 4GL (lenguajes de cuarta generación) | Años 70–80 | Programas sin programadores (SQL, generadores de informes) | Útiles en dominios concretos |
+| MDA (*Model-Driven Architecture*) | 2001 | Generar código a partir de modelos | Los modelos son tan complejos como el código |
+| *Low-code* / *no-code* | Años 2010 | Aplicaciones sin código | Aplicaciones sencillas, dependencia del proveedor |
+| Desarrollo guiado por especificaciones (*spec-driven*) | 2025– | Los agentes generan código desde especificaciones | Pregunta abierta |
+
+**Cada intento desplaza el problema: seguimos necesitando una especificación precisa.**
+
+</Es>
+
+</div>
+
+---
+
+# <T en="Two classic warnings" es="Dos advertencias clásicas" />
+
+<En>
+
+<div class="grid grid-cols-2 gap-8">
+<div>
+
+**Peter Naur (1985)**<br>*Programming as Theory Building*
+
+- A program is a theory in the minds of its programmers
+- Code and documents do not contain all the theory
+- A program "dies" when its team leaves
+- With AI: code without a theory gives comprehension debt
+
+</div>
+<div>
+
+**Edsger W. Dijkstra (1978)**<br>*On the foolishness of "natural language programming"*
+
+- Natural language is ambiguous
+- A formal notation is an advantage, not a problem
+- Formal notations make errors visible
+- With AI: specifications, types and tests must be precise
+
+</div>
+</div>
+
+**AI changes who writes the code. It does not remove the need for a theory and a precise specification.**
+
+</En>
+<Es>
+
+<div class="grid grid-cols-2 gap-8">
+<div>
+
+**Peter Naur (1985)**<br>*Programming as Theory Building*
+
+- Un programa es una teoría en la mente de sus programadores
+- El código y los documentos no contienen toda la teoría
+- Un programa "muere" cuando su equipo se va
+- Con IA: código sin teoría produce deuda de comprensión
+
+</div>
+<div>
+
+**Edsger W. Dijkstra (1978)**<br>*On the foolishness of "natural language programming"*
+
+- El lenguaje natural es ambiguo
+- Una notación formal es una ventaja, no un problema
+- Las notaciones formales hacen visibles los errores
+- Con IA: especificaciones, tipos y pruebas deben ser precisos
+
+</div>
+</div>
+
+**La IA cambia quién escribe el código. No elimina la necesidad de una teoría y de una especificación precisa.**
+
+</Es>
+
+---
+
+# <T en="A short history of AI" es="Breve historia de la IA" />
 
 <En>
 
@@ -105,6 +248,50 @@ authors:
   - Hay modelos de propósito general disponibles mediante API
 
 </Es>
+
+---
+
+# <T en="Evolution of AI coding strategies" es="Evolución de las estrategias de programación con IA" />
+
+<div class="grid grid-cols-[1fr_2fr] gap-6 items-center">
+<div>
+
+<En>
+
+- Code completions
+- Chat-based programming
+- Vibe coding
+- Coding agents
+- Agent clusters
+- Agent fleets
+- Traditional programming decreases
+
+</En>
+<Es>
+
+- Completado de código
+- Programación con chat
+- *Vibe coding*
+- Agentes de programación
+- Grupos de agentes (*clusters*)
+- Flotas de agentes (*fleets*)
+- La programación tradicional disminuye
+
+</Es>
+
+</div>
+<div>
+
+<img src="/images/evolution-of-ai-coding-strategies.webp" class="w-full" />
+
+</div>
+</div>
+
+<div class="text-xs opacity-70 mt-2">
+
+<T en="Source" es="Fuente" />: Steve Yegge (2025). [Revenge of the junior developer](https://sourcegraph.com/blog/revenge-of-the-junior-developer). Sourcegraph blog.
+
+</div>
 
 ---
 layout: section
@@ -1971,6 +2158,9 @@ layout: section
 - Antonio Gullí (2025). *[Agentic Design Patterns: A Hands-On Guide to Building Intelligent Systems](https://doi.org/10.1007/978-3-032-01402-3)*. Springer.
 - Shreya Shankar & Hamel Husain (2026). *[Evals for AI Engineers: Systematically Measuring and Improving AI Applications](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/)*. O'Reilly.
 - Model Context Protocol. [Specification and documentation](https://modelcontextprotocol.io).
+- Peter Naur (1985). [Programming as Theory Building](https://doi.org/10.1016/0165-6074(85)90032-8). *Microprocessing and Microprogramming*, 15(5).
+- Edsger W. Dijkstra (1978). [On the foolishness of "natural language programming"](https://www.cs.utexas.edu/~EWD/transcriptions/EWD06xx/EWD667.html). EWD 667.
+- Steve Yegge (2025). [Revenge of the junior developer](https://sourcegraph.com/blog/revenge-of-the-junior-developer). Sourcegraph blog.
 - Addy Osmani (2026). Blog posts:
   [The New Software Lifecycle](https://addyosmani.com/blog/new-sdlc-vibe-coding/) ·
   [Own the Outer Loop](https://addyosmani.com/blog/own-the-outer-loop/) ·
