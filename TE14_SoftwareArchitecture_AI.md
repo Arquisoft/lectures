@@ -150,6 +150,7 @@ La aplicación envía una petición al modelo y recibe una respuesta generada.
 La aplicación sigue siendo responsable de validar y utilizar esa respuesta de forma segura.
 
 </Es>
+
 ```mermaid
 flowchart LR
     A[Input text] --> B[Tokenizer]
@@ -222,8 +223,6 @@ No necesitas implementar la atención para diseñar una aplicación con LLM. Sí
 **No trates el modelo como una regla de negocio determinista.**
 
 </Es>
-
----
 
 ---
 layout: section
@@ -307,8 +306,9 @@ El orquestador coordina la aplicación.
 El modelo no es responsable de la seguridad, los permisos ni las reglas de negocio.
 
 </Es>
+
 ```mermaid
-flowchart TB
+flowchart LR
     U[User] --> UI[Web or mobile UI]
     UI --> API[Application API]
     API --> AUTH[Identity and access control]
@@ -424,19 +424,22 @@ The retrieval pipeline is a real software subsystem. It needs monitoring and tes
 La canalización de recuperación es un subsistema software real. Necesita monitorización y pruebas.
 
 </Es>
-```mermaid
+
+```mermaid {scale: 0.58}
 flowchart TB
     subgraph Indexing
+      direction LR
       D[Documents] --> P[Parse and clean]
       P --> C[Split into chunks]
       C --> E[Create embeddings]
-      E --> V[(Vector index)]
       C --> S[(Source document store)]
     end
+    Indexing --> V[(Vector index)]
+    V --> Query
     subgraph Query
+      direction LR
       Q[User question] --> QE[Question embedding]
       QE --> R[Retrieve relevant chunks]
-      V --> R
       R --> B[Build context]
       Q --> B
       B --> M[LLM]
@@ -507,11 +510,17 @@ Utiliza GraphRAG cuando una pregunta requiera conectar varios documentos o recor
 # <T en="GraphRAG: architecture and trade-offs" es="GraphRAG: arquitectura y compromisos" />
 <En>
 
+<div class="grid grid-cols-2 gap-8">
+<div>
+
 **Benefits**
 
 - Represents relationships across sources.
 - Supports multi-hop questions.
 - Can support global summaries.
+
+</div>
+<div>
 
 **Costs**
 
@@ -520,16 +529,25 @@ Utiliza GraphRAG cuando una pregunta requiera conectar varios documentos o recor
 - Graph updates need maintenance.
 - Evaluation is difficult.
 
+</div>
+</div>
+
 GraphRAG is not automatically better than RAG.
 
 </En>
 <Es>
+
+<div class="grid grid-cols-2 gap-8">
+<div>
 
 **Ventajas**
 
 - Representa relaciones entre fuentes.
 - Permite responder preguntas de varios saltos.
 - Puede generar resúmenes globales.
+
+</div>
+<div>
 
 **Costes**
 
@@ -538,10 +556,14 @@ GraphRAG is not automatically better than RAG.
 - Los grafos necesitan mantenimiento.
 - La evaluación es difícil.
 
+</div>
+</div>
+
 GraphRAG no es automáticamente mejor que RAG.
 
 </Es>
-```mermaid
+
+```mermaid {scale: 0.6}
 flowchart LR
     D[Documents] --> X[Extract entities and relations]
     X --> G[(Knowledge graph)]
@@ -584,8 +606,6 @@ The query determines the retrieval strategy.
 La consulta determina la estrategia de recuperación.
 
 </Es>
-
----
 
 ---
 layout: section
@@ -635,7 +655,8 @@ Un **agente** utiliza un modelo para elegir algunos de los siguientes pasos.
 Los flujos suelen ser más fáciles de probar y controlar. Los agentes son útiles cuando la siguiente acción depende de información obtenida durante la ejecución.
 
 </Es>
-```mermaid
+
+```mermaid {scale: 0.85}
 flowchart LR
     subgraph Workflow
       A[Step 1] --> B[Step 2] --> C[Step 3]
@@ -669,8 +690,9 @@ La aplicación comprueba los permisos y valida la acción antes de ejecutarla.
 **Nunca concedas a un agente acceso ilimitado a herramientas o datos.**
 
 </Es>
+
 ```mermaid
-flowchart TB
+flowchart LR
     U[User goal] --> C[Agent controller]
     C --> M[LLM]
     M --> D{Proposed action}
@@ -736,8 +758,9 @@ Varios agentes pueden ayudar cuando las tareas se pueden separar o requieren con
 **Empieza con un agente o un flujo fijo. Añade agentes solo si existe un beneficio medido.**
 
 </Es>
-```mermaid
-flowchart TB
+
+```mermaid {scale: 0.75}
+flowchart LR
     U[Task] --> M[Manager]
     M --> R[Research agent]
     M --> A[Analysis agent]
@@ -747,8 +770,6 @@ flowchart TB
     W --> M
     M --> O[Final result]
 ```
-
----
 
 ---
 layout: section
@@ -812,7 +833,8 @@ Nos centramos en patrones que afectan a la arquitectura software:
 **Pregunta de ingeniería:** ¿puede un flujo determinista resolverlo de forma más sencilla que un agente?
 
 </Es>
-```mermaid
+
+```mermaid {scale: 0.65}
 flowchart LR
     A[Request] --> B{Route}
     B -->|Question| C[Answer flow]
@@ -842,8 +864,9 @@ La **planificación** divide un objetivo en pasos antes de ejecutarlos.
 Separa planificación y ejecución. El plan son datos: valida su esquema, permisos y límites antes de ejecutarlo.
 
 </Es>
+
 ```mermaid
-flowchart TD
+flowchart LR
     U[User goal] --> P[Planner]
     P --> V[Validate plan]
     V --> A[Execute approved tool calls]
@@ -880,6 +903,7 @@ Un sistema puede revisar su resultado intermedio:
 La reflexión no garantiza la corrección. Establece un límite de reintentos y mide si la revisión mejora el resultado.
 
 </Es>
+
 ```mermaid
 flowchart LR
     A[Generate] --> B[Check]
@@ -991,8 +1015,6 @@ Los patrones se pueden combinar. No los combines sin un requisito que lo justifi
 </Es>
 
 ---
-
----
 layout: section
 ---
 # <T en="Evaluating AI applications" es="Evaluación de aplicaciones de IA" />
@@ -1018,6 +1040,7 @@ Un ciclo útil es **analizar → medir → mejorar**.
 Utiliza evaluaciones durante el desarrollo y la operación: antes de decidir la arquitectura, después de cambiar prompts o modelos, antes de publicar versiones y tras el despliegue.
 
 </Es>
+
 ```mermaid
 flowchart LR
     A[Analyse failures] --> B[Measure behaviour]
@@ -1201,8 +1224,9 @@ Ejecuta evaluaciones fuera de línea antes de publicar. Bloquea versiones si no 
 Vigila cambios en modelos, fuentes de datos, usuarios y evaluadores.
 
 </Es>
+
 ```mermaid
-flowchart TD
+flowchart LR
     A[Code, prompt, or model change] --> B[Unit and integration tests]
     B --> C[Offline eval suite]
     C --> D{Quality and safety thresholds met?}
@@ -1280,8 +1304,6 @@ Un diseño de producción debe incluir:
 La calidad surge del modelo, los prompts, los datos, la recuperación, las herramientas, el flujo de trabajo y la experiencia de usuario.
 
 </Es>
-
----
 
 ---
 layout: section

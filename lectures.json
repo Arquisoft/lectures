@@ -11,5 +11,6 @@
   { "id": "10", "file": "TE10_Monolithic.md", "en": "Monolithic", "es": "Monolitico" },
   { "id": "11", "file": "TE11_DistributedBigDataSystems.md", "en": "DistributedBigDataSystems", "es": "DistribuidosBigData" },
   { "id": "12", "file": "TE12_Allocation.md", "en": "Allocation", "es": "Disposicion" },
-  { "id": "13", "file": "TE13_Business.md", "en": "Business", "es": "EntornoEmpresarial" }
+  { "id": "13", "file": "TE13_Business.md", "en": "Business", "es": "EntornoEmpresarial" },
+  { "id": "14", "file": "TE14_SoftwareArchitecture_AI.md", "en": "SoftwareArchitecture_AI", "es": "ArquitecturaSoftware_IA" }
 ]
