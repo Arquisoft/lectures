@@ -44,6 +44,12 @@ authors:
 </Es>
 
 ---
+layout: section
+---
+
+# <T en="Software architecture" es="Arquitectura del software" />
+
+---
 
 # <T en="What is architecture?" es="¿Qué es la arquitectura?" />
 
@@ -102,6 +108,9 @@ backgroundSize: contain
 </Es>
 
 ---
+level: 2
+toc: { en: "Definitions", es: "Definiciones" }
+---
 
 # <T en="What is software architecture? (1)" es="¿Qué es arquitectura del software? (1)" />
 
@@ -149,6 +158,8 @@ backgroundSize: contain
 
 </Es>
 
+---
+level: 2
 ---
 
 # <T en="Architecture vs Design" es="Arquitectura vs diseño" />
@@ -268,6 +279,9 @@ backgroundSize: contain
 </div>
 
 ---
+level: 2
+toc: { en: "Related disciplines", es: "Disciplinas relacionadas" }
+---
 
 # <T en="Other similar disciplines" es="Otras disciplinas similares" />
 
@@ -313,6 +327,12 @@ backgroundSize: contain
 - Cosas comunes a todas: **Estructura y visión**
 
 </Es>
+
+---
+layout: section
+---
+
+# <T en="Benefits and challenges" es="Beneficios y retos" />
 
 ---
 
@@ -460,6 +480,12 @@ backgroundSize: contain
 <p class="text-xs text-right mt-2">(*) <i>Fundamentals of Software Architecture</i>, M. Richards, N. Ford</p>
 
 ---
+layout: section
+---
+
+# <T en="Architecture design" es="Diseño de la arquitectura" />
+
+---
 
 # <T en="Architecture design" es="Proceso de diseñar una arquitectura" />
 
@@ -521,6 +547,8 @@ backgroundSize: contain
 .arch-design .stack img:nth-child(3) { top: 7rem; right: 24%; }
 </style>
 
+---
+level: 2
 ---
 
 # <T en="Architecture drivers" es="Motivaciones del proceso de arquitectura" />
@@ -731,6 +759,9 @@ backgroundSize: contain
 </Es>
 
 ---
+level: 2
+toc: { en: "Design approaches", es: "Enfoques de diseño" }
+---
 
 # <T en="Creativity vs Method" es="Creatividad vs método" />
 
@@ -846,6 +877,12 @@ backgroundSize: contain
 </div>
 
 ---
+layout: section
+---
+
+# <T en="The software architect" es="El arquitecto del software" />
+
+---
 
 # <T en="Software architect" es="Arquitecto del software" />
 
@@ -956,3 +993,10 @@ backgroundSize: contain
   clip-path: polygon(30% 100%, 30% 40%, 0 40%, 50% 0, 100% 40%, 70% 40%, 70% 100%);
 }
 </style>
+
+---
+layout: section
+hideInToc: true
+---
+
+# <T en="End of presentation" es="Fin" />

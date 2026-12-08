@@ -43,6 +43,7 @@ authors:
 
 ---
 layout: section
+hideInToc: true
 ---
 
 # <T en="1st part. Basic and monolith styles" es="Primera parte Estilos básicos y monolitos" />
@@ -68,6 +69,8 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
 
 </div>
 
+---
+level: 2
 ---
 
 # <T en="Batch" es="Secuencial - Batch" />
@@ -203,6 +206,8 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
 ]" />
 </div>
 
+---
+level: 2
 ---
 
 # Pipes & Filters
@@ -757,6 +762,8 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 </div>
 
 ---
+level: 2
+---
 
 # MVC
 
@@ -975,6 +982,8 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 <En><img src="/images/mvc-3-en.jpg" class="absolute mix-blend-multiply" style="left: 42.3%; top: 59.0%; width: 56.1%" /></En>
 <Es><img src="/images/mvc-3-es.jpg" class="absolute mix-blend-multiply" style="left: 55.2%; top: 15.0%; width: 44.8%" /></Es>
 
+---
+level: 2
 ---
 
 # PAC
@@ -1197,6 +1206,8 @@ Datos compartidos · Blackboard · Basados en reglas
 </div>
 
 ---
+level: 2
+---
 
 # <T en="Shared data" es="Datos compartidos" />
 
@@ -1393,6 +1404,8 @@ Datos compartidos · Blackboard · Basados en reglas
 ]" />
 </div>
 
+---
+level: 2
 ---
 
 # Blackboard
@@ -1602,6 +1615,8 @@ Datos compartidos · Blackboard · Basados en reglas
 ]" />
 </div>
 
+---
+level: 2
 ---
 
 # <T en="Rule based systems" es="Sistemas basados en reglas" />
@@ -1825,6 +1840,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 </div>
 
 ---
+level: 2
+---
 
 # Call-return
 
@@ -1913,6 +1930,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
+---
+level: 2
 ---
 
 # <T en="Client-Server" es="Cliente-Servidor" />
@@ -2365,6 +2384,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 
 ---
+level: 2
+---
 
 # <T en="Event driven architecture (EDA)" es="Arquitectura basada en eventos (EDA)" />
 
@@ -2572,6 +2593,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 </div>
 
 ---
+level: 2
+---
 
 # Publish-subscribe
 
@@ -2753,6 +2776,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 
 
+---
+level: 2
 ---
 
 # <T en="Actor models" es="Modelos de Actores" />
@@ -2948,6 +2973,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 <img src="/images/actor-models.jpg" class="absolute mix-blend-multiply" style="left: 55.4%; top: 65.6%; width: 31.4%" />
 
 ---
+level: 2
+---
 
 # CQRS
 
@@ -3082,6 +3109,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 
 
+---
+level: 2
 ---
 
 # Event Sourcing
@@ -3276,6 +3305,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 </div>
 
 ---
+level: 2
+---
 
 # Plugins
 
@@ -3463,6 +3494,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
+---
+level: 2
 ---
 
 # Microkernel
@@ -3672,6 +3705,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 </Es>
 
 ---
+level: 2
+---
 
 # Reflection
 
@@ -3831,6 +3866,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 ]" />
 </div>
 
+---
+level: 2
 ---
 
 # <T en="Interpreters and DSLs" es="Intérpretes y DSLs" />
@@ -4065,6 +4102,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 ]" />
 </div>
 
+---
+level: 2
 ---
 
 # <T en="Mobile code" es="Código móvil" />
@@ -4709,6 +4748,7 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 ---
 layout: section
+hideInToc: true
 ---
 
 # <T en="End of presentation" es="Fin" />

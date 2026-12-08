@@ -18,6 +18,14 @@ Switch language while presenting with the **EN/ES** button in the navigation
 bar, the **`L`** key, or a deep link such as `http://localhost:3030/3?lang=es`.
 The choice is remembered by the browser and kept in the URL.
 
+### Table of contents
+
+Press **`C`** (or the list button in the navigation bar) to see the sections
+and subsections of the lecture. Click an entry, or use ↑ ↓ and Enter, to go
+to it. `C` or Esc closes the table. A `layout: section` slide starts a
+section, and `level: 2` in the frontmatter of a slide starts a subsection
+(see `composables/useToc.ts`).
+
 ### Zooming while presenting
 
 | Action | Effect |
@@ -88,6 +96,8 @@ slides doesn't require changing them. New decks are picked up from
   - `<En>`/`<Es>` blocks are balanced, not nested, come in pairs, and have the
     blank lines Markdown needs.
   - Every `<T>` has both texts.
+  - Table of contents entries have valid levels and both texts, and each deck
+    has sections and a hidden end slide.
   - Every referenced image exists. Images are in one flat folder, kebab-case,
     used, and not duplicated.
   - Every `<DragDiagram>` box has both texts and a known kind, and its links
@@ -98,6 +108,7 @@ slides doesn't require changing them. New decks are picked up from
     failed requests, all its images load, and it isn't empty.
   - The cover, running header and page number are in place.
   - Deep links and the `L` key keep or switch the language.
+  - The `C` key opens the table of contents, and an entry goes to its slide.
   - The zoom controls respond.
   - The boxes of draggable diagrams (`<DragDiagram>`) move with the mouse, also
     when the slide is zoomed. They fit in the diagram and do not overlap, in
@@ -181,7 +192,7 @@ components/SlideZoom.vue    image lightbox and zoom while presenting
 components/DragDiagram.vue  bilingual box-and-arrow diagram drawn with D3; boxes can be dragged;
                             one colour and icon for each kind of box, with a legend
 components/ContextBudget.vue  bilingual stacked bar of a context window, drawn with D3
-setup/shortcuts.ts          `L` key toggles the language
+setup/shortcuts.ts          `L` key toggles the language, `C` opens the table of contents
 setup/main.ts               keeps ?lang= in the URL in sync with the router
 setup/preparser.ts          bilingual Mermaid diagrams (logic in setup/mermaid-lang.mjs)
 style.css                   shared styling

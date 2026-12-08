@@ -168,6 +168,33 @@ for (const lecture of decks) {
       }
     })
 
+    test('the C key opens the table of contents, and an entry goes to its slide', async () => {
+      const deck = await openDeck(lecture, '?lang=en')
+      try {
+        const { page } = deck
+        await showSlide(page, 2)
+        await page.keyboard.press('c')
+        await page.waitForSelector('[data-toc] [data-toc-entry]')
+        // While the table is open, the arrow keys do not change the slide.
+        await page.keyboard.press('ArrowRight')
+        assert.equal(await page.evaluate(() => window.__aswDeck.current()), 2)
+        const entries = await page.$$eval('[data-toc-entry]', els => els.map(e => Number(e.dataset.tocEntry)))
+        assert.ok(entries.length >= 2, 'the table has entries')
+        const target = entries.at(-1)
+        await page.click(`[data-toc-entry="${target}"]`)
+        await page.waitForFunction(n => window.__aswDeck.current() === n, target)
+        assert.equal(await page.$('[data-toc]'), null, 'the table closes')
+        await page.keyboard.press('c')
+        await page.waitForSelector('[data-toc]')
+        await page.keyboard.press('Escape')
+        await page.waitForFunction(() => !document.querySelector('[data-toc]'))
+        assert.deepEqual(deck.errors, [])
+      }
+      finally {
+        await deck.close()
+      }
+    })
+
     test('the L key switches the language and updates the URL', async () => {
       const deck = await openDeck(lecture, '?lang=en')
       try {

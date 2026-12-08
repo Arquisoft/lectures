@@ -248,6 +248,8 @@ layout: section
 </style>
 
 ---
+level: 2
+---
 
 # <T en="Architectural decisions" es="Decisiones arquitectónicas" />
 
@@ -466,6 +468,9 @@ layout: section
 </div>
 
 ---
+level: 2
+toc: { en: "Risks", es: "Riesgos" }
+---
 
 # <T en="Risks" es="Riesgos" />
 
@@ -645,6 +650,8 @@ $$
 <img src="/images/problems.jpg" class="absolute right-12 bottom-10 h-44" />
 
 ---
+level: 2
+---
 
 # <T en="Technical debt" es="Deuda técnica" />
 
@@ -728,6 +735,8 @@ $$
 
 <img src="/images/gaps.jpg" class="absolute right-12 bottom-10 h-44" />
 
+---
+level: 2
 ---
 
 # <T en="Architectural erosion (drift)" es="Deterioro arquitectónico" />
@@ -891,6 +900,7 @@ $$
 
 ---
 layout: section
+hideInToc: true
 ---
 
 # <T en="The end" es="Fin" />

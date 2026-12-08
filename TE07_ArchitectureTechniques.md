@@ -115,6 +115,12 @@ authors:
 </style>
 
 ---
+layout: section
+---
+
+# <T en="Tactics" es="Tácticas" />
+
+---
 
 # <T en="Tactics" es="Tácticas" />
 
@@ -208,6 +214,12 @@ authors:
     <a href="https://www.cs.unb.ca/~wdu/cs6075w10/sa2.htm">https://www.cs.unb.ca/~wdu/cs6075w10/sa2.htm</a>
   </div>
 </div>
+
+---
+layout: section
+---
+
+# <T en="Styles and patterns" es="Estilos y patrones" />
 
 ---
 
@@ -400,6 +412,12 @@ authors:
 </div>
 
 ---
+layout: section
+---
+
+# <T en="Build or reuse" es="Construir o reutilizar" />
+
+---
 
 # <T en="Build vs reuse" es="Construir vs reutilizar" />
 
@@ -544,6 +562,7 @@ authors:
 
 ---
 layout: section
+hideInToc: true
 ---
 
 # <T en="End" es="Fin" />

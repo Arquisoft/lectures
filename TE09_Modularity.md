@@ -21,6 +21,12 @@ authors:
 # <T en="Modularity" es="Modularidad" />
 
 ---
+layout: section
+---
+
+# <T en="Modules and modularity" es="Módulos y modularidad" />
+
+---
 
 # <T en="Modularity" es="Modularidad" />
 
@@ -68,6 +74,8 @@ authors:
 
 </Es>
 
+---
+level: 2
 ---
 
 # Big Ball of Mud
@@ -190,6 +198,9 @@ authors:
 
 </Es>
 
+---
+level: 2
+toc: { en: "Modules", es: "Módulos" }
 ---
 
 # <T en="Definitions of modules" es="Definiciones de módulos" />
@@ -359,6 +370,15 @@ authors:
 - <T en="Demeter's Law" es="Ley de Demeter" />
 - <T en="Fluid interfaces" es="Interfaces fluidos" />
 
+---
+layout: section
+---
+
+# <T en="Design principles" es="Principios de diseño" />
+
+---
+level: 2
+toc: { en: "SOLID", es: "SOLID" }
 ---
 
 # <T en="SOLID design principles" es="Recomendaciones modularidad" />
@@ -591,6 +611,8 @@ authors:
 <img src="/images/dont-call-us.jpg" class="absolute right-20 bottom-10 h-32" />
 
 ---
+level: 2
+---
 
 # <T en="Cohesion" es="Cohesividad" />
 
@@ -759,6 +781,8 @@ authors:
 .tension .legend { position: absolute; right: -16rem; top: 4rem; border: 1px solid #333; padding: 0.2rem; font-size: 0.55rem; text-align: left; }
 </style>
 
+---
+level: 2
 ---
 
 # <T en="Coupling" es="Acoplamiento" />
@@ -944,6 +968,8 @@ authors:
 <En><img src="/images/sap-en.png" class="mx-auto h-56" /></En>
 <Es><img src="/images/sap-es.png" class="mx-auto h-56" /></Es>
 
+---
+level: 2
 ---
 
 # <T en="Connascence" es="Conacimiento (Connascence)" />
@@ -1193,6 +1219,9 @@ email.setSubject("Hello World");
 </style>
 
 ---
+level: 2
+toc: { en: "Other recommendations", es: "Otras recomendaciones" }
+---
 
 # <T en="Robustness Principle, Postel's law" es="Principio de robustez, ley de Postel" />
 
@@ -1354,6 +1383,7 @@ layout: section
 
 ---
 layout: section
+level: 2
 ---
 
 # <T en="Layers" es="Capas" />
@@ -1713,6 +1743,7 @@ layout: section
 
 ---
 layout: section
+level: 2
 ---
 
 # <T en="Aspect Oriented" es="Aspectos" />
@@ -1992,6 +2023,7 @@ layout: section
 
 ---
 layout: section
+level: 2
 ---
 
 # <T en="Domain based" es="Basados en dominio" />
@@ -2254,6 +2286,9 @@ Domain driven design · Estilo hexagonal · Modelos centrados en datos · Domain
 </Es>
 
 ---
+level: 3
+toc: { en: "DDD", es: "DDD" }
+---
 
 # DDD - Domain Driven Design
 
@@ -2408,6 +2443,8 @@ Domain driven design · Estilo hexagonal · Modelos centrados en datos · Domain
 
 </Es>
 
+---
+level: 3
 ---
 
 # <T en="Hexagonal style" es="Estilo hexagonal" />
@@ -2600,6 +2637,8 @@ Domain driven design · Estilo hexagonal · Modelos centrados en datos · Domain
 </Es>
 
 ---
+level: 3
+---
 
 # <T en="Clean architecture" es="Arquitectura limpia" />
 
@@ -2697,6 +2736,7 @@ Domain driven design · Estilo hexagonal · Modelos centrados en datos · Domain
 
 ---
 layout: section
+hideInToc: true
 ---
 
 # <T en="End of Presentation" es="Fin de la presentación" />

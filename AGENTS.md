@@ -118,7 +118,13 @@ Make the slides look like the other lectures:
 - Use a table to compare options, and a diagram to show a structure or flow.
 - Use at most one bold key message for each slide.
 - Start each part of a lecture with a `layout: section` slide, and end the
-  lecture with an "End of presentation" / "Fin" section slide.
+  lecture with an "End of presentation" / "Fin" section slide that has
+  `hideInToc: true`.
+- Mark the first slide of a subsection with `level: 2` in its frontmatter
+  (`level: 3` for a subsection inside it). Do not add a slide for it.
+  The table of contents (key `C`, `components/TocPanel.vue`) shows the
+  sections and subsections. When the slide title is not a good name for the
+  group, add `toc: { en: "…", es: "…" }`.
 - Check that each slide fits on the page in both languages. Spanish text is
   usually longer.
 

@@ -202,6 +202,8 @@ layout: section
 </div>
 
 ---
+level: 2
+---
 
 # <T en="Specifying quality attributes" es="Especificando atributos de calidad" />
 
@@ -421,6 +423,8 @@ layout: section
 </div>
 
 ---
+level: 2
+---
 
 # <T en="Identifying quality attributes" es="Identificando atributos de calidad" />
 
@@ -538,6 +542,8 @@ layout: section
   { from: 'lat', to: 's1', arrow: false, tree: true },
 ]" />
 
+---
+level: 2
 ---
 
 # <T en="Measuring quality attributes" es="Midiendo atributos de calidad" />
@@ -823,6 +829,8 @@ $$
 <p class="text-xs mt-2"><a href="https://www.devops-research.com/quickcheck.html">https://www.devops-research.com/quickcheck.html</a></p>
 
 ---
+level: 2
+---
 
 # <T en="Governing quality attributes" es="Gestionando atributos de calidad" />
 
@@ -845,6 +853,7 @@ $$
 
 ---
 layout: section
+hideInToc: true
 ---
 
 # <T en="End" es="Fin" />

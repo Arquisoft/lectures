@@ -24,6 +24,12 @@ authors:
 # <T en="Presentation" es="Presentación" />
 
 ---
+layout: section
+---
+
+# <T en="The course" es="La asignatura" />
+
+---
 
 # <T en="Software Architecture" es="Arquitectura del Software" />
 
@@ -496,6 +502,12 @@ Si es posible, utilizad un nombre que recuerde vuestro nombre/apellido…
 </Es>
 
 ---
+layout: section
+---
+
+# <T en="Laboratory assignment" es="Prácticas de laboratorio" />
+
+---
 
 # <T en="About the teams" es="Sobre los equipos" />
 
@@ -682,6 +694,12 @@ Antes de cada entregable<br>
 </div>
 
 ---
+layout: section
+---
+
+# <T en="Resources and dates" es="Recursos y fechas" />
+
+---
 
 # <T en="Material to follow the course" es="Material para seguir el curso" />
 
@@ -797,6 +815,7 @@ Antes de cada entregable<br>
 
 ---
 layout: section
+hideInToc: true
 ---
 
 # <T en="End of presentation" es="Fin de la presentación" />

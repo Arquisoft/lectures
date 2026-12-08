@@ -251,6 +251,8 @@ layout: section
 </style>
 
 ---
+level: 2
+---
 
 # <T en="Views & viewpoints" es="Vistas y puntos de vista" />
 
@@ -352,6 +354,12 @@ Un punto de vista es desde dónde estás mirando
 </Es>
 
 ---
+layout: section
+---
+
+# <T en="Diagrams and tools" es="Diagramas y herramientas" />
+
+---
 
 # <T en="Tools for diagrams" es="Herramientas para los diagramas" />
 
@@ -366,6 +374,9 @@ Un punto de vista es desde dónde estás mirando
 
 </div>
 
+---
+level: 2
+toc: { en: "Sketches and drawings", es: "Bocetos y dibujos" }
 ---
 
 # <T en="Sketches" es="Bocetos" />
@@ -454,6 +465,9 @@ Un punto de vista es desde dónde estás mirando
 </div>
 </div>
 
+---
+level: 2
+toc: { en: "Diagrams as text and models", es: "Diagramas como texto y modelos" }
 ---
 
 # <T en="Text-based diagramming tools" es="Herramientas de diagramas basadas en texto" />
@@ -586,6 +600,12 @@ User <-- Manager : ok
 </div>
 
 ---
+layout: section
+---
+
+# <T en="Documentation templates" es="Plantillas de documentación" />
+
+---
 
 # <T en="Software architecture templates" es="Plantillas de documentación de arquitectura" />
 
@@ -600,6 +620,8 @@ User <-- Manager : ok
 
 </div>
 
+---
+level: 2
 ---
 
 # <T en="Kruchten 4+1 views" es="Vistas 4+1 de Kruchten" />
@@ -664,6 +686,8 @@ User <-- Manager : ok
 </style>
 
 ---
+level: 2
+---
 
 # <T en="Views and beyond" es="Vistas y más (Views & beyond)" />
 
@@ -708,6 +732,8 @@ User <-- Manager : ok
 </style>
 
 ---
+level: 2
+---
 
 # C4 model (<https://c4model.com/>)
 
@@ -751,6 +777,9 @@ User <-- Manager : ok
 </div>
 </div>
 
+---
+level: 2
+toc: { en: "Arc42", es: "Arc42" }
 ---
 
 # Arc42 <https://arc42.org/>
@@ -1405,6 +1434,12 @@ NOTA:<br>El diagrama de contexto técnico es opcional<br>Muchas veces basta con 
 </div>
 
 ---
+layout: section
+---
+
+# <T en="Architecture in the code" es="La arquitectura en el código" />
+
+---
 
 # <T en="Architecturally evident coding style" es="Estilo de codificación arquitectónicamente evidente" />
 
@@ -1436,3 +1471,10 @@ NOTA:<br>El diagrama de contexto técnico es opcional<br>Muchas veces basta con 
 - <https://www.lattix.com/>, <https://structurizr.com/>
 
 </div>
+
+---
+layout: section
+hideInToc: true
+---
+
+# <T en="End of presentation" es="Fin" />

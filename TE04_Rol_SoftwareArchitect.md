@@ -67,6 +67,9 @@ layout: section
 </div>
 
 ---
+level: 2
+toc: { en: "Expectations", es: "Expectativas" }
+---
 
 # <T en="Make architectural decisions" es="Tomar decisiones arquitectónicas" />
 
@@ -345,6 +348,12 @@ layout: section
 <img src="/images/person-blue.png" class="absolute right-24 bottom-12 h-28">
 
 ---
+layout: section
+---
+
+# <T en="Working in teams" es="Trabajo en equipo" />
+
+---
 
 # <T en="Working in teams" es="Trabajo en equipo" />
 
@@ -558,6 +567,8 @@ layout: section
 </div>
 
 ---
+level: 2
+---
 
 # <T en="Team topologies" es="Topologías de equipos" />
 
@@ -726,6 +737,9 @@ layout: section
 <T en="2-pizza rule: &quot;if you can't feed a team with two pizzas, it's too large&quot;, J. Bezos" es="Regla de 2 pizzas: &quot;si no puedes dar de comer a tu equipo con 2 pizzas, es demasiado grande&quot;, J. Bezos" />
 </div>
 
+---
+level: 2
+toc: { en: "Team dynamics", es: "Dinámicas de grupo" }
 ---
 
 # <T en="Process loss" es="Pérdida por proceso" />
@@ -1216,6 +1230,7 @@ layout: section
 
 ---
 layout: section
+hideInToc: true
 ---
 
 # <T en="End" es="Fin" />

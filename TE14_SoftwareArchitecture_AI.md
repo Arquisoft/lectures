@@ -298,6 +298,9 @@ layout: section
 # <T en="Large language models" es="Grandes modelos de lenguaje" />
 
 ---
+level: 2
+toc: { en: "How an LLM works", es: "Cómo funciona un LLM" }
+---
 
 # <T en="What is an LLM?" es="¿Qué es un LLM?" />
 
@@ -411,6 +414,9 @@ layout: section
 
 </Es>
 
+---
+level: 2
+toc: { en: "Training", es: "Entrenamiento" }
 ---
 
 # <T en="How a model is trained" es="Cómo se entrena un modelo" />
@@ -661,6 +667,9 @@ layout: section
   { from: 'rlhf', to: 'assistant' }, { from: 'assistant', to: 'eval' }, { from: 'eval', to: 'deploy' },
 ]" />
 
+---
+level: 2
+toc: { en: "Limits and grounding", es: "Límites y fundamentación" }
 ---
 
 # <T en="Model limits are system constraints" es="Los límites del modelo son restricciones del sistema" />
@@ -920,6 +929,9 @@ layout: section
 # <T en="Retrieval: RAG and GraphRAG" es="Recuperación: RAG y GraphRAG" />
 
 ---
+level: 2
+toc: { en: "RAG", es: "RAG" }
+---
 
 # <T en="RAG: connect the model to your data" es="RAG: conecta el modelo con tus datos" />
 
@@ -1024,6 +1036,9 @@ layout: section
 
 </div>
 
+---
+level: 2
+toc: { en: "GraphRAG", es: "GraphRAG" }
 ---
 
 # <T en="GraphRAG: when relationships are important" es="GraphRAG: cuando importan las relaciones" />
@@ -1161,6 +1176,8 @@ layout: section
 # <T en="Workflows, agents and tools" es="Flujos de trabajo, agentes y herramientas" />
 
 ---
+level: 2
+---
 
 # <T en="Workflow or agent?" es="¿Flujo de trabajo o agente?" />
 
@@ -1242,6 +1259,9 @@ layout: section
   { from: 'tool', to: 'orch', en: 'result', es: 'resultado', curve: -150 },
 ]" />
 
+---
+level: 2
+toc: { en: "MCP and skills", es: "MCP y skills" }
 ---
 
 # <T en="Model Context Protocol (MCP)" es="Model Context Protocol (MCP)" />
@@ -1417,6 +1437,8 @@ layout: section
 </Es>
 
 ---
+level: 2
+---
 
 # <T en="Context engineering" es="Ingeniería del contexto" />
 
@@ -1553,6 +1575,9 @@ layout: section
 
 </Es>
 
+---
+level: 2
+toc: { en: "Multi-agent systems", es: "Sistemas multiagente" }
 ---
 
 # <T en="One agent or many agents?" es="¿Un agente o varios?" />
@@ -2287,6 +2312,8 @@ layout: section
 # <T en="AI and the work of the software engineer" es="La IA y el trabajo del ingeniero de software" />
 
 ---
+level: 2
+---
 
 # <T en="From writing code to judging code" es="De escribir código a juzgar código" />
 
@@ -2332,6 +2359,8 @@ layout: section
   { from: 'eng', to: 'intent', en: 'redirect', es: 'redirigir', curve: -190, dashed: true },
 ]" />
 
+---
+level: 2
 ---
 
 # <T en="New skills and new risks" es="Nuevas habilidades y nuevos riesgos" />
@@ -2395,6 +2424,8 @@ layout: section
 
 </Es>
 
+---
+level: 2
 ---
 
 # <T en="Open questions about the future" es="Preguntas abiertas sobre el futuro" />
@@ -2563,6 +2594,9 @@ layout: section
 </Es>
 
 ---
+level: 2
+toc: { en: "References", es: "Referencias" }
+---
 
 # <T en="Selected research: software architecture" es="Investigación seleccionada: arquitectura del software" />
 
@@ -2693,6 +2727,7 @@ layout: section
 
 ---
 layout: section
+hideInToc: true
 ---
 
 # <T en="End of presentation" es="Fin" />

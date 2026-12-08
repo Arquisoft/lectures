@@ -24,6 +24,7 @@ authors:
 
 ---
 layout: section
+hideInToc: true
 ---
 
 # <T en="Distributed systems" es="Sistemas distribuidos" />
@@ -64,6 +65,8 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
 
 </div>
 
+---
+level: 2
 ---
 
 # <T en="File transfer" es="Transferencia de ficheros" />
@@ -147,6 +150,8 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
 
 
 
+---
+level: 2
 ---
 
 # <T en="Shared database" es="Base de datos compartida" />
@@ -259,6 +264,8 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
 
 </Es>
 
+---
+level: 2
 ---
 
 # <T en="Remote Procedure Call (RPC)" es="Invocación procedimiento remoto" />
@@ -451,6 +458,8 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
 </Es>
 
 ---
+level: 2
+---
 
 # <T en="Messaging" es="Mensajería" />
 
@@ -563,6 +572,8 @@ Hub & Spoke · Bus
 </div>
 
 ---
+level: 2
+---
 
 # <T en="Hub & Spoke (Centralized)" es="Hub & Spoke (central/radial)" />
 
@@ -598,6 +609,8 @@ Hub & Spoke · Bus
 ]" />
 </div>
 
+---
+level: 2
 ---
 
 # Bus
@@ -693,6 +706,8 @@ Hub & Spoke · Bus
 
 </Es>
 
+---
+level: 2
 ---
 
 # <T en="Broker" es="Patrón Bróker" />
@@ -857,6 +872,8 @@ Hub & Spoke · Bus
 
 </Es>
 
+---
+level: 2
 ---
 
 # Peer-to-Peer
@@ -1029,6 +1046,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </div>
 
+---
+level: 2
 ---
 
 # SOA
@@ -1219,6 +1238,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
+---
+level: 2
 ---
 
 # WS-*
@@ -1478,6 +1499,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 </Es>
 
 ---
+level: 2
+---
 
 # REST
 
@@ -1731,6 +1754,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 </div>
 
 ---
+level: 2
+---
 
 # <T en="Service based architecture" es="Arquitectura basada en servicios" />
 
@@ -1911,6 +1936,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 
 
+---
+level: 2
 ---
 
 # <T en="Microservices" es="Microservicios" />
@@ -2687,6 +2714,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 <Es><img src="/images/other-microservices-patterns-es.png" class="absolute mix-blend-multiply" style="left: 35.2%; top: 15.0%; width: 64.8%" /></Es>
 
 ---
+level: 2
+---
 
 # <T en="Serverless" es="Arquitectura serverless" />
 
@@ -2869,6 +2898,8 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 
 </div>
 
+---
+level: 2
 ---
 
 # MapReduce
@@ -3337,6 +3368,8 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 </Es>
 
 ---
+level: 2
+---
 
 # <T en="Lambda architecture" es="Arquitectura lambda" />
 
@@ -3550,6 +3583,8 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 <Es><img src="/images/lambda-architecture-8-es.jpg" class="absolute mix-blend-multiply" style="left: 42.8%; top: 42.3%; width: 54.5%" /></Es>
 
 ---
+level: 2
+---
 
 # <T en="Kappa architecture" es="Arquitectura Kappa" />
 
@@ -3760,6 +3795,7 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 
 ---
 layout: section
+hideInToc: true
 ---
 
 # <T en="End of presentation" es="Fin" />

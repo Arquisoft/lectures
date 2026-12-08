@@ -164,6 +164,9 @@ layout: section
 </div>
 
 ---
+level: 2
+toc: { en: "Development models", es: "Modelos de desarrollo" }
+---
 
 # <T en="Software construction" es="Construcción de software" />
 
@@ -462,6 +465,8 @@ layout: section
 </Es>
 
 ---
+level: 2
+---
 
 # <T en="Some agile principles (XP)" es="Métodos ágiles: algunas prácticas (XP)" />
 
@@ -535,6 +540,9 @@ layout: section
 <div class="absolute right-48 top-20 text-xs font-serif"><T en="Original plan" es="Plan original" /></div>
 <div class="absolute right-48 top-31 text-xs font-serif"><T en="Current plan" es="Plan actual" /></div>
 
+---
+level: 2
+toc: { en: "TDD and testing", es: "TDD y pruebas" }
 ---
 
 # <T en="TDD - Test driven development" es="2. Utilización de pruebas" />
@@ -817,6 +825,9 @@ Feature: Buscar cursos
 .env .farm { height: 5rem; }
 </style>
 
+---
+level: 2
+toc: { en: "Other XP practices", es: "Otras prácticas XP" }
 ---
 
 # <T en="Pair programming & Code reviews" es="3. Programación en parejas" />
@@ -1135,6 +1146,8 @@ Feature: Buscar cursos
 <div class="absolute right-12 top-74 text-[0.55rem]"><T en="Source" es="Fuente" />: Clean Code. Robert Martin</div>
 
 ---
+level: 2
+---
 
 # <T en="Some agile methods" es="Métodos ágiles" />
 
@@ -1257,6 +1270,8 @@ layout: section
   { from: 'v15l', to: 'v25d' }, { from: 'v15l', to: 'v25s' },
 ]" />
 
+---
+level: 2
 ---
 
 # <T en="Releases and versions" es="Releases y versiones" />
@@ -1443,6 +1458,8 @@ layout: section
 <T en="Software that is not finished: Good enough" es="Software suficientemente bueno (good enough)" />
 </div>
 
+---
+level: 2
 ---
 
 # DevOps
@@ -1870,6 +1887,8 @@ layout: section
 </Es>
 
 ---
+level: 2
+---
 
 # Git
 
@@ -2167,6 +2186,8 @@ layout: section
 </Es>
 
 ---
+level: 2
+---
 
 # <T en="Build automation" es="Automatización de construcción" />
 
@@ -2419,6 +2440,7 @@ layout: section
 
 ---
 layout: section
+level: 2
 ---
 
 # Maven
@@ -2959,6 +2981,7 @@ site-deploy
 
 ---
 layout: section
+level: 2
 ---
 
 # npm
@@ -3164,6 +3187,7 @@ layout: section
 
 ---
 layout: section
+hideInToc: true
 ---
 
 # <T en="End" es="Fin" />

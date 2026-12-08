@@ -216,7 +216,7 @@ layout: section
 layout: section
 ---
 
-# <T en="Deployment" es="Despliegue" />
+# <T en="Computing options and execution environments" es="Opciones de cómputo y entornos de ejecución" />
 
 ---
 
@@ -254,6 +254,8 @@ layout: section
 ]" />
 </div>
 
+---
+level: 2
 ---
 
 # <T en="Software computing options" es="Opciones de ejecución de software" />
@@ -613,6 +615,8 @@ layout: section
 </div>
 
 ---
+level: 2
+---
 
 # <T en="Execution environments" es="Entornos de ejecución" />
 
@@ -827,6 +831,8 @@ layout: section
 
 </div>
 
+---
+level: 2
 ---
 
 # <T en="Containers & docker" es="Contenedores y docker" />
@@ -1218,6 +1224,8 @@ layout: section
 
 
 ---
+level: 2
+---
 
 # <T en="Mutable vs Immutable infrastructure" es="Infraestructura mutable vs inmutable" />
 
@@ -1273,6 +1281,8 @@ layout: section
 ]" />
 </div>
 
+---
+level: 2
 ---
 
 # <T en="Container management" es="Gestor contenedores" />
@@ -1343,6 +1353,8 @@ layout: section
 
 # <T en="Deployment" es="Despliegue" />
 
+---
+level: 2
 ---
 
 # <T en="Deployment pipeline" es="Canal de despliegue" />
@@ -1441,6 +1453,8 @@ layout: section
 </div>
 
 ---
+level: 2
+---
 
 # <T en="Continuous deployment" es="Despliegue continuo" />
 
@@ -1508,6 +1522,9 @@ layout: section
 </Es>
 
 ---
+level: 2
+toc: { en: "12 factor", es: "12 factores" }
+---
 
 # <T en="12 factor [https://12factor.net/](https://12factor.net/)" es="12 factores [https://12factor.net/](https://12factor.net/)" />
 
@@ -1555,11 +1572,19 @@ layout: section
 </Es>
 
 ---
+layout: section
+---
+
+# <T en="Software in production" es="Software en producción" />
+
+---
 
 # <T en="Software in production" es="Software en producción" />
 
 <img src="/images/software-in-production.jpg" class="absolute mix-blend-multiply" style="left: 17.7%; top: 26.2%; width: 62.7%" />
 
+---
+level: 2
 ---
 
 # <T en="Quality attributes in production" es="Atributos de calidad en producción" />
@@ -1721,6 +1746,8 @@ layout: section
 <Es><img src="/images/data-in-production-es.png" class="absolute mix-blend-multiply" style="left: 76.7%; top: 64.5%; width: 8.0%" /></Es>
 
 ---
+level: 2
+---
 
 # <T en="System problems" es="Problemas en sistemas" />
 
@@ -1788,6 +1815,8 @@ layout: section
 <En><img src="/images/law-of-large-systems-2-en.png" class="absolute mix-blend-multiply" style="left: 62.4%; top: 84.4%; width: 23.4%" /></En>
 <Es><img src="/images/law-of-large-systems-2-es.png" class="absolute mix-blend-multiply" style="left: 63.9%; top: 94.3%; width: 21.9%" /></Es>
 
+---
+level: 2
 ---
 
 # <T en="In-production patterns" es="Patrones en producción" />
@@ -2226,6 +2255,8 @@ layout: section
 <Es><img src="/images/chaos-engineering-2-es.png" class="absolute mix-blend-multiply" style="left: 16.8%; top: 94.0%; width: 35.2%" /></Es>
 
 ---
+level: 2
+---
 
 # <T en="In-production antipatterns" es="Antipatrones en producción" />
 
@@ -2268,6 +2299,8 @@ layout: section
 
 <img src="/images/in-production-patterns.jpg" class="absolute mix-blend-multiply" style="left: 62.2%; top: 34.2%; width: 21.3%" />
 
+---
+level: 2
 ---
 
 # <T en="Testing in production" es="Pruebas en producción" />
@@ -2454,6 +2487,8 @@ layout: section
 <Es><img src="/images/load-stress-testing-es.jpg" class="absolute mix-blend-multiply" style="left: 64.7%; top: 60.4%; width: 21.8%" /></Es>
 
 ---
+level: 2
+---
 
 # <T en="Incidents & post-mortem" es="Incidentes y post-mortem" />
 
@@ -2486,6 +2521,7 @@ layout: section
 
 ---
 layout: section
+hideInToc: true
 ---
 
 # <T en="End of presentation" es="Fin de la presentación" />

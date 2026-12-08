@@ -88,6 +88,23 @@ for (const lecture of lectures) {
       }
     })
 
+    test('table of contents: valid levels and bilingual titles, and the deck has sections', () => {
+      let entries = 0
+      for (const s of deckSlides) {
+        const fm = s.frontmatter
+        if (fm.level !== undefined)
+          assert.ok([1, 2, 3].includes(fm.level), `${where(s)}: level must be 1, 2 or 3`)
+        if (fm.toc !== undefined)
+          assert.ok(fm.toc && typeof fm.toc.en === 'string' && fm.toc.en && typeof fm.toc.es === 'string' && fm.toc.es, `${where(s)}: toc needs en and es`)
+        if (fm.toc !== undefined || fm.level !== undefined || fm.layout === 'section')
+          assert.match(s.body, /^#\s+\S/m, `${where(s)}: a table of contents entry needs a # title`)
+        if (!fm.hideInToc && (fm.layout === 'section' || fm.level))
+          entries++
+      }
+      assert.ok(entries >= 2, 'the table of contents has at least two entries')
+      assert.ok(deckSlides.some(s => s.frontmatter.layout === 'section' && s.frontmatter.hideInToc), 'the end slide is a section with hideInToc: true')
+    })
+
     test('components exist', () => {
       for (const s of deckSlides) {
         for (const [, name] of s.body.matchAll(/<([A-Z][A-Za-z0-9]*)[\s/>]/g))

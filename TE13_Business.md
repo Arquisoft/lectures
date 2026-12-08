@@ -21,6 +21,12 @@ authors:
 # <T en="Software architecture and enterprises" es="Arquitectura del software y entorno empresarial" />
 
 ---
+layout: section
+---
+
+# <T en="The architect in the enterprise" es="El arquitecto en la empresa" />
+
+---
 
 # <T en="Role of software architect" es="Rol arquitecto de software" />
 
@@ -207,6 +213,12 @@ authors:
 <Es><img src="/images/other-architects-es.png" class="absolute mix-blend-multiply" style="left: 78.9%; top: 7.4%; width: 6.7%" /></Es>
 
 ---
+layout: section
+---
+
+# <T en="Enterprise architecture" es="Arquitectura empresarial" />
+
+---
 
 # <T en="Enterprise architecture" es="Técnicas de arquitectura empresarial" />
 
@@ -386,6 +398,12 @@ authors:
 <Es><img src="/images/soft-skills-es.jpg" class="absolute mix-blend-multiply" style="left: 70.1%; top: 5.5%; width: 28.6%" /></Es>
 
 ---
+layout: section
+---
+
+# <T en="Software architecture trends" es="Tendencias en arquitectura del software" />
+
+---
 
 # <T en="Software architecture and trends" es="Arquitectura del software y tendencias Ciclo de sobre-expectación" />
 
@@ -524,6 +542,8 @@ Taxonomía de software empresarial
 ]" />
 </div>
 
+---
+level: 2
 ---
 
 # ERP
@@ -696,6 +716,8 @@ Taxonomía de software empresarial
 </div>
 
 ---
+level: 2
+---
 
 # CRM - Customer Relationship Management
 
@@ -865,6 +887,8 @@ Taxonomía de software empresarial
 </div>
 
 ---
+level: 2
+---
 
 # SCM - Supply Chain Management
 
@@ -987,6 +1011,8 @@ Taxonomía de software empresarial
 </div>
 
 ---
+level: 2
+---
 
 # <T en="WMS - Warehouse Management Software" es="WMS - Warehause Management Software" />
 
@@ -1058,6 +1084,8 @@ Taxonomía de software empresarial
 ]" />
 </div>
 
+---
+level: 2
 ---
 
 # ECM - Enterprise Content Management
@@ -1216,6 +1244,8 @@ Taxonomía de software empresarial
 ]" />
 </div>
 
+---
+level: 2
 ---
 
 # BPM - Business Process Management
@@ -1413,6 +1443,8 @@ Taxonomía de software empresarial
 </div>
 
 ---
+level: 2
+---
 
 # PLM - Product Lifecycle Management
 
@@ -1543,6 +1575,9 @@ Taxonomía de software empresarial
 
 </Es>
 
+---
+level: 2
+toc: { en: "Integration (EAI)", es: "Integración (EAI)" }
 ---
 
 # <T en="Enterprise Application Integration" es="Integración de aplicaciones empresariales" />
@@ -1772,6 +1807,8 @@ layout: section
 <Es><img src="/images/service-governance-es.png" class="absolute mix-blend-multiply" style="left: 53.1%; top: 75.7%; width: 31.8%" /></Es>
 
 ---
+level: 2
+---
 
 # <T en="Software evolution" es="Evolución del Software" />
 
@@ -1970,6 +2007,7 @@ layout: section
 
 ---
 layout: section
+hideInToc: true
 ---
 
 # <T en="End of presentation" es="Fin" />
