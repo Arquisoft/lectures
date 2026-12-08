@@ -6,3 +6,4 @@ dist/
 .vite-inspect/
 ppts/
 *.pptx
+pdf/

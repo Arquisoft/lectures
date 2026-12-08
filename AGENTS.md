@@ -137,5 +137,6 @@ Run `npm test` before committing. Run the browser tests too when you change
 components, layouts, the build or many slides. The tests must stay
 independent of the slides' content: test structure and behaviour, not text.
 
-After changing a lecture, re-export its PDFs. Check both languages before
-committing.
+The PDFs are not kept in the repository (`pdf/` is ignored). The CI makes
+them for the published site. After changing a lecture, export its PDFs
+locally (`npm run export -- NN`) to check both languages before committing.

@@ -1,8 +1,9 @@
 name: Test and publish slides
 
 # On every push and pull request: structural tests, build of every deck, and
-# browser tests of the built site. On pushes to main, if everything passes,
-# the site is published on GitHub Pages.
+# browser tests of the built site. On pushes to main, the PDFs are made in
+# parallel (one job for each lecture). If everything passes, the site and the
+# PDFs are published on GitHub Pages. The PDFs are not kept in the repository.
 #
 # One-time setup: Settings → Pages → Build and deployment → Source: "GitHub Actions".
 # The site is then at https://<owner>.github.io/<repo>/
@@ -19,6 +20,9 @@ permissions:
 concurrency:
   group: pages-${{ github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  PUBLISH: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/main' }}
 
 jobs:
   test:
@@ -49,15 +53,56 @@ jobs:
       - name: Browser tests of the built site
         run: npm run test:e2e
 
-      - name: Upload site for GitHub Pages
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-        uses: actions/upload-pages-artifact@v3
+      - name: Keep the built site
+        if: env.PUBLISH == 'true'
+        uses: actions/upload-artifact@v4
         with:
-          path: dist
+          name: site
+          path: dist/
+          retention-days: 1
+
+  lectures:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.ids.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: ids
+        run: echo "ids=$(node -e 'console.log(JSON.stringify(require("./lectures.json").map(l => l.id)))')" >> "$GITHUB_OUTPUT"
+
+  pdf:
+    needs: lectures
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        id: ${{ fromJSON(needs.lectures.outputs.ids) }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Export the PDFs (EN + ES)
+        run: npm run export -- ${{ matrix.id }}
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pdf-${{ matrix.id }}
+          path: pdf/
+          retention-days: 1
 
   deploy:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-    needs: test
+    needs: [test, pdf]
     runs-on: ubuntu-latest
     permissions:
       pages: write
@@ -65,6 +110,32 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+    env:
+      BASE: ${{ endsWith(github.event.repository.name, '.github.io') && '/' || format('/{0}/', github.event.repository.name) }}
     steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: site
+          path: dist/
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: pdf-*
+          path: pdf/
+          merge-multiple: true
+
+      - name: Add the PDFs and their links to the site
+        run: node scripts/build.mjs --index-only
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
       - id: deployment
         uses: actions/deploy-pages@v4

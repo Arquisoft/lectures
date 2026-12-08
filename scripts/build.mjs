@@ -7,9 +7,11 @@
  *   npm run build                 # all lectures, base "/"
  *   npm run build -- 01 03        # only lectures 01 and 03
  *   BASE=/lectures/ npm run build # e.g. for GitHub Pages project sites
+ *   node scripts/build.mjs --index-only   # only copy pdf/ and write dist/index.html
  *
  * Result: dist/01/index.html, dist/02/index.html, … plus dist/index.html, and
- * dist/pdf/ with the PDFs from pdf/ (if present).
+ * dist/pdf/ with the PDFs from pdf/ (if present). The PDFs are not kept in the
+ * repository: `npm run export` makes them, and the CI makes them for the site.
  *
  * Decks are built with hash routing (…/05/#/12?lang=es), so deep links work
  * on static hosts such as GitHub Pages without any server-side rewrites.
@@ -24,8 +26,10 @@ const lectures = JSON.parse(readFileSync(join(root, 'lectures.json'), 'utf8'))
 const base = (process.env.BASE ?? '/').replace(/\/?$/, '/')
 const slidev = join(root, 'node_modules', '.bin', process.platform === 'win32' ? 'slidev.cmd' : 'slidev')
 
-const ids = process.argv.slice(2).map(a => a.padStart(2, '0'))
-const selected = ids.length ? lectures.filter(l => ids.includes(l.id)) : lectures
+const args = process.argv.slice(2)
+const indexOnly = args.includes('--index-only')
+const ids = args.filter(a => !a.startsWith('--')).map(a => a.padStart(2, '0'))
+const selected = indexOnly ? [] : ids.length ? lectures.filter(l => ids.includes(l.id)) : lectures
 
 mkdirSync(join(root, 'dist'), { recursive: true })
 let failures = 0
@@ -86,7 +90,7 @@ function pruneImages(deckDir) {
   console.log(`  pruned ${removed} unused images`)
 }
 
-// PDFs (committed in pdf/, regenerated with `npm run export`)
+// PDFs (made with `npm run export`; not kept in the repository)
 const pdfDir = join(root, 'pdf')
 const hasPdf = existsSync(pdfDir)
 if (hasPdf)

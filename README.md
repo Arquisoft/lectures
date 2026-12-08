@@ -51,6 +51,9 @@ The export needs Chromium (`npx playwright install chromium`). To use a Chromium
 you already have, set `CHROMIUM_PATH=/path/to/chrome`.
 PDF names come from `lectures.json`. Edit it when you give a lecture its real title.
 
+The PDFs are not kept in the repository (`pdf/` is ignored). The CI makes them
+for the published site.
+
 ## Web version and GitHub Pages
 
 `npm run build` builds every lecture into `dist/` (one site per lecture, plus an
@@ -59,7 +62,8 @@ index page with links to both languages and to the PDFs in `pdf/`). Set
 URLs (`…/05/#/12?lang=es`), so links to a slide work on any static host.
 
 `.github/workflows/pages.yml` runs the tests on every push and pull request. On
-`main` it publishes the site only if every test passes. One-time setup: Settings
+`main` it also makes the PDFs (one job for each lecture, in parallel) and
+publishes the site with the PDFs only if every test passes. One-time setup: Settings
 → Pages → Source: **GitHub Actions**. The **Export PDFs** workflow (Actions tab →
 Run workflow) regenerates PDFs as a downloadable artifact.
 
@@ -187,7 +191,7 @@ scripts/export.mjs          PDF export (EN + ES) for all/selected lectures
 scripts/build.mjs           static web build for all lectures (dist/)
 tests/                      structural tests and browser tests (see "Tests")
 components/AutomationHooks.vue  read-only deck handle used by the browser tests
-pdf/EN, pdf/ES              generated PDFs
+pdf/EN, pdf/ES              generated PDFs (not in the repository)
 ```
 
 Lectures 1–13 have been ported from the original PowerPoint decks. The

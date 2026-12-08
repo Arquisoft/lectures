@@ -2,8 +2,8 @@ name: Export PDFs
 
 # Regenerates the EN/ES PDFs of the selected lectures and makes them available
 # as a downloadable artifact. Run it from the Actions tab ("Run workflow").
-# The published site uses the PDFs committed in pdf/; commit the new ones to
-# publish them.
+# The PDFs are not kept in the repository. The "Test and publish slides"
+# workflow makes them again for the site on each push to main.
 
 on:
   workflow_dispatch:
