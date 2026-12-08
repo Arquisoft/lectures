@@ -86,6 +86,8 @@ slides doesn't require changing them. New decks are picked up from
   - Every `<T>` has both texts.
   - Every referenced image exists. Images are in one flat folder, kebab-case,
     used, and not duplicated.
+  - Every `<DragDiagram>` box has both texts and a known kind, and its links
+    and groups refer to existing boxes.
   - No `.pptx` is tracked.
 - **Browser** (`tests/e2e/decks.test.mjs`), run against the built `dist/`:
   - Every slide of every deck renders in EN and ES with no console errors or
@@ -94,7 +96,8 @@ slides doesn't require changing them. New decks are picked up from
   - Deep links and the `L` key keep or switch the language.
   - The zoom controls respond.
   - The boxes of draggable diagrams (`<DragDiagram>`) move with the mouse, also
-    when the slide is zoomed.
+    when the slide is zoomed. They fit in the diagram and do not overlap, in
+    both languages.
 
 The browser tests wait for conditions, never for fixed times, and stub every
 external request, so they don't depend on the network or on machine speed.
@@ -108,6 +111,7 @@ external request, so they don't depend on the network or on machine speed.
 | Shared content (code, diagrams, images, math, layout) | write it once, outside `<En>`/`<Es>` |
 | Text in Mermaid diagrams | `A[<T en="Question" es="Pregunta" />]`, see below |
 | Diagram with boxes that the audience can drag | `<DragDiagram :nodes="[…]" :links="[…]" />`, see `components/DragDiagram.vue` |
+| Context window as a stacked bar | `<ContextBudget :segments="[…]" />`, see `components/ContextBudget.vue` |
 | Strings inside Vue components | `t('Lecture', 'Tema')` from `composables/useLang.ts` |
 
 Leave **blank lines** inside `<En>`/`<Es>` so Slidev parses the markdown:
@@ -170,7 +174,9 @@ components/LangToggle.vue   EN/ES button (custom-nav-controls.vue puts it in the
 layouts/lecture-cover.vue   common cover (logos, lecture number, authors, year)
 global-top.vue / global-bottom.vue  running header and slide number
 components/SlideZoom.vue    image lightbox and zoom while presenting
-components/DragDiagram.vue  bilingual box-and-arrow diagram drawn with D3; boxes can be dragged
+components/DragDiagram.vue  bilingual box-and-arrow diagram drawn with D3; boxes can be dragged;
+                            one colour and icon for each kind of box, with a legend
+components/ContextBudget.vue  bilingual stacked bar of a context window, drawn with D3
 setup/shortcuts.ts          `L` key toggles the language
 setup/main.ts               keeps ?lang= in the URL in sync with the router
 setup/preparser.ts          bilingual Mermaid diagrams (logic in setup/mermaid-lang.mjs)

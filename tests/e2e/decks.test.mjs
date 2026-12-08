@@ -5,8 +5,9 @@
 // every slide of every deck renders in both languages without errors, all its
 // images load, the cover, header and page number are in place, deep links and
 // the language switch work, the zoom controls respond, and the boxes of
-// draggable diagrams (<DragDiagram>) move with the mouse, also when zoomed. New slides and new
-// decks are picked up automatically from lectures.json.
+// draggable diagrams (<DragDiagram>) move with the mouse, also when zoomed, and
+// do not overlap in either language. New slides and new decks are picked up
+// automatically from lectures.json.
 //
 // To avoid flakiness, nothing waits for a fixed time: every step waits for a
 // condition (slide number, image loaded, attribute set) with a generous timeout.
@@ -263,6 +264,42 @@ for (const lecture of decks) {
       }
       finally {
         await deck.close()
+      }
+    })
+
+    test('draggable diagrams: boxes fit in the diagram and do not overlap, in EN and ES', { skip: !dragSlides.length && 'no draggable diagram' }, async () => {
+      for (const lang of ['en', 'es']) {
+        const deck = await openDeck(lecture, `?lang=${lang}`)
+        try {
+          const { page } = deck
+          for (const no of dragSlides) {
+            await showSlide(page, no)
+            const svg = `#slide-content .slidev-page-active[data-slidev-no="${no}"] svg[data-drag-diagram]`
+            await page.waitForSelector(`${svg} g[data-node]`)
+            const problems = await page.evaluate((sel) => {
+              const found = []
+              for (const diagram of document.querySelectorAll(sel)) {
+                const area = diagram.getBoundingClientRect()
+                const boxes = [...diagram.querySelectorAll('g[data-node]')]
+                  .map(g => ({ id: g.dataset.node, r: g.querySelector('rect').getBoundingClientRect() }))
+                for (const { id, r } of boxes) {
+                  if (r.left < area.left - 1 || r.right > area.right + 1 || r.top < area.top - 1 || r.bottom > area.bottom + 1)
+                    found.push(`${id} is outside the diagram`)
+                }
+                boxes.forEach((a, i) => boxes.slice(i + 1).forEach((b) => {
+                  if (a.r.left < b.r.right && b.r.left < a.r.right && a.r.top < b.r.bottom && b.r.top < a.r.bottom)
+                    found.push(`${a.id} overlaps ${b.id}`)
+                }))
+              }
+              return found
+            }, svg)
+            assert.deepEqual(problems, [], `slide ${no} (${lang})`)
+          }
+          assert.deepEqual(deck.errors, [])
+        }
+        finally {
+          await deck.close()
+        }
       }
     })
   })

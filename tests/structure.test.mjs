@@ -47,6 +47,19 @@ const knownLayouts = new Set([
   ...listFiles(join(root, 'node_modules/@slidev/theme-default/layouts'), n => n.endsWith('.vue')),
 ].map(n => basename(n, '.vue')))
 
+// Kinds of box that <DragDiagram> knows: the keys of KIND_NAMES in the component.
+const dragDiagramSource = readFileSync(join(root, 'components', 'DragDiagram.vue'), 'utf8')
+const diagramKinds = new Set([...dragDiagramSource.match(/const KIND_NAMES[^{]*\{([\s\S]*?)\n\}/)[1]
+  .matchAll(/^\s*(\w+):/gm)].map(m => m[1]))
+
+/** The bound props of a <DragDiagram> tag (`:name="js expression"`), as values. */
+function diagramProps(tag) {
+  const props = {}
+  for (const [, name, expr] of tag.matchAll(/\s:([\w-]+)="([^"]*)"/g))
+    props[name.replace(/-(\w)/g, (_, c) => c.toUpperCase())] = new Function(`return (${expr})`)()
+  return props
+}
+
 const imageRefs = new Map() // image file name -> decks using it
 
 for (const lecture of lectures) {
@@ -128,6 +141,32 @@ for (const lecture of lectures) {
         const line = raw.slice(0, m.index).split('\n').length
         const rest = m[1].replace(/<T\s+en="[^"]+"\s+es="[^"]+"\s*\/>/g, '')
         assert.doesNotMatch(rest, /<T\s/, `${lecture.file}:${line}: write <T en="…" es="…" /> in diagrams`)
+      }
+    })
+
+    test('<DragDiagram>: bilingual boxes inside the diagram, known kinds, valid links and groups', () => {
+      for (const s of deckSlides) {
+        for (const [tag] of s.body.matchAll(/<DragDiagram\s[\s\S]*?\/>/g)) {
+          const at = `${where(s)}: <DragDiagram>`
+          const { nodes = [], links = [], groups = [], width = 900, height = 260 } = diagramProps(tag)
+          const ids = new Set()
+          assert.ok(nodes.length, `${at} has no nodes`)
+          for (const n of nodes) {
+            assert.ok(n.id && !ids.has(n.id), `${at}: missing or repeated id "${n.id}"`)
+            ids.add(n.id)
+            assert.ok(n.en?.trim() && n.es?.trim(), `${at}: node "${n.id}" needs en and es`)
+            assert.ok(n.x >= 0 && n.x <= width && n.y >= 0 && n.y <= height, `${at}: node "${n.id}" is outside the diagram`)
+            assert.ok(!n.kind || diagramKinds.has(n.kind), `${at}: node "${n.id}" has unknown kind "${n.kind}"`)
+          }
+          for (const l of links) {
+            assert.ok(ids.has(l.from) && ids.has(l.to), `${at}: link ${l.from} → ${l.to} refers to an unknown node`)
+            assert.ok(!l.en === !l.es, `${at}: link ${l.from} → ${l.to} needs both en and es`)
+          }
+          for (const g of groups) {
+            assert.ok(g.en?.trim() && g.es?.trim(), `${at}: group "${g.id}" needs en and es`)
+            assert.ok(g.nodes.length && g.nodes.every(id => ids.has(id)), `${at}: group "${g.id}" refers to an unknown node`)
+          }
+        }
       }
     })
 

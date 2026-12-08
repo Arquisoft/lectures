@@ -51,11 +51,20 @@ Architecture course. See `README.md` for details.
     Labels that are the same in both languages (`LLM`, code, names) need no
     `<T>`. `setup/preparser.ts` makes an English and a Spanish copy of each
     diagram that contains `<T>`. Do not write two copies of a diagram.
-  - For a diagram that the audience can change by dragging the boxes, use
-    `<DragDiagram>` (`components/DragDiagram.vue`, drawn with D3). Each box
-    and arrow label has `en` and `es` texts. The comment at the top of the
-    component shows the syntax. Keep the markdown attribute without blank
-    lines.
+  - For box-and-arrow diagrams (flows, architectures), prefer
+    `<DragDiagram>` (`components/DragDiagram.vue`, drawn with D3). The
+    audience can drag its boxes. Each box and arrow label has `en` and `es`
+    texts. The comment at the top of the component shows the syntax. Keep
+    the markdown attribute without blank lines.
+    - Give each box a `kind`. Use one kind for one concept in all diagrams:
+      `model` (an LLM), `agent`, `prompt`, `context`, `data` (documents,
+      data sources, stores), `human`, `tool`, `decision`, `result`, and
+      `step` for the other components. Each kind has its own colour and
+      icon, and the legend shows them.
+    - Check that no arrow or label is hidden behind a box, in both
+      languages.
+  - `<ContextBudget>` (`components/ContextBudget.vue`) draws how the parts of
+    a context share the context window.
   - In Vue components, use `t('English', 'Español')` from
     `composables/useLang.ts`.
 - When adding or changing text, always update **both** languages.

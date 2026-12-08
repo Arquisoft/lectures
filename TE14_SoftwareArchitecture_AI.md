@@ -61,7 +61,7 @@ authors:
   - Requirements, design, code, tests, review, maintenance
 - **Software engineering for AI systems**
   - Engineers build products that contain AI components
-  - LLMs, retrieval, tools, agents, evaluations
+  - Language models, retrieval, tools, agents, evaluations
 - This lecture is mainly about the second relation
   - The last part is about the first relation
 
@@ -73,7 +73,7 @@ authors:
   - Requisitos, diseño, código, pruebas, revisión, mantenimiento
 - **Ingeniería del software para sistemas de IA**
   - Los ingenieros construyen productos con componentes de IA
-  - LLM, recuperación, herramientas, agentes, evaluaciones
+  - Modelos de lenguaje, recuperación, herramientas, agentes, evaluaciones
 - Esta clase trata principalmente la segunda relación
   - La última parte trata la primera relación
 
@@ -98,7 +98,7 @@ layout: section
 | 1950s | Machine code, assembler | Program the hardware directly |
 | 1960s | High-level languages, NATO conference (1968) | Software engineering starts as a discipline |
 | 1970s | Structured programming, waterfall | Control complexity with structure and phases |
-| 1980s–1990s | Object orientation, CASE tools, UML | Model the problem domain |
+| 1980s–1990s | Object orientation, CASE (Computer-Aided Software Engineering) tools, UML | Model the problem domain |
 | 2000s | Agile methods, open source | Short iterations and fast feedback |
 | 2010s | DevOps, cloud, continuous delivery | Automate build, test and deployment |
 | 2020s | AI assistants and coding agents | Generate code from intent |
@@ -113,7 +113,7 @@ layout: section
 | Años 50 | Código máquina, ensamblador | Programar el *hardware* directamente |
 | Años 60 | Lenguajes de alto nivel, conferencia de la OTAN (1968) | Nace la ingeniería del software como disciplina |
 | Años 70 | Programación estructurada, cascada | Controlar la complejidad con estructura y fases |
-| Años 80–90 | Orientación a objetos, herramientas CASE, UML | Modelar el dominio del problema |
+| Años 80–90 | Orientación a objetos, herramientas CASE (asistidas por ordenador), UML | Modelar el dominio del problema |
 | Años 2000 | Métodos ágiles, código abierto | Iteraciones cortas y realimentación rápida |
 | Años 2010 | DevOps, nube, entrega continua | Automatizar construcción, pruebas y despliegue |
 | Años 2020 | Asistentes de IA y agentes de programación | Generar código a partir de la intención |
@@ -138,7 +138,7 @@ layout: section
 | 4GL (fourth-generation languages) | 1970s–1980s | Programs without programmers (SQL, report generators) | Good for narrow domains |
 | MDA (Model-Driven Architecture) | 2001 | Generate code from models | Models become as complex as code |
 | Low-code / no-code | 2010s | Applications without code | Simple applications, vendor lock-in |
-| Spec-driven development | 2025– | Agents generate code from specifications | Open question |
+| Spec-driven development | 2025– | AI generates code from specifications | Open question |
 
 **Each attempt moves the problem: we still need a precise specification.**
 
@@ -151,7 +151,7 @@ layout: section
 | 4GL (lenguajes de cuarta generación) | Años 70–80 | Programas sin programadores (SQL, generadores de informes) | Útiles en dominios concretos |
 | MDA (*Model-Driven Architecture*) | 2001 | Generar código a partir de modelos | Los modelos son tan complejos como el código |
 | *Low-code* / *no-code* | Años 2010 | Aplicaciones sin código | Aplicaciones sencillas, dependencia del proveedor |
-| Desarrollo guiado por especificaciones (*spec-driven*) | 2025– | Los agentes generan código desde especificaciones | Pregunta abierta |
+| Desarrollo guiado por especificaciones (*spec-driven*) | 2025– | La IA genera código desde especificaciones | Pregunta abierta |
 
 **Cada intento desplaza el problema: seguimos necesitando una especificación precisa.**
 
@@ -173,7 +173,7 @@ layout: section
 - A program is a theory in the minds of its programmers
 - Code and documents do not contain all the theory
 - A program "dies" when its team leaves
-- With AI: code without a theory gives comprehension debt
+- With AI: code that nobody understands gives *comprehension debt*
 
 </div>
 <div>
@@ -201,7 +201,7 @@ layout: section
 - Un programa es una teoría en la mente de sus programadores
 - El código y los documentos no contienen toda la teoría
 - Un programa "muere" cuando su equipo se va
-- Con IA: código sin teoría produce deuda de comprensión
+- Con IA: código que nadie entiende produce *deuda de comprensión*
 
 </div>
 <div>
@@ -231,7 +231,7 @@ layout: section
 - **2012:** deep learning improves image recognition
 - **2017:** Transformer architecture
 - **2020–2022:** large language models (LLMs) become usable
-- **2023–today:** RAG, tool use, agents, coding agents
+- **2023–today:** LLMs that use documents and tools; AI agents
 - Key change for engineers
   - General-purpose models are available through APIs
 
@@ -243,7 +243,7 @@ layout: section
 - **2012:** el aprendizaje profundo mejora el reconocimiento de imágenes
 - **2017:** arquitectura *Transformer*
 - **2020–2022:** los grandes modelos de lenguaje (LLM) se pueden usar
-- **2023–hoy:** RAG, uso de herramientas, agentes, agentes de programación
+- **2023–hoy:** LLM que usan documentos y herramientas; agentes de IA
 - Cambio clave para los ingenieros
   - Hay modelos de propósito general disponibles mediante API
 
@@ -253,28 +253,26 @@ layout: section
 
 # <T en="Evolution of AI coding strategies" es="Evolución de las estrategias de programación con IA" />
 
-<div class="grid grid-cols-[1fr_2fr] gap-6 items-center">
+<div class="grid grid-cols-[1fr_1.4fr] gap-6 items-center text-sm">
 <div>
 
 <En>
 
-- Code completions
-- Chat-based programming
-- Vibe coding
-- Coding agents
-- Agent clusters
-- Agent fleets
+- **Completions:** the AI suggests the next lines
+- **Chat:** ask for code in a conversation
+- **Vibe coding:** accept generated code without reading it
+- **Coding agents:** the AI edits, runs and tests the code
+- **Clusters and fleets:** many agents work in parallel
 - Traditional programming decreases
 
 </En>
 <Es>
 
-- Completado de código
-- Programación con chat
-- *Vibe coding*
-- Agentes de programación
-- Grupos de agentes (*clusters*)
-- Flotas de agentes (*fleets*)
+- **Completado:** la IA sugiere las líneas siguientes
+- **Chat:** pedir código en una conversación
+- ***Vibe coding*:** aceptar código generado sin leerlo
+- **Agentes de programación:** la IA edita, ejecuta y prueba el código
+- **Grupos y flotas** (*clusters*, *fleets*): muchos agentes trabajan en paralelo
 - La programación tradicional disminuye
 
 </Es>
@@ -326,14 +324,67 @@ layout: section
 
 </Es>
 
-```mermaid {scale: 0.9}
-flowchart LR
-    A[<T en="Input text" es="Texto de entrada" />] --> B[<T en="Tokenizer" es="Tokenizador" />]
-    B --> C[<T en="Transformer model" es="Modelo Transformer" />]
-    C --> D[<T en="Next token" es="Siguiente token" />]
-    D -->|<T en="repeat" es="repetir" />| C
-    D --> E[<T en="Output text" es="Texto de salida" />]
-```
+<DragDiagram :width="980" :height="125" :box-width="140" :nodes="[
+  { id: 'in', en: 'Input text', es: 'Texto de entrada', x: 90, y: 95, kind: 'prompt' },
+  { id: 'tok', en: 'Tokenizer', es: 'Tokenizador', x: 290, y: 95 },
+  { id: 'llm', en: 'LLM (Transformer)', es: 'LLM (Transformer)', x: 490, y: 95, kind: 'model' },
+  { id: 'next', en: 'Next token', es: 'Siguiente token', x: 690, y: 95 },
+  { id: 'out', en: 'Output text', es: 'Texto de salida', x: 890, y: 95, kind: 'result' },
+]" :links="[
+  { from: 'in', to: 'tok' }, { from: 'tok', to: 'llm' }, { from: 'llm', to: 'next' },
+  { from: 'next', to: 'llm', en: 'add the token and repeat', es: 'añadir el token y repetir', curve: 110 }, { from: 'next', to: 'out' },
+]" />
+
+---
+
+# <T en="Prompt and context" es="Prompt y contexto" />
+
+<div class="grid grid-cols-[1.15fr_1fr] gap-6 items-center">
+<div>
+
+<En>
+
+- **Prompt:** the text that we send to the model
+  - **System prompt:** fixed instructions from the application
+  - **User prompt:** the request of the user
+- **Context:** all the tokens that the model receives in one call
+  - Prompts, conversation history, documents
+- **Context window:** the maximum number of tokens in the context
+- The model has no memory between calls
+  - It knows only its training data and its context
+
+</En>
+<Es>
+
+- ***Prompt*:** el texto que enviamos al modelo
+  - ***Prompt* del sistema:** instrucciones fijas de la aplicación
+  - ***Prompt* del usuario:** la petición del usuario
+- **Contexto:** todos los *tokens* que recibe el modelo en una llamada
+  - *Prompts*, historial de la conversación, documentos
+- **Ventana de contexto:** el número máximo de *tokens* del contexto
+- El modelo no tiene memoria entre llamadas
+  - Solo conoce sus datos de entrenamiento y su contexto
+
+</Es>
+
+</div>
+<div>
+
+<DragDiagram :width="440" :height="330" :box-width="180" :nodes="[
+  { id: 'sys', en: 'System prompt', es: 'Prompt del sistema', x: 110, y: 30, kind: 'prompt' },
+  { id: 'user', en: 'User prompt', es: 'Prompt del usuario', x: 330, y: 30, kind: 'prompt' },
+  { id: 'hist', en: 'Conversation history', es: 'Historial de la conversación', x: 110, y: 95, kind: 'data' },
+  { id: 'docs', en: 'Documents', es: 'Documentos', x: 330, y: 95, kind: 'data' },
+  { id: 'ctx', en: 'Context', es: 'Contexto', x: 220, y: 175, kind: 'context' },
+  { id: 'llm', en: 'LLM', es: 'LLM', x: 220, y: 240, kind: 'model' },
+  { id: 'ans', en: 'Answer', es: 'Respuesta', x: 220, y: 305, kind: 'result' },
+]" :links="[
+  { from: 'sys', to: 'ctx' }, { from: 'user', to: 'ctx' }, { from: 'hist', to: 'ctx' }, { from: 'docs', to: 'ctx' },
+  { from: 'ctx', to: 'llm' }, { from: 'llm', to: 'ans' },
+]" />
+
+</div>
+</div>
 
 ---
 
@@ -341,6 +392,7 @@ flowchart LR
 
 <En>
 
+- **Transformer:** the neural network architecture of most LLMs (2017)
 - **Attention** combines information from all tokens in the context
 - Cost increases with the size of the context
   - More tokens → more latency and more cost
@@ -350,6 +402,7 @@ flowchart LR
 </En>
 <Es>
 
+- ***Transformer*:** la arquitectura de red neuronal de la mayoría de los LLM (2017)
 - La **atención** combina información de todos los *tokens* del contexto
 - El coste aumenta con el tamaño del contexto
   - Más *tokens* → más latencia y más coste
@@ -360,44 +413,37 @@ flowchart LR
 
 ---
 
-# <T en="How an LLM is built" es="Cómo se construye un LLM" />
+# <T en="How a model is trained" es="Cómo se entrena un modelo" />
 
 <En>
 
-- **Training:** adjust the parameters of the model to reduce its prediction errors
-- **Pre-training:** predict the next token in very large amounts of text → base model
-- **Fine-tuning:** train on examples of instructions and good answers
-- **RLHF:** learn from human preferences → assistant model
+- **Parameters:** the numbers inside the neural network
+  - Large models have billions of parameters
+- **Training:** adjust the parameters to reduce the prediction errors
+- **Pre-training:** predict the next token in very large amounts of text
+  - Thousands of GPUs (graphics processors) for weeks or months
+- The result of pre-training is a **base model**
 
 </En>
 <Es>
 
-- **Entrenamiento:** ajustar los parámetros del modelo para reducir sus errores de predicción
-- **Preentrenamiento:** predecir el siguiente *token* en cantidades muy grandes de texto → modelo base
-- **Ajuste fino** (*fine-tuning*): entrenar con ejemplos de instrucciones y buenas respuestas
-- **RLHF:** aprender de las preferencias humanas → modelo asistente
+- **Parámetros:** los números dentro de la red neuronal
+  - Los modelos grandes tienen miles de millones de parámetros
+- **Entrenamiento:** ajustar los parámetros para reducir los errores de predicción
+- **Preentrenamiento:** predecir el siguiente *token* en cantidades muy grandes de texto
+  - Miles de GPU (procesadores gráficos) durante semanas o meses
+- El resultado del preentrenamiento es un **modelo base**
 
 </Es>
 
-<DragDiagram :width="980" :height="270" :box-width="130" :nodes="[
-  { id: 'data', en: 'Data sources: web, books, code', es: 'Fuentes de datos: web, libros, código', x: 75, y: 50, kind: 'data' },
-  { id: 'clean', en: 'Filter and clean the data', es: 'Filtrar y limpiar los datos', x: 282, y: 50 },
-  { id: 'pre', en: 'Pre-training: predict the next token', es: 'Preentrenamiento: predecir el siguiente token', x: 490, y: 50 },
-  { id: 'base', en: 'Base model', es: 'Modelo base', x: 698, y: 50, kind: 'model' },
-  { id: 'sft', en: 'Supervised fine-tuning (SFT)', es: 'Ajuste fino supervisado (SFT)', x: 905, y: 50 },
-  { id: 'humans', en: 'Human annotators', es: 'Anotadores humanos', x: 905, y: 210, kind: 'human' },
-  { id: 'rlhf', en: 'RLHF', es: 'RLHF', x: 698, y: 210 },
-  { id: 'assistant', en: 'Assistant model', es: 'Modelo asistente', x: 490, y: 210, kind: 'model' },
-  { id: 'eval', en: 'Evaluation and red teaming', es: 'Evaluación y red teaming', x: 282, y: 210 },
-  { id: 'deploy', en: 'Deployment', es: 'Despliegue', x: 75, y: 210 },
+<DragDiagram :width="980" :height="110" :box-width="190" :nodes="[
+  { id: 'data', en: 'Data sources: web, books, code', es: 'Fuentes de datos: web, libros, código', x: 110, y: 50, kind: 'data' },
+  { id: 'clean', en: 'Filter and clean the data', es: 'Filtrar y limpiar los datos', x: 365, y: 50 },
+  { id: 'pre', en: 'Pre-training: predict the next token', es: 'Preentrenamiento: predecir el siguiente token', x: 620, y: 50 },
+  { id: 'base', en: 'Base model', es: 'Modelo base', x: 870, y: 50, kind: 'model' },
 ]" :links="[
-  { from: 'data', to: 'clean' }, { from: 'clean', to: 'pre' }, { from: 'pre', to: 'base' }, { from: 'base', to: 'sft' },
-  { from: 'humans', to: 'sft', en: 'examples', es: 'ejemplos' }, { from: 'sft', to: 'rlhf' },
-  { from: 'humans', to: 'rlhf', en: 'preferences', es: 'preferencias' },
-  { from: 'rlhf', to: 'assistant' }, { from: 'assistant', to: 'eval' }, { from: 'eval', to: 'deploy' },
+  { from: 'data', to: 'clean' }, { from: 'clean', to: 'pre' }, { from: 'pre', to: 'base' },
 ]" />
-
-<div class="text-xs opacity-60 text-right"><T en="Drag the boxes to move them" es="Arrastra las cajas para moverlas" /></div>
 
 ---
 
@@ -406,7 +452,8 @@ flowchart LR
 <En>
 
 - Sources
-  - Public web pages (for example, Common Crawl), books, articles, source code
+  - Public web pages (for example, Common Crawl, a public copy of the web)
+  - Books, articles, source code
   - Licensed data and data from users
   - Examples written by human annotators
   - Synthetic data, generated by other models
@@ -415,7 +462,7 @@ flowchart LR
 - Problems
   - Bias, copyright and licences
   - Test data in the training data (*contamination*)
-  - Training cut-off date
+  - Training cut-off date: the model knows nothing after it
 
 **The model learns what is in the data, also its errors and its biases.**
 
@@ -423,7 +470,8 @@ flowchart LR
 <Es>
 
 - Fuentes
-  - Páginas web públicas (por ejemplo, Common Crawl), libros, artículos, código fuente
+  - Páginas web públicas (por ejemplo, Common Crawl, una copia pública de la web)
+  - Libros, artículos, código fuente
   - Datos con licencia y datos de usuarios
   - Ejemplos escritos por anotadores humanos
   - Datos sintéticos, generados por otros modelos
@@ -432,7 +480,7 @@ flowchart LR
 - Problemas
   - Sesgos, derechos de autor y licencias
   - Datos de prueba dentro de los datos de entrenamiento (*contaminación*)
-  - Fecha de corte del entrenamiento
+  - Fecha de corte del entrenamiento: el modelo no sabe nada posterior
 
 **El modelo aprende lo que hay en los datos, también sus errores y sus sesgos.**
 
@@ -440,41 +488,104 @@ flowchart LR
 
 ---
 
+# <T en="Base model and assistant model" es="Modelo base y modelo asistente" />
+
+<En>
+
+- **Base model:** the result of pre-training
+  - It continues a text, as in a document from the web
+  - It does not follow instructions
+- **Fine-tuning:** more training with a small dataset for one purpose
+  - **Supervised fine-tuning (SFT):** examples of instructions and good answers, written by people
+- **Assistant model** (also *chat* or *instruct* model): it follows instructions and answers questions
+  - Chat products and coding agents use assistant models
+
+</En>
+<Es>
+
+- **Modelo base:** el resultado del preentrenamiento
+  - Continúa un texto, como en un documento de la web
+  - No sigue instrucciones
+- **Ajuste fino** (*fine-tuning*): más entrenamiento con un conjunto pequeño de datos para un fin
+  - **Ajuste fino supervisado (SFT):** ejemplos de instrucciones y buenas respuestas, escritos por personas
+- **Modelo asistente** (o modelo *chat* o *instruct*): sigue instrucciones y responde preguntas
+  - Los productos de chat y los agentes de programación usan modelos asistentes
+
+</Es>
+
+<div class="text-sm">
+
+<En>
+
+| Prompt | Base model | Assistant model |
+|---|---|---|
+| What is the capital of France? | What is the capital of Germany? What is the capital of Italy? … | The capital of France is Paris. |
+
+</En>
+<Es>
+
+| *Prompt* | Modelo base | Modelo asistente |
+|---|---|---|
+| ¿Cuál es la capital de Francia? | ¿Cuál es la capital de Alemania? ¿Cuál es la capital de Italia? … | La capital de Francia es París. |
+
+</Es>
+
+</div>
+
+---
+
 # <T en="RLHF: learning from human feedback" es="RLHF: aprender de la opinión humana" />
+
+<div class="grid grid-cols-[1.2fr_1fr] gap-6 items-center">
+<div>
 
 <En>
 
 - **RLHF:** Reinforcement Learning from Human Feedback
-  1. The model writes two or more answers to a prompt
-  2. Humans select the better answer
+  - It makes the assistant model more useful and safe
+- Steps
+  1. The model writes two answers to a prompt
+  2. People select the better answer
   3. A **reward model** learns these preferences
   4. Reinforcement learning changes the model to get a high reward
-- Variants: DPO (no reward model), RLAIF and Constitutional AI (feedback from an AI with written principles)
+- Variants
+  - **DPO** (Direct Preference Optimization): no reward model
+  - **RLAIF** (RL from AI Feedback): an AI gives the feedback
 
 </En>
 <Es>
 
 - **RLHF:** aprendizaje por refuerzo a partir de opiniones humanas (*Reinforcement Learning from Human Feedback*)
-  1. El modelo escribe dos o más respuestas a un *prompt*
+  - Hace el modelo asistente más útil y seguro
+- Pasos
+  1. El modelo escribe dos respuestas a un *prompt*
   2. Las personas eligen la mejor respuesta
   3. Un **modelo de recompensa** aprende esas preferencias
   4. El aprendizaje por refuerzo cambia el modelo para obtener una recompensa alta
-- Variantes: DPO (sin modelo de recompensa), RLAIF e IA constitucional (opiniones de una IA con principios escritos)
+- Variantes
+  - **DPO** (*Direct Preference Optimization*): sin modelo de recompensa
+  - **RLAIF** (RL a partir de opiniones de una IA): una IA da las opiniones
 
 </Es>
 
-<DragDiagram :height="210" :nodes="[
-  { id: 'prompt', en: 'Prompt', es: 'Prompt', x: 85, y: 50, kind: 'data' },
-  { id: 'model', en: 'Model writes answers A and B', es: 'El modelo escribe las respuestas A y B', x: 290, y: 50, kind: 'model' },
-  { id: 'human', en: 'Human selects the better answer', es: 'Una persona elige la mejor respuesta', x: 500, y: 50, kind: 'human' },
-  { id: 'reward', en: 'Reward model', es: 'Modelo de recompensa', x: 710, y: 50, kind: 'model' },
-  { id: 'rl', en: 'Reinforcement learning', es: 'Aprendizaje por refuerzo', x: 500, y: 170 },
+</div>
+<div>
+
+<DragDiagram :width="440" :height="300" :box-width="165" :nodes="[
+  { id: 'prompt', en: 'Prompt', es: 'Prompt', x: 110, y: 30, kind: 'prompt' },
+  { id: 'model', en: 'Model writes answers A and B', es: 'El modelo escribe las respuestas A y B', x: 110, y: 130, kind: 'model' },
+  { id: 'human', en: 'A person selects the better answer', es: 'Una persona elige la mejor respuesta', x: 330, y: 130, kind: 'human' },
+  { id: 'reward', en: 'Reward model', es: 'Modelo de recompensa', x: 330, y: 260, kind: 'model' },
+  { id: 'rl', en: 'Reinforcement learning', es: 'Aprendizaje por refuerzo', x: 110, y: 260 },
 ]" :links="[
   { from: 'prompt', to: 'model' }, { from: 'model', to: 'human' },
   { from: 'human', to: 'reward', en: 'preferences', es: 'preferencias' },
   { from: 'reward', to: 'rl', en: 'score', es: 'puntuación' },
   { from: 'rl', to: 'model', en: 'update', es: 'actualizar' },
 ]" />
+
+</div>
+</div>
 
 ---
 
@@ -485,8 +596,8 @@ flowchart LR
 - **Alignment:** make the model behave as people intend
   - Helpful, honest and harmless
 - Techniques
-  - Fine-tuning, RLHF, Constitutional AI
-  - Written model specifications
+  - Fine-tuning and RLHF
+  - Constitutional AI: the model learns from written principles
   - Red teaming: people try to make the model fail
 - Problems
   - **Reward hacking:** the model optimises the reward, not the real goal
@@ -501,8 +612,8 @@ flowchart LR
 - **Alineamiento** (*alignment*): conseguir que el modelo se comporte como las personas quieren
   - Útil, honesto e inofensivo
 - Técnicas
-  - Ajuste fino, RLHF, IA constitucional
-  - Especificaciones escritas del modelo
+  - Ajuste fino y RLHF
+  - IA constitucional: el modelo aprende de principios escritos
   - *Red teaming*: personas que intentan hacer fallar al modelo
 - Problemas
   - ***Reward hacking*:** el modelo optimiza la recompensa, no el objetivo real
@@ -515,6 +626,43 @@ flowchart LR
 
 ---
 
+# <T en="How an LLM is built: the full process" es="Cómo se construye un LLM: el proceso completo" />
+
+<En>
+
+- Pre-training gives knowledge of language and facts
+- Fine-tuning and RLHF give the behaviour of an assistant
+- Evaluation and red teaming check the model before deployment
+
+</En>
+<Es>
+
+- El preentrenamiento aporta conocimiento del lenguaje y de los hechos
+- El ajuste fino y RLHF aportan el comportamiento de un asistente
+- La evaluación y el *red teaming* comprueban el modelo antes del despliegue
+
+</Es>
+
+<DragDiagram :width="980" :height="270" :box-width="130" :nodes="[
+  { id: 'data', en: 'Data sources: web, books, code', es: 'Fuentes de datos: web, libros, código', x: 85, y: 50, kind: 'data' },
+  { id: 'clean', en: 'Filter and clean the data', es: 'Filtrar y limpiar los datos', x: 287, y: 50 },
+  { id: 'pre', en: 'Pre-training', es: 'Preentrenamiento', x: 490, y: 50 },
+  { id: 'base', en: 'Base model', es: 'Modelo base', x: 693, y: 50, kind: 'model' },
+  { id: 'sft', en: 'Supervised fine-tuning (SFT)', es: 'Ajuste fino supervisado (SFT)', x: 895, y: 50 },
+  { id: 'humans', en: 'Human annotators', es: 'Anotadores humanos', x: 895, y: 215, kind: 'human' },
+  { id: 'rlhf', en: 'RLHF', es: 'RLHF', x: 693, y: 215 },
+  { id: 'assistant', en: 'Assistant model', es: 'Modelo asistente', x: 490, y: 215, kind: 'model' },
+  { id: 'eval', en: 'Evaluation and red teaming', es: 'Evaluación y red teaming', x: 287, y: 215 },
+  { id: 'deploy', en: 'Deployment', es: 'Despliegue', x: 85, y: 215, kind: 'result' },
+]" :links="[
+  { from: 'data', to: 'clean' }, { from: 'clean', to: 'pre' }, { from: 'pre', to: 'base' }, { from: 'base', to: 'sft' },
+  { from: 'humans', to: 'sft', en: 'examples', es: 'ejemplos' }, { from: 'sft', to: 'rlhf' },
+  { from: 'humans', to: 'rlhf', en: 'preferences', es: 'preferencias' },
+  { from: 'rlhf', to: 'assistant' }, { from: 'assistant', to: 'eval' }, { from: 'eval', to: 'deploy' },
+]" />
+
+---
+
 # <T en="Model limits are system constraints" es="Los límites del modelo son restricciones del sistema" />
 
 <En>
@@ -524,9 +672,9 @@ flowchart LR
 | Context window | Limits input and history |
 | Output length | Latency and cost |
 | Model size | Hosting and hardware |
-| Non-deterministic output | Validation and tests |
+| Non-deterministic output: the same prompt can give different answers | Validation and tests |
 | Training cut-off date | No recent or private data |
-| Hallucinations | Answers can be false |
+| Hallucinations: false text that looks correct | Answers can be false |
 | Provider API | External dependency |
 
 **The model is not a deterministic business rule.**
@@ -539,9 +687,9 @@ flowchart LR
 | Ventana de contexto | Limita la entrada y el historial |
 | Longitud de salida | Latencia y coste |
 | Tamaño del modelo | Alojamiento y *hardware* |
-| Salida no determinista | Validación y pruebas |
+| Salida no determinista: el mismo *prompt* puede dar respuestas distintas | Validación y pruebas |
 | Fecha de corte del entrenamiento | Sin datos recientes ni privados |
-| Alucinaciones | Las respuestas pueden ser falsas |
+| Alucinaciones: texto falso que parece correcto | Las respuestas pueden ser falsas |
 | API del proveedor | Dependencia externa |
 
 **El modelo no es una regla de negocio determinista.**
@@ -555,10 +703,10 @@ flowchart LR
 <En>
 
 - **Grounding:** connect the answer to trusted sources of facts
-  - The model can generate false text that looks correct (*hallucination*)
+  - It reduces hallucinations
 - Ways to ground an answer
-  - Add documents to the context (RAG)
-  - Call tools: databases, APIs, search
+  - Add documents to the context (RAG, in the next part)
+  - Get data from databases, APIs or a search engine
   - Show citations to the sources
 - Check that each claim has support in a source
   - Give no answer when there is no source
@@ -567,25 +715,29 @@ flowchart LR
 <Es>
 
 - **Fundamentación** (*grounding*): conectar la respuesta con fuentes de hechos fiables
-  - El modelo puede generar texto falso que parece correcto (*alucinación*)
+  - Reduce las alucinaciones
 - Formas de fundamentar una respuesta
-  - Añadir documentos al contexto (RAG)
-  - Llamar a herramientas: bases de datos, API, búsquedas
+  - Añadir documentos al contexto (RAG, en la parte siguiente)
+  - Obtener datos de bases de datos, API o un buscador
   - Mostrar citas a las fuentes
 - Comprobar que cada afirmación tiene apoyo en una fuente
   - No responder si no hay fuente
 
 </Es>
 
-```mermaid {scale: 0.85}
-flowchart LR
-    Q[<T en="Question" es="Pregunta" />] --> S[<T en="Find sources" es="Buscar fuentes" />]
-    S --> M[LLM]
-    Q --> M
-    M --> C{<T en="Claims supported?" es="¿Afirmaciones con apoyo?" />}
-    C -->|<T en="yes" es="sí" />| A[<T en="Answer with citations" es="Respuesta con citas" />]
-    C -->|<T en="no" es="no" />| N[<T en="No answer or ask a human" es="Sin respuesta o consultar a una persona" />]
-```
+<DragDiagram :width="980" :height="175" :box-width="160" :nodes="[
+  { id: 'q', en: 'Question', es: 'Pregunta', x: 90, y: 40, kind: 'prompt' },
+  { id: 'src', en: 'Trusted sources', es: 'Fuentes fiables', x: 90, y: 135, kind: 'data' },
+  { id: 'find', en: 'Find sources', es: 'Buscar fuentes', x: 300, y: 135 },
+  { id: 'llm', en: 'LLM', es: 'LLM', x: 480, y: 85, kind: 'model' },
+  { id: 'check', en: 'Claims supported?', es: '¿Afirmaciones con apoyo?', x: 680, y: 85, kind: 'decision' },
+  { id: 'ok', en: 'Answer with citations', es: 'Respuesta con citas', x: 885, y: 40, kind: 'result' },
+  { id: 'no', en: 'No answer or ask a person', es: 'Sin respuesta o consultar a una persona', x: 885, y: 135, kind: 'human' },
+]" :links="[
+  { from: 'q', to: 'llm' }, { from: 'q', to: 'find' }, { from: 'src', to: 'find' },
+  { from: 'find', to: 'llm', en: 'documents', es: 'documentos' }, { from: 'llm', to: 'check' },
+  { from: 'check', to: 'ok', en: 'yes', es: 'sí' }, { from: 'check', to: 'no', en: 'no', es: 'no' },
+]" />
 
 ---
 layout: section
@@ -635,9 +787,9 @@ layout: section
 | Correctness | Answers use course sources | Retrieval and citations |
 | Security | Students see only allowed content | Access control |
 | Performance | Answer in seconds | Cache and model selection |
-| Availability | The provider can fail | Timeouts and fallback |
-| Modifiability | Models change | Model gateway |
-| Cost | Usage has a budget | Token limits and routing |
+| Availability | The provider can fail | Timeouts and an alternative model |
+| Modifiability | Models change | Isolate the model provider |
+| Cost | Usage has a budget | Token limits, small models for simple tasks |
 
 </En>
 <Es>
@@ -647,11 +799,50 @@ layout: section
 | Corrección | Respuestas basadas en fuentes | Recuperación y citas |
 | Seguridad | Cada alumno ve solo contenido permitido | Control de acceso |
 | Rendimiento | Respuesta en segundos | Caché y selección de modelo |
-| Disponibilidad | El proveedor puede fallar | Tiempos límite y alternativa |
-| Modificabilidad | Los modelos cambian | Pasarela de modelos |
-| Coste | El uso tiene un presupuesto | Límites de *tokens* y enrutamiento |
+| Disponibilidad | El proveedor puede fallar | Tiempos límite y un modelo alternativo |
+| Modificabilidad | Los modelos cambian | Aislar el proveedor del modelo |
+| Coste | El uso tiene un presupuesto | Límites de *tokens*, modelos pequeños para tareas sencillas |
 
 </Es>
+
+---
+
+# <T en="Components of an LLM application" es="Componentes de una aplicación con LLM" />
+
+<div class="text-xs">
+
+<En>
+
+| Component | Responsibility |
+|---|---|
+| API | Receives requests and sends responses |
+| Identity and access control | Identifies the user and checks the permissions |
+| **Orchestrator** | Controls the flow of each request |
+| Retrieval service | Finds relevant documents |
+| **Context builder** | Puts instructions, documents and history in the context |
+| Model gateway | Hides the model provider |
+| **Tools** | Functions that the model can ask the application to call |
+| Output validation | Checks outputs and actions |
+| Observability | Records logs, metrics and traces |
+
+</En>
+<Es>
+
+| Componente | Responsabilidad |
+|---|---|
+| API | Recibe peticiones y envía respuestas |
+| Identidad y control de acceso | Identifica al usuario y comprueba los permisos |
+| **Orquestador** | Controla el flujo de cada petición |
+| Servicio de recuperación | Busca documentos relevantes |
+| **Constructor de contexto** | Pone instrucciones, documentos e historial en el contexto |
+| Pasarela de modelos | Oculta el proveedor del modelo |
+| **Herramientas** | Funciones que el modelo puede pedir a la aplicación que llame |
+| Validación de salida | Comprueba salidas y acciones |
+| Observabilidad | Registra *logs*, métricas y trazas |
+
+</Es>
+
+</div>
 
 ---
 
@@ -659,63 +850,37 @@ layout: section
 
 <En>
 
-- The orchestrator controls the flow
+- Separation of concerns: the orchestrator controls the flow
 - Security and business rules are **outside** the model
 
 </En>
 <Es>
 
-- El orquestador controla el flujo
+- Separación de responsabilidades: el orquestador controla el flujo
 - La seguridad y las reglas de negocio están **fuera** del modelo
 
 </Es>
 
-```mermaid {scale: 0.6}
-flowchart LR
-    U[<T en="User" es="Usuario" />] --> API[<T en="Application API" es="API de la aplicación" />]
-    API --> AUTH[<T en="Identity and access control" es="Identidad y control de acceso" />]
-    AUTH --> ORCH[<T en="Orchestrator" es="Orquestador" />]
-    ORCH --> CTX[<T en="Context builder" es="Constructor de contexto" />]
-    CTX --> GW[<T en="Model gateway" es="Pasarela de modelos" />]
-    GW --> LLM[LLM]
-    ORCH --> RET[<T en="Retrieval service" es="Servicio de recuperación" />]
-    RET --> DOC[(<T en="Documents and index" es="Documentos e índice" />)]
-    ORCH --> TOOLS[<T en="Approved tools" es="Herramientas autorizadas" />]
-    ORCH --> VAL[<T en="Output validation" es="Validación de salida" />]
-    VAL --> API
-    ORCH --> OBS[<T en="Logs, metrics, traces" es="Registros, métricas, trazas" />]
-```
-
----
-
-# <T en="Separate the responsibilities" es="Separa las responsabilidades" />
-
-<En>
-
-- **API:** receives requests and sends responses
-- **Identity service:** identifies the user
-- **Orchestrator:** controls the application flow
-- **Retrieval service:** finds relevant information
-- **Model gateway:** hides the model provider
-- **Tool adapters:** give access to approved actions
-- **Validation:** checks outputs and actions
-- **Observability:** records what happens
-- Separation of concerns, applied to AI applications
-
-</En>
-<Es>
-
-- **API:** recibe peticiones y envía respuestas
-- **Servicio de identidad:** identifica al usuario
-- **Orquestador:** controla el flujo de la aplicación
-- **Servicio de recuperación:** busca información relevante
-- **Pasarela de modelos:** oculta el proveedor del modelo
-- **Adaptadores de herramientas:** dan acceso a acciones autorizadas
-- **Validación:** comprueba salidas y acciones
-- **Observabilidad:** registra lo que ocurre
-- Separación de responsabilidades aplicada a aplicaciones de IA
-
-</Es>
+<DragDiagram :width="980" :height="300" :box-width="160" :nodes="[
+  { id: 'user', en: 'User', es: 'Usuario', x: 90, y: 40, kind: 'human' },
+  { id: 'api', en: 'Application API', es: 'API de la aplicación', x: 90, y: 150 },
+  { id: 'auth', en: 'Identity and access control', es: 'Identidad y control de acceso', x: 285, y: 150 },
+  { id: 'val', en: 'Output validation', es: 'Validación de salida', x: 285, y: 40 },
+  { id: 'orch', en: 'Orchestrator', es: 'Orquestador', x: 485, y: 150 },
+  { id: 'obs', en: 'Logs, metrics, traces', es: 'Logs, métricas, trazas', x: 485, y: 260 },
+  { id: 'ret', en: 'Retrieval service', es: 'Servicio de recuperación', x: 690, y: 40 },
+  { id: 'docs', en: 'Documents and index', es: 'Documentos e índice', x: 890, y: 40, kind: 'data' },
+  { id: 'ctx', en: 'Context builder', es: 'Constructor de contexto', x: 690, y: 150, kind: 'context' },
+  { id: 'gw', en: 'Model gateway', es: 'Pasarela de modelos', x: 890, y: 150 },
+  { id: 'llm', en: 'LLM', es: 'LLM', x: 890, y: 260, kind: 'model' },
+  { id: 'tools', en: 'Approved tools', es: 'Herramientas autorizadas', x: 690, y: 260, kind: 'tool' },
+]" :links="[
+  { from: 'user', to: 'api', both: true }, { from: 'api', to: 'auth' }, { from: 'auth', to: 'orch' },
+  { from: 'orch', to: 'ret' }, { from: 'ret', to: 'docs' }, { from: 'ret', to: 'ctx', en: 'documents', es: 'documentos' },
+  { from: 'orch', to: 'ctx' }, { from: 'ctx', to: 'gw' }, { from: 'gw', to: 'llm' },
+  { from: 'orch', to: 'tools' }, { from: 'orch', to: 'obs', dashed: true },
+  { from: 'orch', to: 'val' }, { from: 'val', to: 'api', en: 'response', es: 'respuesta' },
+]" />
 
 ---
 
@@ -726,9 +891,9 @@ flowchart LR
 - The application calls a gateway, not the provider
 - Responsibilities
   - One interface for different models
-  - Model selection and routing
-  - Timeouts, retries and fallback
-  - Cost tracking
+  - **Routing:** send each request to a suitable model
+  - **Fallback:** use another model when one fails
+  - Timeouts, retries and cost tracking
 - Benefit: low coupling to one provider
 - Cost: one more component to deploy and monitor
   - A simple adapter can be sufficient
@@ -739,47 +904,12 @@ flowchart LR
 - La aplicación llama a la pasarela, no al proveedor
 - Responsabilidades
   - Una interfaz para modelos diferentes
-  - Selección y enrutamiento de modelos
-  - Tiempos límite, reintentos y alternativas
-  - Control de costes
+  - **Enrutamiento:** enviar cada petición a un modelo adecuado
+  - **Alternativa** (*fallback*): usar otro modelo cuando uno falla
+  - Tiempos límite, reintentos y control de costes
 - Ventaja: bajo acoplamiento a un proveedor
 - Coste: un componente más que desplegar y monitorizar
   - Un adaptador sencillo puede ser suficiente
-
-</Es>
-
----
-
-# <T en="Context engineering" es="Ingeniería del contexto" />
-
-<En>
-
-- The model only knows its **context**
-  - Context engineering: select what goes in the context
-- Types of context
-  - Instructions, knowledge, memory, examples, tools, guardrails
-- **Static context:** loaded on each call
-  - System instructions, rule files (e.g. `AGENTS.md`)
-  - Reliable but expensive
-- **Dynamic context:** loaded when necessary
-  - Retrieved documents, tool results, skills
-- The boundary is an architecture decision
-  - Review it and keep it in version control
-
-</En>
-<Es>
-
-- El modelo solo conoce su **contexto**
-  - Ingeniería del contexto: seleccionar qué entra en el contexto
-- Tipos de contexto
-  - Instrucciones, conocimiento, memoria, ejemplos, herramientas, barreras
-- **Contexto estático:** se carga en cada llamada
-  - Instrucciones del sistema, ficheros de reglas (p. ej. `AGENTS.md`)
-  - Fiable pero caro
-- **Contexto dinámico:** se carga cuando es necesario
-  - Documentos recuperados, resultados de herramientas, *skills*
-- El límite entre ambos es una decisión de arquitectura
-  - Revísalo y guárdalo en el control de versiones
 
 </Es>
 
@@ -797,22 +927,26 @@ layout: section
 
 - **Retrieval-Augmented Generation (RAG)**
   - Add relevant external information to the context
+- **Chunk:** a small part of a document, for example a paragraph
+- **Embedding:** a vector of numbers that represents the meaning of a text
+  - Texts with a similar meaning have near vectors
 - Two flows
-  - **Indexing:** prepare and store the documents
-  - **Query:** find useful content for each question
+  - **Indexing:** split the documents, create embeddings, store them
+  - **Query:** find the chunks that are near to the question
 - Use RAG for private, specific or changing data
-- RAG is a common grounding technique
 
 </En>
 <Es>
 
 - **Generación aumentada por recuperación (RAG)**
   - Añadir información externa relevante al contexto
+- **Fragmento** (*chunk*): una parte pequeña de un documento, por ejemplo un párrafo
+- ***Embedding*:** un vector de números que representa el significado de un texto
+  - Textos con significado parecido tienen vectores cercanos
 - Dos flujos
-  - **Indexación:** preparar y almacenar los documentos
-  - **Consulta:** buscar contenido útil para cada pregunta
+  - **Indexación:** dividir los documentos, crear *embeddings*, guardarlos
+  - **Consulta:** buscar los fragmentos cercanos a la pregunta
 - Útil para datos privados, específicos o cambiantes
-- RAG es una técnica habitual de fundamentación
 
 </Es>
 
@@ -822,52 +956,52 @@ layout: section
 
 <En>
 
-- The retrieval pipeline is a software subsystem
-  - It needs tests and monitoring
+- The retrieval pipeline is a software subsystem: it needs tests and monitoring
 
 </En>
 <Es>
 
-- La canalización de recuperación es un subsistema software
-  - Necesita pruebas y monitorización
+- La canalización de recuperación es un subsistema software: necesita pruebas y monitorización
 
 </Es>
 
-```mermaid {scale: 0.52}
-flowchart TB
-    subgraph IDX [<T en="Indexing" es="Indexación" />]
-      direction LR
-      D[<T en="Documents" es="Documentos" />] --> P[<T en="Parse and clean" es="Analizar y limpiar" />]
-      P --> C[<T en="Split into chunks" es="Dividir en fragmentos" />]
-      C --> E[<T en="Create embeddings" es="Crear embeddings" />]
-      C --> S[(<T en="Source documents" es="Documentos fuente" />)]
-    end
-    IDX --> V[(<T en="Vector index" es="Índice vectorial" />)]
-    V --> QRY
-    subgraph QRY [<T en="Query" es="Consulta" />]
-      direction LR
-      Q[<T en="User question" es="Pregunta del usuario" />] --> QE[<T en="Question embedding" es="Embedding de la pregunta" />]
-      QE --> R[<T en="Find relevant chunks" es="Buscar fragmentos relevantes" />]
-      R --> B[<T en="Build context" es="Construir contexto" />]
-      Q --> B
-      B --> M[LLM]
-      M --> A[<T en="Answer with sources" es="Respuesta con fuentes" />]
-    end
-```
+<DragDiagram :width="980" :height="330" :box-width="136" :groups="[
+  { id: 'idx', en: 'Indexing', es: 'Indexación', nodes: ['docs', 'parse', 'split', 'emb'] },
+  { id: 'qry', en: 'Query', es: 'Consulta', nodes: ['q', 'qe', 'find', 'ctx', 'llm', 'ans'] },
+]" :nodes="[
+  { id: 'docs', en: 'Documents', es: 'Documentos', x: 90, y: 65, kind: 'data' },
+  { id: 'parse', en: 'Parse and clean', es: 'Analizar y limpiar', x: 248, y: 65 },
+  { id: 'split', en: 'Split into chunks', es: 'Dividir en fragmentos', x: 406, y: 65 },
+  { id: 'emb', en: 'Create embeddings', es: 'Crear embeddings', x: 564, y: 65 },
+  { id: 'vec', en: 'Vector index', es: 'Índice vectorial', x: 800, y: 65, kind: 'data' },
+  { id: 'q', en: 'User question', es: 'Pregunta del usuario', x: 90, y: 245, kind: 'prompt' },
+  { id: 'qe', en: 'Question embedding', es: 'Embedding de la pregunta', x: 248, y: 245 },
+  { id: 'find', en: 'Find near chunks', es: 'Buscar fragmentos cercanos', x: 406, y: 245 },
+  { id: 'ctx', en: 'Context builder', es: 'Constructor de contexto', x: 564, y: 245, kind: 'context' },
+  { id: 'llm', en: 'LLM', es: 'LLM', x: 722, y: 245, kind: 'model' },
+  { id: 'ans', en: 'Answer with sources', es: 'Respuesta con fuentes', x: 880, y: 245, kind: 'result' },
+]" :links="[
+  { from: 'docs', to: 'parse' }, { from: 'parse', to: 'split' }, { from: 'split', to: 'emb' }, { from: 'emb', to: 'vec', en: 'store', es: 'guardar' },
+  { from: 'q', to: 'qe' }, { from: 'qe', to: 'find' }, { from: 'vec', to: 'find', en: 'search', es: 'buscar' },
+  { from: 'find', to: 'ctx' }, { from: 'q', to: 'ctx', curve: 80 },
+  { from: 'ctx', to: 'llm' }, { from: 'llm', to: 'ans' },
+]" />
 
 ---
 
 # <T en="RAG: design decisions" es="RAG: decisiones de diseño" />
+
+<div class="text-sm">
 
 <En>
 
 | Decision | Benefit | Risk or cost |
 |---|---|---|
 | Chunk size | Retrieval precision | Loss of context |
-| Embedding model | Semantic search | Re-index after a change |
+| Embedding model | Search by meaning | Re-index after a change |
 | Vector database | Fast similarity search | Infrastructure |
-| Hybrid search | Keywords + semantics | More tuning |
-| Reranking | Better order | Latency and cost |
+| Hybrid search: keywords + embeddings | Finds names and codes too | More tuning |
+| Reranking: sort again with a second model | Better order | Latency and cost |
 | Citations | Answers you can verify | Source tracking |
 
 **RAG quality depends on the data and the retrieval, not only on the LLM.**
@@ -878,15 +1012,17 @@ flowchart TB
 | Decisión | Ventaja | Riesgo o coste |
 |---|---|---|
 | Tamaño de fragmento | Precisión de la recuperación | Pérdida de contexto |
-| Modelo de *embeddings* | Búsqueda semántica | Reindexar tras un cambio |
+| Modelo de *embeddings* | Búsqueda por significado | Reindexar tras un cambio |
 | Base de datos vectorial | Búsqueda rápida por similitud | Infraestructura |
-| Búsqueda híbrida | Palabras clave + semántica | Más ajuste |
-| Reordenación (*reranking*) | Mejor orden | Latencia y coste |
+| Búsqueda híbrida: palabras clave + *embeddings* | Encuentra también nombres y códigos | Más ajuste |
+| Reordenación (*reranking*): reordenar con un segundo modelo | Mejor orden | Latencia y coste |
 | Citas | Respuestas verificables | Seguimiento de fuentes |
 
 **La calidad de RAG depende de los datos y de la recuperación, no solo del LLM.**
 
 </Es>
+
+</div>
 
 ---
 
@@ -895,21 +1031,25 @@ flowchart TB
 <En>
 
 - Basic RAG finds similar text chunks
-- GraphRAG also stores entities and relationships
-  - Example: a lecturer teaches a course
-  - Example: an assignment belongs to a course
+- GraphRAG also uses a **knowledge graph**
+  - Nodes are entities: people, courses, assignments
+  - Edges are relationships between entities
+  - Example: a lecturer *teaches* a course
+  - Example: an assignment *belongs to* a course
 - Use it for questions that connect many documents
-  - *Multi-hop* questions
+  - *Multi-hop* questions: the answer needs several steps
 
 </En>
 <Es>
 
 - RAG básico busca fragmentos de texto similares
-- GraphRAG también almacena entidades y relaciones
-  - Ejemplo: un profesor imparte una asignatura
-  - Ejemplo: una práctica pertenece a una asignatura
+- GraphRAG también usa un **grafo de conocimiento**
+  - Los nodos son entidades: personas, asignaturas, prácticas
+  - Las aristas son relaciones entre entidades
+  - Ejemplo: un profesor *imparte* una asignatura
+  - Ejemplo: una práctica *pertenece a* una asignatura
 - Útil para preguntas que conectan muchos documentos
-  - Preguntas de varios saltos (*multi-hop*)
+  - Preguntas de varios saltos (*multi-hop*): la respuesta necesita varios pasos
 
 </Es>
 
@@ -968,18 +1108,20 @@ flowchart TB
 
 </Es>
 
-```mermaid {scale: 0.6}
-flowchart LR
-    D[<T en="Documents" es="Documentos" />] --> X[<T en="Extract entities and relations" es="Extraer entidades y relaciones" />]
-    X --> G[(<T en="Knowledge graph" es="Grafo de conocimiento" />)]
-    D --> C[<T en="Text chunks" es="Fragmentos de texto" />]
-    C --> V[(<T en="Vector index" es="Índice vectorial" />)]
-    Q[<T en="Question" es="Pregunta" />] --> R[<T en="Graph and text retrieval" es="Recuperación de grafo y texto" />]
-    G --> R
-    V --> R
-    R --> L[LLM]
-    L --> A[<T en="Answer" es="Respuesta" />]
-```
+<DragDiagram :width="980" :height="205" :box-width="140" :nodes="[
+  { id: 'docs', en: 'Documents', es: 'Documentos', x: 80, y: 105, kind: 'data' },
+  { id: 'x', en: 'Extract entities and relations', es: 'Extraer entidades y relaciones', x: 240, y: 40 },
+  { id: 'kg', en: 'Knowledge graph', es: 'Grafo de conocimiento', x: 400, y: 40, kind: 'data' },
+  { id: 'c', en: 'Text chunks', es: 'Fragmentos de texto', x: 240, y: 170 },
+  { id: 'v', en: 'Vector index', es: 'Índice vectorial', x: 400, y: 170, kind: 'data' },
+  { id: 'q', en: 'Question', es: 'Pregunta', x: 565, y: 40, kind: 'prompt' },
+  { id: 'r', en: 'Graph and text retrieval', es: 'Recuperación de grafo y texto', x: 565, y: 140 },
+  { id: 'llm', en: 'LLM', es: 'LLM', x: 730, y: 140, kind: 'model' },
+  { id: 'a', en: 'Answer', es: 'Respuesta', x: 895, y: 140, kind: 'result' },
+]" :links="[
+  { from: 'docs', to: 'x' }, { from: 'x', to: 'kg' }, { from: 'docs', to: 'c' }, { from: 'c', to: 'v' },
+  { from: 'q', to: 'r' }, { from: 'kg', to: 'r' }, { from: 'v', to: 'r' }, { from: 'r', to: 'llm' }, { from: 'llm', to: 'a' },
+]" />
 
 ---
 
@@ -992,7 +1134,7 @@ flowchart LR
 | What is the deadline? | Keyword or vector RAG |
 | What topics are in this document? | RAG |
 | How are these concepts related? | GraphRAG |
-| What are the themes in all the feedback? | Global GraphRAG or map-reduce |
+| What are the themes in all the feedback? | Global GraphRAG, or summarise each part and then combine |
 | Find the rule and check if I can apply | RAG + rule or tool |
 
 **The question determines the retrieval strategy.**
@@ -1005,7 +1147,7 @@ flowchart LR
 | ¿Cuál es la fecha límite? | RAG vectorial o por palabras clave |
 | ¿Qué temas hay en este documento? | RAG |
 | ¿Cómo se relacionan estos conceptos? | GraphRAG |
-| ¿Qué temas hay en todas las opiniones? | GraphRAG global o *map-reduce* |
+| ¿Qué temas hay en todas las opiniones? | GraphRAG global, o resumir cada parte y después combinar |
 | Busca la norma y comprueba si puedo solicitarlo | RAG + regla o herramienta |
 
 **La pregunta determina la estrategia de recuperación.**
@@ -1026,7 +1168,8 @@ layout: section
 
 - **Workflow:** the developer defines the steps
   - Easier to test and control
-- **Agent:** the model selects some of the next steps
+- **Agent:** the model selects the next step, in a loop
+  - It calls tools and observes the results
   - Useful when the next step depends on runtime data
 - Use normal code for deterministic steps
   - Use an LLM only where language adds value
@@ -1036,27 +1179,29 @@ layout: section
 
 - **Flujo de trabajo:** el desarrollador define los pasos
   - Más fácil de probar y controlar
-- **Agente:** el modelo elige algunos de los pasos siguientes
+- **Agente:** el modelo elige el paso siguiente, en un bucle
+  - Llama a herramientas y observa los resultados
   - Útil cuando el siguiente paso depende de datos en ejecución
 - Usa código normal para los pasos deterministas
   - Usa un LLM solo donde el lenguaje aporta valor
 
 </Es>
 
-```mermaid {scale: 0.6}
-flowchart TB
-    subgraph AG [<T en="Agent" es="Agente" />]
-      direction LR
-      D[<T en="Goal" es="Objetivo" />] --> E[<T en="Model selects action" es="El modelo elige acción" />]
-      E --> F[<T en="Tool" es="Herramienta" />]
-      F --> G[<T en="Observe result" es="Observar resultado" />]
-      G --> E
-    end
-    subgraph WF [<T en="Workflow" es="Flujo de trabajo" />]
-      direction LR
-      A[<T en="Step 1" es="Paso 1" />] --> B[<T en="Step 2" es="Paso 2" />] --> C[<T en="Step 3" es="Paso 3" />]
-    end
-```
+<DragDiagram :width="980" :height="215" :box-width="130" :groups="[
+  { id: 'wf', en: 'Workflow', es: 'Flujo de trabajo', nodes: ['s1', 's2', 's3'] },
+  { id: 'ag', en: 'Agent', es: 'Agente', nodes: ['goal', 'sel', 'tool', 'obs'] },
+]" :nodes="[
+  { id: 's1', en: 'Step 1', es: 'Paso 1', x: 90, y: 115 },
+  { id: 's2', en: 'Step 2', es: 'Paso 2', x: 250, y: 115 },
+  { id: 's3', en: 'Step 3', es: 'Paso 3', x: 410, y: 115 },
+  { id: 'goal', en: 'Goal', es: 'Objetivo', x: 585, y: 115, kind: 'prompt' },
+  { id: 'sel', en: 'Model selects action', es: 'El modelo elige acción', x: 745, y: 60, kind: 'model' },
+  { id: 'tool', en: 'Tool', es: 'Herramienta', x: 895, y: 115, kind: 'tool' },
+  { id: 'obs', en: 'Observe result', es: 'Observar resultado', x: 745, y: 170 },
+]" :links="[
+  { from: 's1', to: 's2' }, { from: 's2', to: 's3' },
+  { from: 'goal', to: 'sel' }, { from: 'sel', to: 'tool' }, { from: 'tool', to: 'obs' }, { from: 'obs', to: 'sel' },
+]" />
 
 ---
 
@@ -1065,8 +1210,8 @@ flowchart TB
 <En>
 
 - The model **proposes** an action
-- The application checks permissions and validates the action
-- Then the application executes it
+- The orchestrator checks permissions and validates the action
+- Then the orchestrator executes it
 
 **Do not give an agent unlimited access to tools or data.**
 
@@ -1074,59 +1219,28 @@ flowchart TB
 <Es>
 
 - El modelo **propone** una acción
-- La aplicación comprueba permisos y valida la acción
-- Después la aplicación la ejecuta
+- El orquestador comprueba permisos y valida la acción
+- Después el orquestador la ejecuta
 
 **No des a un agente acceso ilimitado a herramientas o datos.**
 
 </Es>
 
-```mermaid
-flowchart LR
-    U[<T en="User goal" es="Objetivo del usuario" />] --> C[<T en="Agent controller" es="Controlador del agente" />]
-    C --> M[LLM]
-    M --> D{<T en="Proposed action" es="Acción propuesta" />}
-    D -->|<T en="answer" es="responder" />| V[<T en="Validate answer" es="Validar respuesta" />]
-    D -->|<T en="call tool" es="usar herramienta" />| P[<T en="Check permission and schema" es="Comprobar permiso y esquema" />]
-    P --> T[<T en="Tool" es="Herramienta" />]
-    T --> C
-    V --> R[<T en="Response" es="Respuesta" />]
-```
-
----
-
-# <T en="Agent = model + harness" es="Agente = modelo + arnés" />
-
-<En>
-
-- The model is only one part of an agent
-- The **harness** is everything around the model
-  - Instructions and rule files
-  - Tools and MCP servers
-  - Skills
-  - Memory
-  - Sandboxes and permissions
-  - Hooks: deterministic code at fixed points
-  - Observability
-- Most agent failures are harness failures
-  - Debug the harness first
-
-</En>
-<Es>
-
-- El modelo es solo una parte del agente
-- El **arnés** (*harness*) es todo lo que rodea al modelo
-  - Instrucciones y ficheros de reglas
-  - Herramientas y servidores MCP
-  - *Skills*
-  - Memoria
-  - Entornos aislados (*sandboxes*) y permisos
-  - *Hooks*: código determinista en puntos fijos
-  - Observabilidad
-- La mayoría de los fallos de un agente son fallos del arnés
-  - Depura primero el arnés
-
-</Es>
+<DragDiagram :width="980" :height="235" :box-width="135" :nodes="[
+  { id: 'goal', en: 'User goal', es: 'Objetivo del usuario', x: 80, y: 100, kind: 'prompt' },
+  { id: 'orch', en: 'Orchestrator', es: 'Orquestador', x: 245, y: 100 },
+  { id: 'llm', en: 'LLM', es: 'LLM', x: 410, y: 100, kind: 'model' },
+  { id: 'act', en: 'Proposed action', es: 'Acción propuesta', x: 580, y: 100, kind: 'decision' },
+  { id: 'val', en: 'Validate answer', es: 'Validar respuesta', x: 750, y: 40 },
+  { id: 'resp', en: 'Response', es: 'Respuesta', x: 900, y: 40, kind: 'result' },
+  { id: 'perm', en: 'Check permission and schema', es: 'Comprobar permiso y esquema', x: 750, y: 160 },
+  { id: 'tool', en: 'Tool', es: 'Herramienta', x: 900, y: 160, kind: 'tool' },
+]" :links="[
+  { from: 'goal', to: 'orch' }, { from: 'orch', to: 'llm' }, { from: 'llm', to: 'act' },
+  { from: 'act', to: 'val', en: 'answer', es: 'responder' }, { from: 'val', to: 'resp' },
+  { from: 'act', to: 'perm', en: 'call tool', es: 'usar herramienta' }, { from: 'perm', to: 'tool' },
+  { from: 'tool', to: 'orch', en: 'result', es: 'resultado', curve: -150 },
+]" />
 
 ---
 
@@ -1140,7 +1254,7 @@ flowchart LR
   - **Client:** one connection from the host to a server
   - **Server:** gives access to a system
 - A server offers **tools**, **resources** and **prompts**
-- Messages use JSON-RPC, over `stdio` or HTTP
+- Messages use JSON-RPC (a standard format for remote calls), over `stdio` (standard input and output) or HTTP
 
 </En>
 <Es>
@@ -1151,22 +1265,25 @@ flowchart LR
   - **Cliente:** una conexión del anfitrión con un servidor
   - **Servidor:** da acceso a un sistema
 - Un servidor ofrece **herramientas**, **recursos** y **prompts**
-- Los mensajes usan JSON-RPC, sobre `stdio` o HTTP
+- Los mensajes usan JSON-RPC (un formato estándar de llamadas remotas), sobre `stdio` (entrada y salida estándar) o HTTP
 
 </Es>
 
-```mermaid {scale: 0.65}
-flowchart LR
-    subgraph H [<T en="Host: AI application" es="Anfitrión: aplicación de IA" />]
-      L[LLM]
-      C1[<T en="MCP client" es="Cliente MCP" />]
-      C2[<T en="MCP client" es="Cliente MCP" />]
-    end
-    C1 <--> S1[<T en="MCP server: Git" es="Servidor MCP: Git" />]
-    C2 <--> S2[<T en="MCP server: database" es="Servidor MCP: base de datos" />]
-    S1 --> R1[(<T en="Repository" es="Repositorio" />)]
-    S2 --> R2[(<T en="Database" es="Base de datos" />)]
-```
+<DragDiagram :width="980" :height="200" :box-width="150" :groups="[
+  { id: 'host', en: 'Host: AI application', es: 'Anfitrión: aplicación de IA', nodes: ['llm', 'c1', 'c2'] },
+]" :nodes="[
+  { id: 'llm', en: 'LLM', es: 'LLM', x: 100, y: 115, kind: 'model' },
+  { id: 'c1', en: 'MCP client', es: 'Cliente MCP', x: 290, y: 65 },
+  { id: 'c2', en: 'MCP client', es: 'Cliente MCP', x: 290, y: 165 },
+  { id: 's1', en: 'MCP server: Git', es: 'Servidor MCP: Git', x: 560, y: 65, kind: 'tool' },
+  { id: 's2', en: 'MCP server: database', es: 'Servidor MCP: base de datos', x: 560, y: 165, kind: 'tool' },
+  { id: 'r1', en: 'Repository', es: 'Repositorio', x: 830, y: 65, kind: 'data' },
+  { id: 'r2', en: 'Database', es: 'Base de datos', x: 830, y: 165, kind: 'data' },
+]" :links="[
+  { from: 'llm', to: 'c1', dashed: true }, { from: 'llm', to: 'c2', dashed: true },
+  { from: 'c1', to: 's1', both: true, en: 'JSON-RPC', es: 'JSON-RPC' }, { from: 'c2', to: 's2', both: true, en: 'JSON-RPC', es: 'JSON-RPC' },
+  { from: 's1', to: 'r1' }, { from: 's2', to: 'r2' },
+]" />
 
 ---
 
@@ -1189,10 +1306,9 @@ flowchart LR
 
 **Risks**
 
-- Prompt injection in tool results
+- **Prompt injection:** text in tool results gives new instructions to the model
 - Malicious tool descriptions
 - Too many permissions
-- Third-party servers
 - Too many tools fill the context
 
 </div>
@@ -1200,7 +1316,7 @@ flowchart LR
 
 - Controls
   - Use a list of approved servers
-  - Give each server the minimum permissions
+  - **Least privilege:** give each server only the permissions that it needs
   - Ask the user before high-impact tool calls
 
 </En>
@@ -1221,10 +1337,9 @@ flowchart LR
 
 **Riesgos**
 
-- Inyección de *prompts* en los resultados
+- **Inyección de *prompts*:** texto en los resultados que da nuevas instrucciones al modelo
 - Descripciones de herramientas maliciosas
 - Demasiados permisos
-- Servidores de terceros
 - Demasiadas herramientas llenan el contexto
 
 </div>
@@ -1232,7 +1347,7 @@ flowchart LR
 
 - Controles
   - Usa una lista de servidores autorizados
-  - Da a cada servidor los permisos mínimos
+  - **Mínimo privilegio:** da a cada servidor solo los permisos que necesita
   - Pregunta al usuario antes de acciones de alto impacto
 
 </Es>
@@ -1303,6 +1418,112 @@ flowchart LR
 
 ---
 
+# <T en="Context engineering" es="Ingeniería del contexto" />
+
+<En>
+
+- The model only knows its **context**
+  - **Context engineering:** select what goes in the context, and when
+- Types of context
+  - Instructions, knowledge, memory, examples, tool descriptions, safety rules
+- **Static context:** loaded on each call
+  - System prompt, rule files (e.g. `AGENTS.md`)
+  - Reliable but expensive
+- **Dynamic context:** loaded when necessary
+  - Retrieved documents, tool results, skills
+- The boundary is an architecture decision
+  - Review it and keep it in version control
+
+</En>
+<Es>
+
+- El modelo solo conoce su **contexto**
+  - **Ingeniería del contexto:** elegir qué entra en el contexto, y cuándo
+- Tipos de contexto
+  - Instrucciones, conocimiento, memoria, ejemplos, descripciones de herramientas, reglas de seguridad
+- **Contexto estático:** se carga en cada llamada
+  - *Prompt* del sistema, ficheros de reglas (p. ej. `AGENTS.md`)
+  - Fiable pero caro
+- **Contexto dinámico:** se carga cuando es necesario
+  - Documentos recuperados, resultados de herramientas, *skills*
+- El límite entre ambos es una decisión de arquitectura
+  - Revísalo y guárdalo en el control de versiones
+
+</Es>
+
+---
+
+# <T en="The context window is a budget" es="La ventana de contexto es un presupuesto" />
+
+<En>
+
+- A fixed number of tokens: everything that the model can see at once
+- All parts of the context use the same budget
+- More context is not always better
+  - Higher cost and latency
+  - The model can miss important information in a long context
+- Load context only when the task needs it
+
+</En>
+<Es>
+
+- Un número fijo de *tokens*: todo lo que el modelo puede ver a la vez
+- Todas las partes del contexto usan el mismo presupuesto
+- Más contexto no siempre es mejor
+  - Más coste y latencia
+  - El modelo puede no ver información importante en un contexto largo
+- Carga contexto solo cuando la tarea lo necesita
+
+</Es>
+
+<ContextBudget :segments="[
+  { en: 'Tool outputs', es: 'Resultados de herramientas', size: 35 },
+  { en: 'Retrieved documents', es: 'Documentos recuperados', size: 17 },
+  { en: 'AGENTS.md and rules', es: 'AGENTS.md y reglas', size: 14 },
+  { en: 'Skills', es: 'Skills', size: 11 },
+  { en: 'System prompt', es: 'Prompt del sistema', size: 10 },
+  { en: 'User prompt', es: 'Prompt del usuario', size: 3, highlight: true },
+]" note-en="under 5% of the budget" note-es="menos del 5 % del presupuesto" />
+
+<div class="text-xs opacity-60"><T en="Example: a coding agent after some steps. The sizes are approximate." es="Ejemplo: un agente de programación tras varios pasos. Los tamaños son aproximados." /></div>
+
+---
+
+# <T en="Agent = model + harness" es="Agente = modelo + arnés" />
+
+<En>
+
+- The model is only one part of an agent
+- The **harness** is everything around the model
+  - System prompt and rule files
+  - Tools and MCP servers
+  - Skills
+  - Memory
+  - Sandboxes (isolated environments) and permissions
+  - Hooks: deterministic code at fixed points
+  - Observability
+- Most agent failures are harness failures
+  - Debug the harness first
+
+</En>
+<Es>
+
+- El modelo es solo una parte del agente
+- El **arnés** (*harness*) es todo lo que rodea al modelo
+  - *Prompt* del sistema y ficheros de reglas
+  - Herramientas y servidores MCP
+  - *Skills*
+  - Memoria
+  - Entornos aislados (*sandboxes*) y permisos
+  - *Hooks*: código determinista en puntos fijos
+  - Observabilidad
+- La mayoría de los fallos de un agente son fallos del arnés
+  - Depura primero el arnés
+
+</Es>
+
+---
+
 # <T en="Make the autonomy level explicit" es="Haz explícito el nivel de autonomía" />
 
 <En>
@@ -1314,7 +1535,7 @@ flowchart LR
 | Reversible action | Create a test branch | Logs and rollback |
 | High-impact action | Change production data | Strict approval and policy |
 
-- Least privilege
+- Least privilege for each tool
 - Limits on steps, time, cost and tool calls
 
 </En>
@@ -1327,7 +1548,7 @@ flowchart LR
 | Acción reversible | Crear una rama de pruebas | Registros y vuelta atrás |
 | Acción de alto impacto | Cambiar datos de producción | Aprobación y política estrictas |
 
-- Mínimo privilegio
+- Mínimo privilegio para cada herramienta
 - Límites de pasos, tiempo, coste y llamadas a herramientas
 
 </Es>
@@ -1359,18 +1580,24 @@ flowchart LR
 
 </Es>
 
-```mermaid {scale: 0.7}
-flowchart LR
-    U[<T en="Task" es="Tarea" />] --> M[<T en="Manager" es="Gestor" />]
-    M <--> R[<T en="Research agent" es="Agente investigador" />]
-    M <--> A[<T en="Analysis agent" es="Agente analista" />]
-    M <--> W[<T en="Writer agent" es="Agente redactor" />]
-    M --> O[<T en="Final result" es="Resultado final" />]
-```
+<DragDiagram :width="980" :height="215" :box-width="150" :nodes="[
+  { id: 'task', en: 'Task', es: 'Tarea', x: 110, y: 40, kind: 'prompt' },
+  { id: 'mgr', en: 'Manager agent', es: 'Agente gestor', x: 380, y: 105, kind: 'agent' },
+  { id: 'res', en: 'Research agent', es: 'Agente investigador', x: 760, y: 30, kind: 'agent' },
+  { id: 'ana', en: 'Analysis agent', es: 'Agente analista', x: 760, y: 105, kind: 'agent' },
+  { id: 'wri', en: 'Writer agent', es: 'Agente redactor', x: 760, y: 180, kind: 'agent' },
+  { id: 'out', en: 'Final result', es: 'Resultado final', x: 110, y: 175, kind: 'result' },
+]" :links="[
+  { from: 'task', to: 'mgr' }, { from: 'mgr', to: 'res', both: true }, { from: 'mgr', to: 'ana', both: true },
+  { from: 'mgr', to: 'wri', both: true }, { from: 'mgr', to: 'out' },
+]" />
 
 ---
 
 # <T en="Blackboard pattern for multi-agent systems" es="Patrón Blackboard en sistemas multiagente" />
+
+<div class="grid grid-cols-[1.2fr_1fr] gap-6 items-center">
+<div>
 
 <En>
 
@@ -1399,16 +1626,23 @@ flowchart LR
 
 </Es>
 
-```mermaid {scale: 0.7}
-flowchart LR
-    C[<T en="Control" es="Control" />] -->|<T en="activates" es="activa" />| A1[<T en="Agent: search" es="Agente: búsqueda" />]
-    C -->|<T en="activates" es="activa" />| A2[<T en="Agent: analysis" es="Agente: análisis" />]
-    C -->|<T en="activates" es="activa" />| A3[<T en="Agent: review" es="Agente: revisión" />]
-    A1 <--> B[(Blackboard)]
-    A2 <--> B
-    A3 <--> B
-    B -->|<T en="state" es="estado" />| C
-```
+</div>
+<div>
+
+<DragDiagram :width="440" :height="340" :box-width="120" :nodes="[
+  { id: 'ctl', en: 'Control', es: 'Control', x: 62, y: 160 },
+  { id: 'a1', en: 'Agent: search', es: 'Agente: búsqueda', x: 220, y: 45, kind: 'agent' },
+  { id: 'a2', en: 'Agent: analysis', es: 'Agente: análisis', x: 220, y: 160, kind: 'agent' },
+  { id: 'a3', en: 'Agent: review', es: 'Agente: revisión', x: 220, y: 270, kind: 'agent' },
+  { id: 'bb', en: 'Blackboard: shared state', es: 'Blackboard: estado compartido', x: 380, y: 160, w: 110, kind: 'data' },
+]" :links="[
+  { from: 'ctl', to: 'a1' }, { from: 'ctl', to: 'a2' }, { from: 'ctl', to: 'a3' },
+  { from: 'a1', to: 'bb', both: true }, { from: 'a2', to: 'bb', both: true }, { from: 'a3', to: 'bb', both: true },
+  { from: 'bb', to: 'ctl', en: 'state', es: 'estado', curve: -310, dashed: true },
+]" />
+
+</div>
+</div>
 
 ---
 layout: section
@@ -1427,7 +1661,7 @@ layout: section
 - Patterns with an effect on the architecture
   - **Control flow:** chaining, routing, parallelization, planning
   - **Capabilities:** tool use, retrieval, memory
-  - **Reliability:** reflection, recovery, guardrails, human review
+  - **Reliability:** reflection, recovery, guardrails (automatic checks of inputs and outputs), human review
   - **Efficiency:** resource-aware optimization
 
 </En>
@@ -1438,7 +1672,7 @@ layout: section
 - Patrones con efecto en la arquitectura
   - **Flujo de control:** encadenamiento, enrutamiento, paralelización, planificación
   - **Capacidades:** uso de herramientas, recuperación, memoria
-  - **Fiabilidad:** reflexión, recuperación ante fallos, barreras, revisión humana
+  - **Fiabilidad:** reflexión, recuperación ante fallos, barreras (*guardrails*: comprobaciones automáticas de entradas y salidas), revisión humana
   - **Eficiencia:** optimización según los recursos
 
 </Es>
@@ -1470,13 +1704,19 @@ layout: section
 
 </Es>
 
-```mermaid {scale: 0.65}
-flowchart LR
-    A[<T en="Request" es="Petición" />] --> B{<T en="Route" es="Enrutar" />}
-    B -->|<T en="question" es="pregunta" />| C[<T en="Answer flow" es="Flujo de respuesta" />]
-    B -->|<T en="research" es="investigación" />| D[<T en="Parallel searches" es="Búsquedas en paralelo" />]
-    D --> F[<T en="Combine results" es="Combinar resultados" />]
-```
+<DragDiagram :width="980" :height="180" :box-width="150" :nodes="[
+  { id: 'req', en: 'Request', es: 'Petición', x: 90, y: 90, kind: 'prompt' },
+  { id: 'route', en: 'Route', es: 'Enrutar', x: 290, y: 90, kind: 'decision' },
+  { id: 'ans', en: 'Answer flow', es: 'Flujo de respuesta', x: 520, y: 25 },
+  { id: 's1', en: 'Search 1', es: 'Búsqueda 1', x: 520, y: 95, kind: 'tool' },
+  { id: 's2', en: 'Search 2', es: 'Búsqueda 2', x: 520, y: 155, kind: 'tool' },
+  { id: 'comb', en: 'Combine results', es: 'Combinar resultados', x: 720, y: 125 },
+  { id: 'out', en: 'Response', es: 'Respuesta', x: 890, y: 70, kind: 'result' },
+]" :links="[
+  { from: 'req', to: 'route' }, { from: 'route', to: 'ans', en: 'question', es: 'pregunta' },
+  { from: 'route', to: 's1', en: 'research', es: 'investigación' }, { from: 'route', to: 's2' },
+  { from: 's1', to: 'comb' }, { from: 's2', to: 'comb' }, { from: 'ans', to: 'out' }, { from: 'comb', to: 'out' },
+]" />
 
 ---
 
@@ -1503,14 +1743,17 @@ flowchart LR
 
 </Es>
 
-```mermaid
-flowchart LR
-    U[<T en="Goal" es="Objetivo" />] --> P[<T en="Planner" es="Planificador" />]
-    P --> V[<T en="Validate plan" es="Validar plan" />]
-    V --> A[<T en="Execute approved tool calls" es="Ejecutar llamadas autorizadas" />]
-    A --> R[<T en="Check results" es="Comprobar resultados" />]
-    R --> O[<T en="Response" es="Respuesta" />]
-```
+<DragDiagram :width="980" :height="105" :box-width="135" :nodes="[
+  { id: 'goal', en: 'Goal', es: 'Objetivo', x: 80, y: 45, kind: 'prompt' },
+  { id: 'plan', en: 'Planner', es: 'Planificador', x: 240, y: 45, kind: 'model' },
+  { id: 'val', en: 'Validate plan', es: 'Validar plan', x: 405, y: 45 },
+  { id: 'exec', en: 'Execute approved tool calls', es: 'Ejecutar llamadas autorizadas', x: 570, y: 45, kind: 'tool' },
+  { id: 'check', en: 'Check results', es: 'Comprobar resultados', x: 735, y: 45 },
+  { id: 'out', en: 'Response', es: 'Respuesta', x: 895, y: 45, kind: 'result' },
+]" :links="[
+  { from: 'goal', to: 'plan' }, { from: 'plan', to: 'val' }, { from: 'val', to: 'exec' },
+  { from: 'exec', to: 'check' }, { from: 'check', to: 'out' },
+]" />
 
 ---
 
@@ -1535,15 +1778,18 @@ flowchart LR
 
 </Es>
 
-```mermaid
-flowchart LR
-    A[<T en="Generate" es="Generar" />] --> B{<T en="Check" es="Comprobar" />}
-    B -->|<T en="pass" es="correcto" />| C[<T en="Return" es="Devolver" />]
-    B -->|<T en="fail" es="falla" />| D{<T en="Retry limit?" es="¿Límite de reintentos?" />}
-    D -->|<T en="no" es="no" />| E[<T en="Revise" es="Revisar" />]
-    E --> B
-    D -->|<T en="yes" es="sí" />| F[<T en="Escalate" es="Escalar" />]
-```
+<DragDiagram :width="980" :height="210" :box-width="160" :nodes="[
+  { id: 'gen', en: 'Generate', es: 'Generar', x: 100, y: 50, kind: 'model' },
+  { id: 'check', en: 'Check against rules', es: 'Comprobar con reglas', x: 360, y: 50, kind: 'decision' },
+  { id: 'ret', en: 'Return', es: 'Devolver', x: 700, y: 50, kind: 'result' },
+  { id: 'lim', en: 'Retry limit reached?', es: '¿Límite de reintentos?', x: 360, y: 165, kind: 'decision' },
+  { id: 'rev', en: 'Revise', es: 'Revisar', x: 100, y: 165, kind: 'model' },
+  { id: 'esc', en: 'Escalate to a person', es: 'Escalar a una persona', x: 700, y: 165, kind: 'human' },
+]" :links="[
+  { from: 'gen', to: 'check' }, { from: 'check', to: 'ret', en: 'pass', es: 'correcto' },
+  { from: 'check', to: 'lim', en: 'fail', es: 'falla' }, { from: 'lim', to: 'rev', en: 'no', es: 'no' },
+  { from: 'rev', to: 'check' }, { from: 'lim', to: 'esc', en: 'yes', es: 'sí' },
+]" />
 
 ---
 
@@ -1583,7 +1829,7 @@ flowchart LR
 - Controls
   - Validate tool arguments and results
   - Limit time, tokens, cost and steps
-  - Retry only safe, idempotent operations
+  - Retry only idempotent operations: the same result if repeated
   - Use a fallback when a model or tool fails
   - Log decisions and tool calls
   - Ask a human before high-impact actions
@@ -1598,7 +1844,7 @@ flowchart LR
 - Controles
   - Valida argumentos y resultados de las herramientas
   - Limita tiempo, *tokens*, coste y pasos
-  - Reintenta solo operaciones seguras e idempotentes
+  - Reintenta solo operaciones idempotentes: mismo resultado si se repiten
   - Usa una alternativa si falla un modelo o una herramienta
   - Registra decisiones y llamadas a herramientas
   - Pide aprobación humana antes de acciones de alto impacto
@@ -1683,12 +1929,13 @@ layout: section
 
 </Es>
 
-```mermaid
-flowchart LR
-    A[<T en="Analyse failures" es="Analizar fallos" />] --> B[<T en="Measure behaviour" es="Medir comportamiento" />]
-    B --> C[<T en="Improve the system" es="Mejorar el sistema" />]
-    C --> A
-```
+<DragDiagram :width="980" :height="150" :box-width="170" :nodes="[
+  { id: 'a', en: 'Analyse failures', es: 'Analizar fallos', x: 200, y: 40, kind: 'human' },
+  { id: 'm', en: 'Measure behaviour', es: 'Medir comportamiento', x: 490, y: 40 },
+  { id: 'i', en: 'Improve the system', es: 'Mejorar el sistema', x: 780, y: 40 },
+]" :links="[
+  { from: 'a', to: 'm' }, { from: 'm', to: 'i' }, { from: 'i', to: 'a', curve: -150 },
+]" />
 
 ---
 
@@ -1697,7 +1944,7 @@ flowchart LR
 <En>
 
 - Do not start with a metric
-  - Start with real interactions (*traces*)
+  - Start with *traces*: records of the steps of real interactions
 - For each failure
   - What did the user want?
   - What did the system do?
@@ -1710,7 +1957,7 @@ flowchart LR
 <Es>
 
 - No empieces por una métrica
-  - Empieza por interacciones reales (*trazas*)
+  - Empieza por las *trazas*: registros de los pasos de interacciones reales
 - Para cada fallo
   - ¿Qué quería el usuario?
   - ¿Qué hizo el sistema?
@@ -1764,7 +2011,7 @@ flowchart LR
 
 | Component | Example measures |
 |---|---|
-| Retrieval | Recall@k, Precision@k, MRR, nDCG |
+| Retrieval | Recall@k: relevant chunks in the first k results |
 | Generated answer | Correctness, completeness, groundedness |
 | Citations | Do the sources support the answer? |
 | Agent steps | Tool selection, valid arguments, safe completion |
@@ -1779,7 +2026,7 @@ flowchart LR
 
 | Componente | Medidas de ejemplo |
 |---|---|
-| Recuperación | Recall@k, Precision@k, MRR, nDCG |
+| Recuperación | Recall@k: fragmentos relevantes entre los k primeros resultados |
 | Respuesta generada | Corrección, completitud, fundamentación |
 | Citas | ¿Las fuentes apoyan la respuesta? |
 | Pasos del agente | Elección de herramienta, argumentos válidos, fin seguro |
@@ -1805,7 +2052,7 @@ flowchart LR
 | Human review | Ambiguous or high-impact cases | Slow and expensive |
 | User feedback | Real usefulness | Little data, bias |
 
-- Use clear rubrics
+- Use clear rubrics: lists of criteria with a score for each one
 - Compare LLM judges with human labels
 
 </En>
@@ -1819,7 +2066,7 @@ flowchart LR
 | Revisión humana | Casos ambiguos o de alto impacto | Lenta y cara |
 | Opinión del usuario | Utilidad real | Pocos datos, sesgo |
 
-- Usa rúbricas claras
+- Usa rúbricas claras: listas de criterios con una puntuación para cada uno
 - Compara los jueces LLM con etiquetas humanas
 
 </Es>
@@ -1830,30 +2077,35 @@ flowchart LR
 
 <En>
 
+- **CI/CD** (continuous integration and delivery): run the evals on each change
 - Evaluation datasets, rubrics and prompts are versioned assets
 - Block the release if quality or safety is below the threshold
-- Monitor for drift: models, data, users
+- Monitor for **drift**: changes in models, data or users that reduce quality
 
 </En>
 <Es>
 
+- **CI/CD** (integración y entrega continuas): ejecuta las *evals* en cada cambio
 - Conjuntos de evaluación, rúbricas y *prompts* son artefactos versionados
 - Bloquea la versión si la calidad o la seguridad no llegan al umbral
-- Vigila los cambios: modelos, datos, usuarios
+- Vigila la **deriva** (*drift*): cambios en modelos, datos o usuarios que reducen la calidad
 
 </Es>
 
-```mermaid {scale: 0.6}
-flowchart LR
-    A[<T en="Code, prompt or model change" es="Cambio de código, prompt o modelo" />] --> B[<T en="Tests" es="Pruebas" />]
-    B --> C[<T en="Offline evals" es="Evals offline" />]
-    C --> D{<T en="Thresholds met?" es="¿Umbrales alcanzados?" />}
-    D -->|<T en="no" es="no" />| E[<T en="Block release" es="Bloquear versión" />]
-    D -->|<T en="yes" es="sí" />| F[<T en="Gradual deployment" es="Despliegue gradual" />]
-    F --> G[<T en="Monitor traces" es="Monitorizar trazas" />]
-    G --> H[<T en="Update eval set" es="Actualizar evals" />]
-    H --> C
-```
+<DragDiagram :width="980" :height="205" :box-width="150" :nodes="[
+  { id: 'chg', en: 'Code, prompt or model change', es: 'Cambio de código, prompt o modelo', x: 85, y: 45 },
+  { id: 'tests', en: 'Tests', es: 'Pruebas', x: 265, y: 45 },
+  { id: 'off', en: 'Evals on a fixed dataset', es: 'Evals con un conjunto fijo', x: 445, y: 45 },
+  { id: 'thr', en: 'Thresholds met?', es: '¿Umbrales alcanzados?', x: 640, y: 45, kind: 'decision' },
+  { id: 'block', en: 'Block release', es: 'Bloquear versión', x: 880, y: 45 },
+  { id: 'dep', en: 'Gradual deployment', es: 'Despliegue gradual', x: 640, y: 165, kind: 'result' },
+  { id: 'mon', en: 'Monitor traces', es: 'Monitorizar trazas', x: 445, y: 165 },
+  { id: 'upd', en: 'Update the eval dataset', es: 'Actualizar el conjunto de evals', x: 265, y: 165, kind: 'data' },
+]" :links="[
+  { from: 'chg', to: 'tests' }, { from: 'tests', to: 'off' }, { from: 'off', to: 'thr' },
+  { from: 'thr', to: 'block', en: 'no', es: 'no' }, { from: 'thr', to: 'dep', en: 'yes', es: 'sí' },
+  { from: 'dep', to: 'mon' }, { from: 'mon', to: 'upd' }, { from: 'upd', to: 'off' },
+]" />
 
 ---
 
@@ -2048,8 +2300,7 @@ layout: section
   - **Quality bar:** tests, checks, review
   - **Verdict:** ship, block or change
   - **Answerability:** explain why a change is safe
-- Encode your quality bar in the harness
-  - Types, tests, linters, architecture rules
+- Encode your quality bar in the harness: types, tests, linters, architecture rules
 
 </En>
 <Es>
@@ -2062,24 +2313,24 @@ layout: section
   - **Nivel de calidad:** pruebas, comprobaciones, revisión
   - **Veredicto:** publicar, bloquear o cambiar
   - **Responsabilidad:** explicar por qué un cambio es seguro
-- Codifica tu nivel de calidad en el arnés
-  - Tipos, pruebas, *linters*, reglas de arquitectura
+- Codifica tu nivel de calidad en el arnés: tipos, pruebas, *linters*, reglas de arquitectura
 
 </Es>
 
-```mermaid {scale: 0.7}
-flowchart LR
-    I[<T en="Intent and specification" es="Intención y especificación" />] --> AG
-    subgraph AG [<T en="Inner loop: agent" es="Bucle interno: agente" />]
-      direction LR
-      A[<T en="Investigate" es="Investigar" />] --> B[<T en="Implement" es="Implementar" />]
-      B --> C[<T en="Verify" es="Verificar" />]
-      C --> A
-    end
-    AG -->|<T en="evidence" es="evidencias" />| H{<T en="Engineer: verdict" es="Ingeniero: veredicto" />}
-    H -->|<T en="ship" es="publicar" />| P[<T en="Production" es="Producción" />]
-    H -->|<T en="redirect" es="redirigir" />| I
-```
+<DragDiagram :width="980" :height="205" :box-width="140" :groups="[
+  { id: 'loop', en: 'Inner loop: coding agent', es: 'Bucle interno: agente de programación', nodes: ['inv', 'imp', 'ver'] },
+]" :nodes="[
+  { id: 'intent', en: 'Intent and specification', es: 'Intención y especificación', x: 90, y: 85, kind: 'prompt' },
+  { id: 'inv', en: 'Investigate', es: 'Investigar', x: 300, y: 52, kind: 'agent' },
+  { id: 'imp', en: 'Implement', es: 'Implementar', x: 470, y: 52, kind: 'agent' },
+  { id: 'ver', en: 'Verify', es: 'Verificar', x: 385, y: 125, kind: 'agent' },
+  { id: 'eng', en: 'Engineer: verdict', es: 'Ingeniero: veredicto', x: 690, y: 85, kind: 'human' },
+  { id: 'prod', en: 'Production', es: 'Producción', x: 890, y: 85, kind: 'result' },
+]" :links="[
+  { from: 'intent', to: 'inv' }, { from: 'inv', to: 'imp' }, { from: 'imp', to: 'ver' }, { from: 'ver', to: 'inv' },
+  { from: 'ver', to: 'eng', en: 'evidence', es: 'evidencias' }, { from: 'eng', to: 'prod', en: 'ship', es: 'publicar' },
+  { from: 'eng', to: 'intent', en: 'redirect', es: 'redirigir', curve: -190, dashed: true },
+]" />
 
 ---
 
@@ -2154,7 +2405,7 @@ flowchart LR
 
 | Idea | Meaning | Current view |
 |---|---|---|
-| Scaling laws | More data and compute give better models | Limits of cost, energy and data |
+| Scaling laws | More data and computing power give better models | Limits of cost, energy and data |
 | Data wall | Not enough new human-written text | Synthetic data, new sources |
 | Model collapse | Models trained on generated data lose quality | Keep human data, record the origin of data |
 | AGI (artificial general intelligence) | AI with general abilities at human level | No agreed definition |
@@ -2371,32 +2622,70 @@ layout: section
 
 <En>
 
+<div class="grid grid-cols-2 gap-4">
+<div>
+
 | Term | Meaning |
 |---|---|
-| Grounding | Connect answers to trusted sources |
-| RAG / GraphRAG | Retrieval-Augmented Generation / with a graph |
+| Token | Word, part of a word or symbol |
+| Context window | Maximum number of tokens in the context |
+| Base model | Result of pre-training: it continues text |
+| Assistant model | Fine-tuned model that follows instructions |
 | RLHF | Reinforcement Learning from Human Feedback |
 | Alignment | Make a model behave as people intend |
-| Context engineering | Select what goes in the model context |
+| Grounding | Connect answers to trusted sources |
+| Embedding | Vector that represents the meaning of a text |
+
+</div>
+<div>
+
+| Term | Meaning |
+|---|---|
+| RAG / GraphRAG | Retrieval-Augmented Generation / with a graph |
+| Context engineering | Select what goes in the context |
+| Agent | Model that selects the next step in a loop, with tools |
 | Harness | Everything around the model in an agent |
 | MCP | Model Context Protocol: connects agents to tools and data |
 | Skill | Procedure that an agent loads on demand |
 | A2A | Agent2Agent: protocol between agents |
+| Eval | Repeatable measurement of a requirement |
+
+</div>
+</div>
 
 </En>
 <Es>
 
+<div class="grid grid-cols-2 gap-4">
+<div>
+
 | Término | Significado |
 |---|---|
-| Fundamentación | Conectar respuestas con fuentes fiables |
-| RAG / GraphRAG | Generación aumentada por recuperación / con grafo |
+| *Token* | Palabra, parte de una palabra o símbolo |
+| Ventana de contexto | Número máximo de *tokens* del contexto |
+| Modelo base | Resultado del preentrenamiento: continúa textos |
+| Modelo asistente | Modelo ajustado que sigue instrucciones |
 | RLHF | Aprendizaje por refuerzo a partir de opiniones humanas |
 | Alineamiento | Conseguir que un modelo se comporte como las personas quieren |
-| Ingeniería del contexto | Elegir qué entra en el contexto del modelo |
+| Fundamentación | Conectar respuestas con fuentes fiables |
+| *Embedding* | Vector que representa el significado de un texto |
+
+</div>
+<div>
+
+| Término | Significado |
+|---|---|
+| RAG / GraphRAG | Generación aumentada por recuperación / con grafo |
+| Ingeniería del contexto | Elegir qué entra en el contexto |
+| Agente | Modelo que elige el paso siguiente en un bucle, con herramientas |
 | Arnés (*harness*) | Todo lo que rodea al modelo en un agente |
 | MCP | *Model Context Protocol*: conecta agentes con herramientas y datos |
 | *Skill* | Procedimiento que un agente carga bajo demanda |
 | A2A | *Agent2Agent*: protocolo entre agentes |
+| *Eval* | Medida repetible de un requisito |
+
+</div>
+</div>
 
 </Es>
 
