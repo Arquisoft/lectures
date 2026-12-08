@@ -28,25 +28,25 @@ authors:
 <En>
 
 - Describe how software development approaches evolve
-- Explain how an LLM is built and its role in a software system
-- Read a reference architecture for an LLM application
+- Explain how an LLM is built and how a reasoning model works
+- Select a model and read a reference architecture for an LLM application
 - Select RAG, GraphRAG, workflows or agents
 - Connect agents to tools with MCP and skills
 - Recognise agentic design patterns
 - Design evaluations for AI applications
-- Discuss how AI changes the work of software engineers
+- Discuss how AI changes the work of software engineers, from coding agents to software factories
 
 </En>
 <Es>
 
 - Describir cómo evolucionan los enfoques de desarrollo de software
-- Explicar cómo se construye un LLM y su papel en un sistema software
-- Interpretar una arquitectura de referencia para una aplicación con LLM
+- Explicar cómo se construye un LLM y cómo funciona un modelo de razonamiento
+- Elegir un modelo e interpretar una arquitectura de referencia para una aplicación con LLM
 - Elegir entre RAG, GraphRAG, flujos de trabajo o agentes
 - Conectar agentes con herramientas mediante MCP y *skills*
 - Reconocer patrones de diseño agéntico
 - Diseñar evaluaciones para aplicaciones de IA
-- Debatir cómo cambia la IA el trabajo de los ingenieros de software
+- Debatir cómo cambia la IA el trabajo de los ingenieros de software, de los agentes de programación a las factorías de software
 
 </Es>
 
@@ -62,8 +62,8 @@ authors:
 - **Software engineering for AI systems**
   - Engineers build products that contain AI components
   - Language models, retrieval, tools, agents, evaluations
-- This lecture is mainly about the second relation
-  - The last part is about the first relation
+- This lecture is about both relations
+  - Coding agents are also AI systems: the same architecture ideas apply
 
 </En>
 <Es>
@@ -74,8 +74,8 @@ authors:
 - **Ingeniería del software para sistemas de IA**
   - Los ingenieros construyen productos con componentes de IA
   - Modelos de lenguaje, recuperación, herramientas, agentes, evaluaciones
-- Esta clase trata principalmente la segunda relación
-  - La última parte trata la primera relación
+- Esta clase trata las dos relaciones
+  - Los agentes de programación también son sistemas de IA: se aplican las mismas ideas de arquitectura
 
 </Es>
 
@@ -631,6 +631,50 @@ toc: { en: "Training", es: "Entrenamiento" }
 </Es>
 
 ---
+level: 2
+toc: { en: "Reasoning models", es: "Modelos de razonamiento" }
+---
+
+# <T en="Chain of thought and reasoning models" es="Cadena de pensamiento y modelos de razonamiento" />
+
+<En>
+
+- **Chain of thought (CoT):** the model writes intermediate steps before the answer
+  - At first, a prompt technique: "think step by step"
+- **Reasoning models:** trained to make a long chain of thought
+  - Reinforcement learning on tasks that a program can check: maths, code, tests
+- **Test-time compute:** more reasoning tokens give better answers to difficult tasks
+  - Also more latency and more cost
+- The chain of thought is not always a true explanation of the answer
+
+**Set the reasoning effort for each task: it is a design decision.**
+
+</En>
+<Es>
+
+- **Cadena de pensamiento** (*chain of thought*, CoT): el modelo escribe pasos intermedios antes de la respuesta
+  - Al principio, una técnica de *prompt*: "piensa paso a paso"
+- **Modelos de razonamiento:** entrenados para generar una cadena de pensamiento larga
+  - Aprendizaje por refuerzo en tareas que un programa puede comprobar: matemáticas, código, pruebas
+- **Cómputo en inferencia** (*test-time compute*): más *tokens* de razonamiento dan mejores respuestas a tareas difíciles
+  - También más latencia y más coste
+- La cadena de pensamiento no siempre es una explicación fiel de la respuesta
+
+**Elige el esfuerzo de razonamiento de cada tarea: es una decisión de diseño.**
+
+</Es>
+
+<DragDiagram :width="980" :height="140" :box-width="150" :nodes="[
+  { id: 'q', en: 'Question', es: 'Pregunta', x: 95, y: 75, kind: 'prompt' },
+  { id: 'effort', en: 'Reasoning effort: low, medium, high', es: 'Esfuerzo de razonamiento: bajo, medio, alto', x: 330, y: 30, w: 250, kind: 'decision' },
+  { id: 'm', en: 'Reasoning model', es: 'Modelo de razonamiento', x: 330, y: 95, kind: 'model' },
+  { id: 'cot', en: 'Reasoning tokens (chain of thought)', es: 'Tokens de razonamiento (cadena de pensamiento)', x: 600, y: 95, w: 200, kind: 'context' },
+  { id: 'a', en: 'Answer', es: 'Respuesta', x: 870, y: 95, kind: 'result' },
+]" :links="[
+  { from: 'q', to: 'm' }, { from: 'effort', to: 'm', dashed: true }, { from: 'm', to: 'cot' }, { from: 'cot', to: 'a' },
+]" />
+
+---
 
 # <T en="How an LLM is built: the full process" es="Cómo se construye un LLM: el proceso completo" />
 
@@ -638,6 +682,7 @@ toc: { en: "Training", es: "Entrenamiento" }
 
 - Pre-training gives knowledge of language and facts
 - Fine-tuning and RLHF give the behaviour of an assistant
+- Reinforcement learning on tasks that a program can check gives reasoning
 - Evaluation and red teaming check the model before deployment
 
 </En>
@@ -645,6 +690,7 @@ toc: { en: "Training", es: "Entrenamiento" }
 
 - El preentrenamiento aporta conocimiento del lenguaje y de los hechos
 - El ajuste fino y RLHF aportan el comportamiento de un asistente
+- El aprendizaje por refuerzo en tareas que un programa puede comprobar aporta el razonamiento
 - La evaluación y el *red teaming* comprueban el modelo antes del despliegue
 
 </Es>
@@ -656,7 +702,7 @@ toc: { en: "Training", es: "Entrenamiento" }
   { id: 'base', en: 'Base model', es: 'Modelo base', x: 693, y: 50, kind: 'model' },
   { id: 'sft', en: 'Supervised fine-tuning (SFT)', es: 'Ajuste fino supervisado (SFT)', x: 895, y: 50 },
   { id: 'humans', en: 'Human annotators', es: 'Anotadores humanos', x: 895, y: 215, kind: 'human' },
-  { id: 'rlhf', en: 'RLHF', es: 'RLHF', x: 693, y: 215 },
+  { id: 'rlhf', en: 'RLHF and reasoning training', es: 'RLHF y entrenamiento del razonamiento', x: 693, y: 215 },
   { id: 'assistant', en: 'Assistant model', es: 'Modelo asistente', x: 490, y: 215, kind: 'model' },
   { id: 'eval', en: 'Evaluation and red teaming', es: 'Evaluación y red teaming', x: 287, y: 215 },
   { id: 'deploy', en: 'Deployment', es: 'Despliegue', x: 85, y: 215, kind: 'result' },
@@ -666,6 +712,123 @@ toc: { en: "Training", es: "Entrenamiento" }
   { from: 'humans', to: 'rlhf', en: 'preferences', es: 'preferencias' },
   { from: 'rlhf', to: 'assistant' }, { from: 'assistant', to: 'eval' }, { from: 'eval', to: 'deploy' },
 ]" />
+
+---
+level: 2
+toc: { en: "Cost and model selection", es: "Coste y elección del modelo" }
+---
+
+# <T en="Tokens, cost and budget" es="Tokens, coste y presupuesto" />
+
+<div class="grid grid-cols-[1.2fr_1fr] gap-6 items-center">
+<div>
+
+<En>
+
+- Providers measure the use of a model in **tokens**
+  - About 4 characters, or ¾ of a word, in English
+  - Spanish and code usually need more tokens
+- The price is per million tokens
+  - Output tokens cost more than input tokens
+  - Reasoning tokens are output tokens
+  - Input tokens in a cache cost less
+- **Rate limits:** tokens and requests per minute
+- Set a **budget** for each request, user and month
+
+</En>
+<Es>
+
+- Los proveedores miden el uso de un modelo en ***tokens***
+  - Unos 4 caracteres, o ¾ de una palabra, en inglés
+  - El español y el código suelen necesitar más *tokens*
+- El precio es por millón de *tokens*
+  - Los *tokens* de salida cuestan más que los de entrada
+  - Los *tokens* de razonamiento son *tokens* de salida
+  - Los *tokens* de entrada en caché cuestan menos
+- **Límites de uso** (*rate limits*): *tokens* y peticiones por minuto
+- Fija un **presupuesto** por petición, por usuario y por mes
+
+</Es>
+
+</div>
+<div class="text-sm">
+
+<div class="border-2 border-[#31849b] rounded p-3">
+
+<T en="Cost of one request" es="Coste de una petición" /> =<br>
+&nbsp;&nbsp;<T en="input tokens × input price" es="tokens de entrada × precio de entrada" /><br>
+&nbsp;&nbsp;+ <T en="output tokens × output price" es="tokens de salida × precio de salida" />
+
+</div>
+
+<div class="mt-4">
+
+<T en="Example" es="Ejemplo" />: 10 000 <T en="requests per day" es="peticiones al día" /> × (2 000 + 500 <T en="tokens" es="tokens" />) = 25 M <T en="tokens per day" es="tokens al día" />
+
+</div>
+
+</div>
+</div>
+
+<div class="mt-4">
+
+<En>
+
+**Estimate the token cost before you select a model.**
+
+</En>
+<Es>
+
+**Estima el coste en *tokens* antes de elegir un modelo.**
+
+</Es>
+
+</div>
+
+---
+
+# <T en="Select a model: frontier, open and local" es="Elegir un modelo: de frontera, abierto y local" />
+
+<div class="text-sm">
+
+<En>
+
+- **Frontier models:** the most capable models at a given time
+- **Closed-weight models:** you can use them only through the API of the provider
+- **Open-weight models:** you can download the weights and run the model
+  - Examples: Llama, Mistral, Qwen, DeepSeek, Gemma
+  - Open weights is not open source: the training data and code are usually not public
+- **Remote model:** runs on the servers of a provider. **Local model:** runs on your hardware
+
+| Option | Advantages | Challenges |
+|---|---|---|
+| Frontier model through an API (remote) | Best quality, no hardware, quick start | Cost per token, data goes out of the organisation, dependency on the provider |
+| Open-weight model on your servers | Control of data and versions, fine-tuning | GPUs (graphics processors), operation, usually lower quality |
+| Small local model on the device | Privacy, works offline, no cost per token | Limited quality and context |
+
+**Put the model behind a model gateway, so that you can change it.**
+
+</En>
+<Es>
+
+- **Modelos de frontera** (*frontier models*): los modelos más capaces en cada momento
+- **Modelos de pesos cerrados:** solo se pueden usar a través de la API del proveedor
+- **Modelos de pesos abiertos** (*open-weight*): se pueden descargar los pesos y ejecutar el modelo
+  - Ejemplos: Llama, Mistral, Qwen, DeepSeek, Gemma
+  - Pesos abiertos no es código abierto: los datos y el código de entrenamiento no suelen ser públicos
+- **Modelo remoto:** se ejecuta en los servidores de un proveedor. **Modelo local:** se ejecuta en tu *hardware*
+
+| Opción | Ventajas | Retos |
+|---|---|---|
+| Modelo de frontera mediante una API (remoto) | Mejor calidad, sin *hardware*, inicio rápido | Coste por *token*, los datos salen de la organización, dependencia del proveedor |
+| Modelo de pesos abiertos en tus servidores | Control de datos y versiones, ajuste fino | GPU (procesadores gráficos), operación, normalmente menor calidad |
+| Modelo local pequeño en el dispositivo | Privacidad, funciona sin conexión, sin coste por *token* | Calidad y contexto limitados |
+
+**Pon el modelo detrás de una pasarela de modelos, para poder cambiarlo.**
+
+</Es>
+
+</div>
 
 ---
 level: 2
@@ -1752,6 +1915,7 @@ layout: section
 - **Tool use:** the model calls capabilities outside the model
   - Search, databases, APIs, calculations
 - **Planning:** divide a goal into steps before execution
+  - Reasoning models can plan in their chain of thought
 - Keep planning and execution separate
   - The plan is data
   - Validate its schema, permissions and limits before execution
@@ -1762,6 +1926,7 @@ layout: section
 - **Uso de herramientas:** el modelo llama a capacidades externas
   - Búsquedas, bases de datos, API, cálculos
 - **Planificación:** dividir un objetivo en pasos antes de ejecutarlos
+  - Los modelos de razonamiento pueden planificar en su cadena de pensamiento
 - Separa planificación y ejecución
   - El plan son datos
   - Valida su esquema, permisos y límites antes de ejecutarlo
@@ -2363,6 +2528,60 @@ level: 2
 level: 2
 ---
 
+# <T en="Software factories" es="Factorías de software" />
+
+<En>
+
+- **Software factory:** many coding agents build software in parallel
+  - The next step after agent fleets
+- Specifications and tasks go in, tested changes come out
+- Engineers design the factory, not each line of code
+  - Specifications, architecture rules, tests as contracts, quality gates
+- Verification limits the speed of the factory
+  - There is more code than people can review
+  - An error can repeat in many changes
+
+**The quality of a factory comes from its checks, not from its agents.**
+
+</En>
+<Es>
+
+- **Factoría de software** (*software factory*): muchos agentes de programación construyen software en paralelo
+  - El paso siguiente a las flotas de agentes
+- Entran especificaciones y tareas, salen cambios probados
+- Los ingenieros diseñan la factoría, no cada línea de código
+  - Especificaciones, reglas de arquitectura, pruebas como contratos, puertas de calidad
+- La verificación limita la velocidad de la factoría
+  - Hay más código del que las personas pueden revisar
+  - Un error se puede repetir en muchos cambios
+
+**La calidad de una factoría viene de sus comprobaciones, no de sus agentes.**
+
+</Es>
+
+<DragDiagram :width="980" :height="225" :box-width="130" :groups="[
+  { id: 'agents', en: 'Coding agents in sandboxes', es: 'Agentes de programación en entornos aislados', nodes: ['a1', 'a2', 'a3'] },
+]" :nodes="[
+  { id: 'spec', en: 'Specifications and tasks', es: 'Especificaciones y tareas', x: 80, y: 95, kind: 'prompt' },
+  { id: 'orch', en: 'Orchestrator', es: 'Orquestador', x: 240, y: 95, kind: 'agent' },
+  { id: 'a1', en: 'Agent 1', es: 'Agente 1', x: 420, y: 45, w: 110, kind: 'agent' },
+  { id: 'a2', en: 'Agent 2', es: 'Agente 2', x: 420, y: 95, w: 110, kind: 'agent' },
+  { id: 'a3', en: 'Agent 3', es: 'Agente 3', x: 420, y: 145, w: 110, kind: 'agent' },
+  { id: 'gates', en: 'Quality gates: build, tests, evals, security', es: 'Puertas de calidad: compilación, pruebas, evals, seguridad', x: 610, y: 95, w: 160, kind: 'decision' },
+  { id: 'rev', en: 'Engineer: review', es: 'Ingeniero: revisión', x: 775, y: 95, w: 120, kind: 'human' },
+  { id: 'prod', en: 'Production', es: 'Producción', x: 912, y: 95, w: 110, kind: 'result' },
+]" :links="[
+  { from: 'spec', to: 'orch' }, { from: 'orch', to: 'a1' }, { from: 'orch', to: 'a2' }, { from: 'orch', to: 'a3' },
+  { from: 'a1', to: 'gates' }, { from: 'a2', to: 'gates' }, { from: 'a3', to: 'gates' },
+  { from: 'gates', to: 'a3', en: 'fail', es: 'fallo', dashed: true, curve: -45 },
+  { from: 'gates', to: 'rev' }, { from: 'rev', to: 'prod' },
+  { from: 'prod', to: 'spec', en: 'feedback', es: 'realimentación', dashed: true, curve: -190 },
+]" />
+
+---
+level: 2
+---
+
 # <T en="New skills and new risks" es="Nuevas habilidades y nuevos riesgos" />
 
 <En>
@@ -2539,7 +2758,7 @@ layout: section
 
 <En>
 
-- An LLM is one component of a software system
+- An LLM is one component: select it by quality, cost and control
 - Requirements and quality attributes drive the architecture
 - Ground the answers: RAG, GraphRAG, tools, citations
 - Workflows are easier to control than agents
@@ -2553,7 +2772,7 @@ layout: section
 </En>
 <Es>
 
-- Un LLM es un componente de un sistema software
+- Un LLM es un componente: elígelo por calidad, coste y control
 - Los requisitos y atributos de calidad guían la arquitectura
 - Fundamenta las respuestas: RAG, GraphRAG, herramientas, citas
 - Los flujos de trabajo son más fáciles de controlar que los agentes
@@ -2635,6 +2854,7 @@ toc: { en: "References", es: "Referencias" }
 - Model Context Protocol. [Specification and documentation](https://modelcontextprotocol.io).
 - Peter Naur (1985). [Programming as Theory Building](https://doi.org/10.1016/0165-6074(85)90032-8). *Microprocessing and Microprogramming*, 15(5).
 - Edsger W. Dijkstra (1978). [On the foolishness of "natural language programming"](https://www.cs.utexas.edu/~EWD/transcriptions/EWD06xx/EWD667.html). EWD 667.
+- Wei et al. (2022). [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903). *NeurIPS*.
 - Ouyang et al. (2022). [Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155). *NeurIPS*.
 - Shumailov et al. (2024). [AI models collapse when trained on recursively generated data](https://doi.org/10.1038/s41586-024-07566-y). *Nature*.
 - Steve Yegge (2025). [Revenge of the junior developer](https://sourcegraph.com/blog/revenge-of-the-junior-developer). Sourcegraph blog.
@@ -2652,7 +2872,7 @@ toc: { en: "References", es: "Referencias" }
 
 # <T en="Appendix: key terms" es="Apéndice: términos clave" />
 
-<div class="text-xs">
+<div class="text-xs key-terms">
 
 <En>
 
@@ -2666,8 +2886,12 @@ toc: { en: "References", es: "Referencias" }
 | Base model | Result of pre-training: it continues text |
 | Assistant model | Fine-tuned model that follows instructions |
 | RLHF | Reinforcement Learning from Human Feedback |
+| Chain of thought | Intermediate steps that the model writes before the answer |
+| Reasoning model | Model trained to make a long chain of thought |
 | Alignment | Make a model behave as people intend |
 | Grounding | Connect answers to trusted sources |
+| Frontier model | One of the most capable models at a given time |
+| Open-weight model | Model with weights that you can download |
 | Embedding | Vector that represents the meaning of a text |
 
 </div>
@@ -2683,6 +2907,7 @@ toc: { en: "References", es: "Referencias" }
 | Skill | Procedure that an agent loads on demand |
 | A2A | Agent2Agent: protocol between agents |
 | Eval | Repeatable measurement of a requirement |
+| Software factory | Pipeline where many agents build software in parallel |
 
 </div>
 </div>
@@ -2700,8 +2925,12 @@ toc: { en: "References", es: "Referencias" }
 | Modelo base | Resultado del preentrenamiento: continúa textos |
 | Modelo asistente | Modelo ajustado que sigue instrucciones |
 | RLHF | Aprendizaje por refuerzo a partir de opiniones humanas |
+| Cadena de pensamiento | Pasos intermedios que el modelo escribe antes de la respuesta |
+| Modelo de razonamiento | Modelo entrenado para generar una cadena de pensamiento larga |
 | Alineamiento | Conseguir que un modelo se comporte como las personas quieren |
 | Fundamentación | Conectar respuestas con fuentes fiables |
+| Modelo de frontera | Uno de los modelos más capaces en cada momento |
+| Modelo de pesos abiertos | Modelo con pesos que se pueden descargar |
 | *Embedding* | Vector que representa el significado de un texto |
 
 </div>
@@ -2717,6 +2946,7 @@ toc: { en: "References", es: "Referencias" }
 | *Skill* | Procedimiento que un agente carga bajo demanda |
 | A2A | *Agent2Agent*: protocolo entre agentes |
 | *Eval* | Medida repetible de un requisito |
+| Factoría de software | Cadena donde muchos agentes construyen software en paralelo |
 
 </div>
 </div>
@@ -2724,6 +2954,10 @@ toc: { en: "References", es: "Referencias" }
 </Es>
 
 </div>
+
+<style>
+.key-terms th, .key-terms td { padding-top: 3px; padding-bottom: 3px; }
+</style>
 
 ---
 layout: section
