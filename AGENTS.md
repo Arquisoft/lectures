@@ -58,9 +58,20 @@ Architecture course. See `README.md` for details.
     the markdown attribute without blank lines.
     - Give each box a `kind`. Use one kind for one concept in all diagrams:
       `model` (an LLM), `agent`, `prompt`, `context`, `data` (documents,
-      data sources, stores), `human`, `tool`, `decision`, `result`, and
-      `step` for the other components. Each kind has its own colour and
-      icon, and the legend shows them.
+      data sources, stores), `human`, `tool`, `decision`, `result`,
+      `connector` (pipe, bus, channel, broker), `interface` (port, stub,
+      adapter, API), `network`, `device` (a client), `server`, `code` (a
+      program), `start` (start or end of a flow), and `step` for the other
+      components. Each kind has its own colour and icon, and the legend
+      shows them.
+    - Use `connector: true` for a pipe or a bus, `dashed: true` for an
+      optional or indirect relation, and `curve` for a request and its
+      answer. Use `tree: true` and `arrow: false` for trees and mind maps.
+    - Use groups for a system, a layer or a node. A group can contain
+      other groups. Use `focus: true` to highlight the box that is the
+      topic of the slide.
+    - Write advantages and challenges as bilingual bullets in two
+      columns, not as pictures of text.
     - Check that no arrow or label is hidden behind a box, in both
       languages.
   - `<ContextBudget>` (`components/ContextBudget.vue`) draws how the parts of

@@ -24,11 +24,34 @@ authors:
 
 # <T en="Role of software architect" es="Rol arquitecto de software" />
 
-<En><img src="/images/role-of-software-architect-en.jpg" class="absolute mix-blend-multiply" style="left: 13.9%; top: 15.0%; width: 73.3%" /></En>
-<Es><img src="/images/role-of-software-architect-es.jpg" class="absolute mix-blend-multiply" style="left: 13.9%; top: 15.0%; width: 73.3%" /></Es>
-<En><img src="/images/role-of-software-architect-2-en.png" class="absolute mix-blend-multiply" style="left: 13.9%; top: 54.5%; width: 73.2%" /></En>
-<Es><img src="/images/role-of-software-architect-2-es.png" class="absolute mix-blend-multiply" style="left: 13.9%; top: 54.5%; width: 73.2%" /></Es>
-<img src="/images/role-of-software-architect-3.png" class="absolute mix-blend-multiply" style="left: 48.3%; top: 96.6%; width: 40.8%" />
+<div class="grid grid-cols-3 gap-4 mt-6">
+<div class="rounded-lg border-2 border-violet-300 bg-violet-50 p-3">
+<div class="font-bold text-violet-900"><T en="Architectural drivers" es="Factores arquitectónicos" /></div>
+<div class="text-sm mt-1"><T en="Understand the goals. Capture, refine and challenge the requirements and constraints" es="Entender los objetivos. Capturar, refinar y cuestionar los requisitos y las restricciones" /></div>
+</div>
+<div class="rounded-lg border-2 border-violet-300 bg-violet-50 p-3">
+<div class="font-bold text-violet-900"><T en="Design the software" es="Diseñar el software" /></div>
+<div class="text-sm mt-1"><T en="Create the technical strategy, vision and roadmap" es="Crear la estrategia técnica, la visión y la hoja de ruta" /></div>
+</div>
+<div class="rounded-lg border-2 border-violet-300 bg-violet-50 p-3">
+<div class="font-bold text-violet-900"><T en="Technical risks" es="Riesgos técnicos" /></div>
+<div class="text-sm mt-1"><T en="Identify, mitigate and own the technical risks, so that the architecture works" es="Identificar, mitigar y asumir los riesgos técnicos, para que la arquitectura funcione" /></div>
+</div>
+<div class="rounded-lg border-2 border-violet-300 bg-violet-50 p-3">
+<div class="font-bold text-violet-900"><T en="Architecture evolution" es="Evolución de la arquitectura" /></div>
+<div class="text-sm mt-1"><T en="Continuous technical leadership and ownership of the architecture during the software delivery" es="Liderazgo técnico continuo y responsabilidad sobre la arquitectura durante la entrega del software" /></div>
+</div>
+<div class="rounded-lg border-2 border-violet-300 bg-violet-50 p-3">
+<div class="font-bold text-violet-900"><T en="Coding" es="Programación" /></div>
+<div class="text-sm mt-1"><T en="Take part in the hands-on elements of the software delivery" es="Participar en los elementos prácticos de la entrega del software" /></div>
+</div>
+<div class="rounded-lg border-2 border-violet-300 bg-violet-50 p-3">
+<div class="font-bold text-violet-900"><T en="Quality assurance" es="Aseguramiento de la calidad" /></div>
+<div class="text-sm mt-1"><T en="Introduce standards, guidelines and principles, and make sure that people follow them" es="Introducir estándares, guías y principios, y asegurar que se cumplen" /></div>
+</div>
+</div>
+
+<div class="absolute left-14 bottom-3 text-xs opacity-70"><T en="Source: Software architecture for developers, Simon Brown" es="Fuente: Software architecture for developers, Simon Brown" /></div>
 
 ---
 
@@ -58,7 +81,6 @@ authors:
   - Conocimiento del dominio de negocio
   - Poseer habilidades interpersonales
   - Comprender y navegar en política empresarial
-- Leyes de arquitectura del software
 
 </Es>
 
@@ -465,10 +487,42 @@ Taxonomía de software empresarial
 
 # <T en="Enterprise information systems" es="Sistemas información empresarial" />
 
-<En><img src="/images/enterprise-information-systems-en.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></En>
-<Es><img src="/images/enterprise-information-systems-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></Es>
-<En><img src="/images/enterprise-information-systems-2-en.png" class="absolute mix-blend-multiply" style="left: 15.8%; top: 32.7%; width: 71.0%" /></En>
-<Es><img src="/images/enterprise-information-systems-2-es.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" /></Es>
+<div class="absolute left-12 right-12 bottom-6">
+<DragDiagram :width="860" :height="402" :box-width="150" :nodes="[
+  { id: 'crm', en: 'CRM: customer relationship management', es: 'CRM: gestión de relaciones con clientes', x: 430, y: 95, w: 200 },
+  { id: 'ecm', en: 'ECM: enterprise content management', es: 'ECM: gestión de contenidos empresariales', x: 215, y: 140, w: 170 },
+  { id: 'scm', en: 'SCM: supply chain management', es: 'SCM: gestión de la cadena de suministro', x: 645, y: 140, w: 170 },
+  { id: 'erp', en: 'ERP: enterprise resource planning', es: 'ERP: planificación de recursos empresariales', x: 430, y: 180, w: 200, kind: 'tool', focus: true },
+  { id: 'bpm', en: 'BPM: business process management', es: 'BPM: gestión de procesos de negocio', x: 215, y: 225, w: 170 },
+  { id: 'wms', en: 'WMS: warehouse management system', es: 'WMS: sistema de gestión de almacenes', x: 645, y: 225, w: 170 },
+  { id: 'b2b', en: 'B2B: ebXML', es: 'B2B: ebXML', x: 335, y: 295, w: 130 },
+  { id: 'plm', en: 'PLM: product lifecycle management', es: 'PLM: gestión del ciclo de vida del producto', x: 525, y: 295, w: 170 },
+  { id: 'cli', en: 'Clients', es: 'Clientes', x: 430, y: 25, w: 110, kind: 'human' },
+  { id: 'emp', en: 'Employees', es: 'Empleados', x: 60, y: 140, w: 110, kind: 'human' },
+  { id: 'man', en: 'Management', es: 'Dirección', x: 60, y: 225, w: 110, kind: 'human' },
+  { id: 'pro', en: 'Providers', es: 'Proveedores', x: 800, y: 140, w: 110, kind: 'human' },
+  { id: 'wh', en: 'Warehouse', es: 'Almacén', x: 800, y: 225, w: 110, kind: 'data' },
+  { id: 'oc', en: 'Other companies', es: 'Otras empresas', x: 290, y: 365, w: 110, kind: 'human' },
+  { id: 'pr', en: 'Products', es: 'Productos', x: 570, y: 365, w: 110, kind: 'data' },
+]" :links="[
+  { from: 'cli', to: 'crm', arrow: false },
+  { from: 'emp', to: 'ecm', arrow: false },
+  { from: 'man', to: 'bpm', arrow: false },
+  { from: 'pro', to: 'scm', arrow: false },
+  { from: 'wh', to: 'wms', arrow: false },
+  { from: 'oc', to: 'b2b', arrow: false },
+  { from: 'pr', to: 'plm', arrow: false },
+  { from: 'erp', to: 'crm', both: true },
+  { from: 'erp', to: 'ecm', both: true },
+  { from: 'erp', to: 'scm', both: true },
+  { from: 'erp', to: 'bpm', both: true },
+  { from: 'erp', to: 'wms', both: true },
+  { from: 'erp', to: 'b2b', both: true },
+  { from: 'erp', to: 'plm', both: true },
+]" :groups="[
+  { id: 'co', en: 'Company', es: 'Empresa', nodes: ['crm', 'ecm', 'scm', 'erp', 'bpm', 'wms', 'b2b', 'plm'] },
+]" />
+</div>
 
 ---
 
@@ -502,9 +556,10 @@ Taxonomía de software empresarial
 
 # ERP
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 48%">
+<En>
 
 - Advantages
   - Performance and quality
@@ -515,12 +570,8 @@ Taxonomía de software empresarial
   - Continuous technological update
   - Decision-making support
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 44%">
 
 - Ventajas
   - Calidad y eficiencia
@@ -531,12 +582,40 @@ Taxonomía de software empresarial
   - Actualización tecnológica continua
   - Soporte a decisiones
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - Complexity: customization, deployment, training, etc.
+  - It involves people
+  - Adapt the existing processes
+  - People overestimate the benefits of the software
+  - Too much dependency on specific software
+    - High costs to change to other software
+  - Adaptation of the existing processes to the provided processes
+
+</En>
+<Es>
+
+- Retos
+  - Complejidad: personalización, despliegue, formación, etc.
+  - Implica a personas
+  - Adaptar los procesos existentes
+  - Se sobreestiman los beneficios del software
+  - Demasiada dependencia de un software específico
+    - Costes altos para cambiar a otro software
+  - Adaptación de los procesos existentes a los procesos proporcionados
 
 </Es>
 
-<En><img src="/images/erp-en.png" class="absolute mix-blend-multiply" style="left: 48.8%; top: 18.0%; width: 51.1%" /></En>
-<Es><img src="/images/erp-es.png" class="absolute mix-blend-multiply" style="left: 49.8%; top: 19.1%; width: 49.4%" /></Es>
+</div>
+</div>
+
+
 
 ---
 
@@ -579,10 +658,42 @@ Taxonomía de software empresarial
 
 # <T en="Enterprise information systems" es="Sistemas información empresarial" />
 
-<En><img src="/images/enterprise-information-systems-3-en.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></En>
-<Es><img src="/images/enterprise-information-systems-3-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></Es>
-<En><img src="/images/enterprise-information-systems-4-en.png" class="absolute mix-blend-multiply" style="left: 15.8%; top: 32.7%; width: 71.0%" /></En>
-<Es><img src="/images/enterprise-information-systems-4-es.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" /></Es>
+<div class="absolute left-12 right-12 bottom-6">
+<DragDiagram :width="860" :height="402" :box-width="150" :legend="false" :nodes="[
+  { id: 'crm', en: 'CRM: customer relationship management', es: 'CRM: gestión de relaciones con clientes', x: 430, y: 95, w: 200, focus: true },
+  { id: 'ecm', en: 'ECM: enterprise content management', es: 'ECM: gestión de contenidos empresariales', x: 215, y: 140, w: 170 },
+  { id: 'scm', en: 'SCM: supply chain management', es: 'SCM: gestión de la cadena de suministro', x: 645, y: 140, w: 170 },
+  { id: 'erp', en: 'ERP: enterprise resource planning', es: 'ERP: planificación de recursos empresariales', x: 430, y: 180, w: 200, kind: 'tool' },
+  { id: 'bpm', en: 'BPM: business process management', es: 'BPM: gestión de procesos de negocio', x: 215, y: 225, w: 170 },
+  { id: 'wms', en: 'WMS: warehouse management system', es: 'WMS: sistema de gestión de almacenes', x: 645, y: 225, w: 170 },
+  { id: 'b2b', en: 'B2B: ebXML', es: 'B2B: ebXML', x: 335, y: 295, w: 130 },
+  { id: 'plm', en: 'PLM: product lifecycle management', es: 'PLM: gestión del ciclo de vida del producto', x: 525, y: 295, w: 170 },
+  { id: 'cli', en: 'Clients', es: 'Clientes', x: 430, y: 25, w: 110, kind: 'human' },
+  { id: 'emp', en: 'Employees', es: 'Empleados', x: 60, y: 140, w: 110, kind: 'human' },
+  { id: 'man', en: 'Management', es: 'Dirección', x: 60, y: 225, w: 110, kind: 'human' },
+  { id: 'pro', en: 'Providers', es: 'Proveedores', x: 800, y: 140, w: 110, kind: 'human' },
+  { id: 'wh', en: 'Warehouse', es: 'Almacén', x: 800, y: 225, w: 110, kind: 'data' },
+  { id: 'oc', en: 'Other companies', es: 'Otras empresas', x: 290, y: 365, w: 110, kind: 'human' },
+  { id: 'pr', en: 'Products', es: 'Productos', x: 570, y: 365, w: 110, kind: 'data' },
+]" :links="[
+  { from: 'cli', to: 'crm', arrow: false },
+  { from: 'emp', to: 'ecm', arrow: false },
+  { from: 'man', to: 'bpm', arrow: false },
+  { from: 'pro', to: 'scm', arrow: false },
+  { from: 'wh', to: 'wms', arrow: false },
+  { from: 'oc', to: 'b2b', arrow: false },
+  { from: 'pr', to: 'plm', arrow: false },
+  { from: 'erp', to: 'crm', both: true },
+  { from: 'erp', to: 'ecm', both: true },
+  { from: 'erp', to: 'scm', both: true },
+  { from: 'erp', to: 'bpm', both: true },
+  { from: 'erp', to: 'wms', both: true },
+  { from: 'erp', to: 'b2b', both: true },
+  { from: 'erp', to: 'plm', both: true },
+]" :groups="[
+  { id: 'co', en: 'Company', es: 'Empresa', nodes: ['crm', 'ecm', 'scm', 'erp', 'bpm', 'wms', 'b2b', 'plm'] },
+]" />
+</div>
 
 ---
 
@@ -624,9 +735,10 @@ Taxonomía de software empresarial
 
 # CRM - Customer Relationship Management
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 35%">
+<En>
 
 - Advantages
   - Helps identify best clients
@@ -634,12 +746,8 @@ Taxonomía de software empresarial
     - Anticipate needs
   - Keeps track of client's contacts
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 43%">
 
 - Ventajas
   - Identificar a los *mejores* clientes
@@ -647,12 +755,40 @@ Taxonomía de software empresarial
     - Anticipar necesidades
   - Seguir la pista a los contactos de los clientes
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - Client satisfaction
+  - Reduction of labor costs
+    - Geographical and temporal diversity
+  - Management of profiles and privacy
+  - Social client and user communities
+    - Combination with social networks
+    - Product reviews (Amazon, Booking, ...)
+
+</En>
+<Es>
+
+- Retos
+  - Satisfacción del cliente
+  - Reducción de costes de personal
+    - Diversidad geográfica y temporal
+  - Gestión de perfiles y privacidad
+  - Cliente social y comunidades de usuarios
+    - Combinación con redes sociales
+    - Opiniones sobre productos (Amazon, Booking, ...)
 
 </Es>
 
-<En><img src="/images/crm-customer-relationship-management-2-en.png" class="absolute mix-blend-multiply" style="left: 47.4%; top: 22.7%; width: 40.4%" /></En>
-<Es><img src="/images/crm-customer-relationship-management-2-es.png" class="absolute mix-blend-multiply" style="left: 49.6%; top: 15.0%; width: 49.9%" /></Es>
+</div>
+</div>
+
+
 
 ---
 
@@ -691,10 +827,42 @@ Taxonomía de software empresarial
 
 # <T en="Enterprise information systems" es="Sistemas información empresarial" />
 
-<En><img src="/images/enterprise-information-systems-en.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></En>
-<Es><img src="/images/enterprise-information-systems-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></Es>
-<En><img src="/images/enterprise-information-systems-5-en.png" class="absolute mix-blend-multiply" style="left: 15.8%; top: 32.7%; width: 71.0%" /></En>
-<Es><img src="/images/enterprise-information-systems-5-es.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" /></Es>
+<div class="absolute left-12 right-12 bottom-6">
+<DragDiagram :width="860" :height="402" :box-width="150" :legend="false" :nodes="[
+  { id: 'crm', en: 'CRM: customer relationship management', es: 'CRM: gestión de relaciones con clientes', x: 430, y: 95, w: 200 },
+  { id: 'ecm', en: 'ECM: enterprise content management', es: 'ECM: gestión de contenidos empresariales', x: 215, y: 140, w: 170 },
+  { id: 'scm', en: 'SCM: supply chain management', es: 'SCM: gestión de la cadena de suministro', x: 645, y: 140, w: 170, focus: true },
+  { id: 'erp', en: 'ERP: enterprise resource planning', es: 'ERP: planificación de recursos empresariales', x: 430, y: 180, w: 200, kind: 'tool' },
+  { id: 'bpm', en: 'BPM: business process management', es: 'BPM: gestión de procesos de negocio', x: 215, y: 225, w: 170 },
+  { id: 'wms', en: 'WMS: warehouse management system', es: 'WMS: sistema de gestión de almacenes', x: 645, y: 225, w: 170 },
+  { id: 'b2b', en: 'B2B: ebXML', es: 'B2B: ebXML', x: 335, y: 295, w: 130 },
+  { id: 'plm', en: 'PLM: product lifecycle management', es: 'PLM: gestión del ciclo de vida del producto', x: 525, y: 295, w: 170 },
+  { id: 'cli', en: 'Clients', es: 'Clientes', x: 430, y: 25, w: 110, kind: 'human' },
+  { id: 'emp', en: 'Employees', es: 'Empleados', x: 60, y: 140, w: 110, kind: 'human' },
+  { id: 'man', en: 'Management', es: 'Dirección', x: 60, y: 225, w: 110, kind: 'human' },
+  { id: 'pro', en: 'Providers', es: 'Proveedores', x: 800, y: 140, w: 110, kind: 'human' },
+  { id: 'wh', en: 'Warehouse', es: 'Almacén', x: 800, y: 225, w: 110, kind: 'data' },
+  { id: 'oc', en: 'Other companies', es: 'Otras empresas', x: 290, y: 365, w: 110, kind: 'human' },
+  { id: 'pr', en: 'Products', es: 'Productos', x: 570, y: 365, w: 110, kind: 'data' },
+]" :links="[
+  { from: 'cli', to: 'crm', arrow: false },
+  { from: 'emp', to: 'ecm', arrow: false },
+  { from: 'man', to: 'bpm', arrow: false },
+  { from: 'pro', to: 'scm', arrow: false },
+  { from: 'wh', to: 'wms', arrow: false },
+  { from: 'oc', to: 'b2b', arrow: false },
+  { from: 'pr', to: 'plm', arrow: false },
+  { from: 'erp', to: 'crm', both: true },
+  { from: 'erp', to: 'ecm', both: true },
+  { from: 'erp', to: 'scm', both: true },
+  { from: 'erp', to: 'bpm', both: true },
+  { from: 'erp', to: 'wms', both: true },
+  { from: 'erp', to: 'b2b', both: true },
+  { from: 'erp', to: 'plm', both: true },
+]" :groups="[
+  { id: 'co', en: 'Company', es: 'Empresa', nodes: ['crm', 'ecm', 'scm', 'erp', 'bpm', 'wms', 'b2b', 'plm'] },
+]" />
+</div>
 
 ---
 
@@ -728,9 +896,10 @@ Taxonomía de software empresarial
 
 # SCM - Supply Chain Management
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 47%">
+<En>
 
 - Advantages
   - Forecast future demands
@@ -738,12 +907,8 @@ Taxonomía de software empresarial
   - Improve business relationships
   - Feedback and state of each element in supply chain
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 45%">
 
 - Ventajas
   - Previsión de demanda
@@ -751,21 +916,75 @@ Taxonomía de software empresarial
   - Mejorar relaciones de negocios
   - Realimentación y estado de cada elemento de la cadena de suministro
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - Planning
+    - Lack of knowledge
+  - Inaccurate forecasts of demand
+  - Lack of collaboration
+
+</En>
+<Es>
+
+- Retos
+  - Planificación
+    - Falta de conocimiento
+  - Previsiones de demanda poco precisas
+  - Falta de colaboración
 
 </Es>
 
-<En><img src="/images/scm-supply-chain-management-2-en.png" class="absolute mix-blend-multiply" style="left: 49.8%; top: 22.2%; width: 44.2%" /></En>
-<Es><img src="/images/scm-supply-chain-management-2-es.png" class="absolute mix-blend-multiply" style="left: 48.7%; top: 23.0%; width: 42.6%" /></Es>
+</div>
+</div>
+
+
 
 ---
 
 # <T en="Enterprise information systems" es="Sistemas información empresarial" />
 
-<En><img src="/images/enterprise-information-systems-en.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></En>
-<Es><img src="/images/enterprise-information-systems-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></Es>
-<En><img src="/images/enterprise-information-systems-6-en.png" class="absolute mix-blend-multiply" style="left: 15.8%; top: 32.7%; width: 71.0%" /></En>
-<Es><img src="/images/enterprise-information-systems-6-es.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" /></Es>
+<div class="absolute left-12 right-12 bottom-6">
+<DragDiagram :width="860" :height="402" :box-width="150" :legend="false" :nodes="[
+  { id: 'crm', en: 'CRM: customer relationship management', es: 'CRM: gestión de relaciones con clientes', x: 430, y: 95, w: 200 },
+  { id: 'ecm', en: 'ECM: enterprise content management', es: 'ECM: gestión de contenidos empresariales', x: 215, y: 140, w: 170 },
+  { id: 'scm', en: 'SCM: supply chain management', es: 'SCM: gestión de la cadena de suministro', x: 645, y: 140, w: 170 },
+  { id: 'erp', en: 'ERP: enterprise resource planning', es: 'ERP: planificación de recursos empresariales', x: 430, y: 180, w: 200, kind: 'tool' },
+  { id: 'bpm', en: 'BPM: business process management', es: 'BPM: gestión de procesos de negocio', x: 215, y: 225, w: 170 },
+  { id: 'wms', en: 'WMS: warehouse management system', es: 'WMS: sistema de gestión de almacenes', x: 645, y: 225, w: 170, focus: true },
+  { id: 'b2b', en: 'B2B: ebXML', es: 'B2B: ebXML', x: 335, y: 295, w: 130 },
+  { id: 'plm', en: 'PLM: product lifecycle management', es: 'PLM: gestión del ciclo de vida del producto', x: 525, y: 295, w: 170 },
+  { id: 'cli', en: 'Clients', es: 'Clientes', x: 430, y: 25, w: 110, kind: 'human' },
+  { id: 'emp', en: 'Employees', es: 'Empleados', x: 60, y: 140, w: 110, kind: 'human' },
+  { id: 'man', en: 'Management', es: 'Dirección', x: 60, y: 225, w: 110, kind: 'human' },
+  { id: 'pro', en: 'Providers', es: 'Proveedores', x: 800, y: 140, w: 110, kind: 'human' },
+  { id: 'wh', en: 'Warehouse', es: 'Almacén', x: 800, y: 225, w: 110, kind: 'data' },
+  { id: 'oc', en: 'Other companies', es: 'Otras empresas', x: 290, y: 365, w: 110, kind: 'human' },
+  { id: 'pr', en: 'Products', es: 'Productos', x: 570, y: 365, w: 110, kind: 'data' },
+]" :links="[
+  { from: 'cli', to: 'crm', arrow: false },
+  { from: 'emp', to: 'ecm', arrow: false },
+  { from: 'man', to: 'bpm', arrow: false },
+  { from: 'pro', to: 'scm', arrow: false },
+  { from: 'wh', to: 'wms', arrow: false },
+  { from: 'oc', to: 'b2b', arrow: false },
+  { from: 'pr', to: 'plm', arrow: false },
+  { from: 'erp', to: 'crm', both: true },
+  { from: 'erp', to: 'ecm', both: true },
+  { from: 'erp', to: 'scm', both: true },
+  { from: 'erp', to: 'bpm', both: true },
+  { from: 'erp', to: 'wms', both: true },
+  { from: 'erp', to: 'b2b', both: true },
+  { from: 'erp', to: 'plm', both: true },
+]" :groups="[
+  { id: 'co', en: 'Company', es: 'Empresa', nodes: ['crm', 'ecm', 'scm', 'erp', 'bpm', 'wms', 'b2b', 'plm'] },
+]" />
+</div>
 
 ---
 
@@ -802,10 +1021,42 @@ Taxonomía de software empresarial
 
 # <T en="Emterprise information systems" es="Sistemas información empresarial" />
 
-<En><img src="/images/enterprise-information-systems-en.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></En>
-<Es><img src="/images/enterprise-information-systems-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></Es>
-<En><img src="/images/enterprise-information-systems-intro-en.png" class="absolute mix-blend-multiply" style="left: 15.8%; top: 32.7%; width: 71.0%" /></En>
-<Es><img src="/images/enterprise-information-systems-intro-es.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" /></Es>
+<div class="absolute left-12 right-12 bottom-6">
+<DragDiagram :width="860" :height="402" :box-width="150" :legend="false" :nodes="[
+  { id: 'crm', en: 'CRM: customer relationship management', es: 'CRM: gestión de relaciones con clientes', x: 430, y: 95, w: 200 },
+  { id: 'ecm', en: 'ECM: enterprise content management', es: 'ECM: gestión de contenidos empresariales', x: 215, y: 140, w: 170, focus: true },
+  { id: 'scm', en: 'SCM: supply chain management', es: 'SCM: gestión de la cadena de suministro', x: 645, y: 140, w: 170 },
+  { id: 'erp', en: 'ERP: enterprise resource planning', es: 'ERP: planificación de recursos empresariales', x: 430, y: 180, w: 200, kind: 'tool' },
+  { id: 'bpm', en: 'BPM: business process management', es: 'BPM: gestión de procesos de negocio', x: 215, y: 225, w: 170 },
+  { id: 'wms', en: 'WMS: warehouse management system', es: 'WMS: sistema de gestión de almacenes', x: 645, y: 225, w: 170 },
+  { id: 'b2b', en: 'B2B: ebXML', es: 'B2B: ebXML', x: 335, y: 295, w: 130 },
+  { id: 'plm', en: 'PLM: product lifecycle management', es: 'PLM: gestión del ciclo de vida del producto', x: 525, y: 295, w: 170 },
+  { id: 'cli', en: 'Clients', es: 'Clientes', x: 430, y: 25, w: 110, kind: 'human' },
+  { id: 'emp', en: 'Employees', es: 'Empleados', x: 60, y: 140, w: 110, kind: 'human' },
+  { id: 'man', en: 'Management', es: 'Dirección', x: 60, y: 225, w: 110, kind: 'human' },
+  { id: 'pro', en: 'Providers', es: 'Proveedores', x: 800, y: 140, w: 110, kind: 'human' },
+  { id: 'wh', en: 'Warehouse', es: 'Almacén', x: 800, y: 225, w: 110, kind: 'data' },
+  { id: 'oc', en: 'Other companies', es: 'Otras empresas', x: 290, y: 365, w: 110, kind: 'human' },
+  { id: 'pr', en: 'Products', es: 'Productos', x: 570, y: 365, w: 110, kind: 'data' },
+]" :links="[
+  { from: 'cli', to: 'crm', arrow: false },
+  { from: 'emp', to: 'ecm', arrow: false },
+  { from: 'man', to: 'bpm', arrow: false },
+  { from: 'pro', to: 'scm', arrow: false },
+  { from: 'wh', to: 'wms', arrow: false },
+  { from: 'oc', to: 'b2b', arrow: false },
+  { from: 'pr', to: 'plm', arrow: false },
+  { from: 'erp', to: 'crm', both: true },
+  { from: 'erp', to: 'ecm', both: true },
+  { from: 'erp', to: 'scm', both: true },
+  { from: 'erp', to: 'bpm', both: true },
+  { from: 'erp', to: 'wms', both: true },
+  { from: 'erp', to: 'b2b', both: true },
+  { from: 'erp', to: 'plm', both: true },
+]" :groups="[
+  { id: 'co', en: 'Company', es: 'Empresa', nodes: ['crm', 'ecm', 'scm', 'erp', 'bpm', 'wms', 'b2b', 'plm'] },
+]" />
+</div>
 
 ---
 
@@ -928,10 +1179,42 @@ Taxonomía de software empresarial
 
 # <T en="Enterprise information systems" es="Sistemas información empresarial" />
 
-<En><img src="/images/enterprise-information-systems-en.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></En>
-<Es><img src="/images/enterprise-information-systems-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></Es>
-<En><img src="/images/enterprise-information-systems-7-en.png" class="absolute mix-blend-multiply" style="left: 15.8%; top: 32.7%; width: 71.0%" /></En>
-<Es><img src="/images/enterprise-information-systems-7-es.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" /></Es>
+<div class="absolute left-12 right-12 bottom-6">
+<DragDiagram :width="860" :height="402" :box-width="150" :legend="false" :nodes="[
+  { id: 'crm', en: 'CRM: customer relationship management', es: 'CRM: gestión de relaciones con clientes', x: 430, y: 95, w: 200 },
+  { id: 'ecm', en: 'ECM: enterprise content management', es: 'ECM: gestión de contenidos empresariales', x: 215, y: 140, w: 170 },
+  { id: 'scm', en: 'SCM: supply chain management', es: 'SCM: gestión de la cadena de suministro', x: 645, y: 140, w: 170 },
+  { id: 'erp', en: 'ERP: enterprise resource planning', es: 'ERP: planificación de recursos empresariales', x: 430, y: 180, w: 200, kind: 'tool' },
+  { id: 'bpm', en: 'BPM: business process management', es: 'BPM: gestión de procesos de negocio', x: 215, y: 225, w: 170, focus: true },
+  { id: 'wms', en: 'WMS: warehouse management system', es: 'WMS: sistema de gestión de almacenes', x: 645, y: 225, w: 170 },
+  { id: 'b2b', en: 'B2B: ebXML', es: 'B2B: ebXML', x: 335, y: 295, w: 130 },
+  { id: 'plm', en: 'PLM: product lifecycle management', es: 'PLM: gestión del ciclo de vida del producto', x: 525, y: 295, w: 170 },
+  { id: 'cli', en: 'Clients', es: 'Clientes', x: 430, y: 25, w: 110, kind: 'human' },
+  { id: 'emp', en: 'Employees', es: 'Empleados', x: 60, y: 140, w: 110, kind: 'human' },
+  { id: 'man', en: 'Management', es: 'Dirección', x: 60, y: 225, w: 110, kind: 'human' },
+  { id: 'pro', en: 'Providers', es: 'Proveedores', x: 800, y: 140, w: 110, kind: 'human' },
+  { id: 'wh', en: 'Warehouse', es: 'Almacén', x: 800, y: 225, w: 110, kind: 'data' },
+  { id: 'oc', en: 'Other companies', es: 'Otras empresas', x: 290, y: 365, w: 110, kind: 'human' },
+  { id: 'pr', en: 'Products', es: 'Productos', x: 570, y: 365, w: 110, kind: 'data' },
+]" :links="[
+  { from: 'cli', to: 'crm', arrow: false },
+  { from: 'emp', to: 'ecm', arrow: false },
+  { from: 'man', to: 'bpm', arrow: false },
+  { from: 'pro', to: 'scm', arrow: false },
+  { from: 'wh', to: 'wms', arrow: false },
+  { from: 'oc', to: 'b2b', arrow: false },
+  { from: 'pr', to: 'plm', arrow: false },
+  { from: 'erp', to: 'crm', both: true },
+  { from: 'erp', to: 'ecm', both: true },
+  { from: 'erp', to: 'scm', both: true },
+  { from: 'erp', to: 'bpm', both: true },
+  { from: 'erp', to: 'wms', both: true },
+  { from: 'erp', to: 'b2b', both: true },
+  { from: 'erp', to: 'plm', both: true },
+]" :groups="[
+  { id: 'co', en: 'Company', es: 'Empresa', nodes: ['crm', 'ecm', 'scm', 'erp', 'bpm', 'wms', 'b2b', 'plm'] },
+]" />
+</div>
 
 ---
 
@@ -1092,10 +1375,42 @@ Taxonomía de software empresarial
 
 # <T en="Enterprise information systems" es="Sistemas información empresarial" />
 
-<En><img src="/images/enterprise-information-systems-en.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></En>
-<Es><img src="/images/enterprise-information-systems-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></Es>
-<En><img src="/images/enterprise-information-systems-8-en.png" class="absolute mix-blend-multiply" style="left: 15.8%; top: 32.7%; width: 71.0%" /></En>
-<Es><img src="/images/enterprise-information-systems-8-es.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" /></Es>
+<div class="absolute left-12 right-12 bottom-6">
+<DragDiagram :width="860" :height="402" :box-width="150" :legend="false" :nodes="[
+  { id: 'crm', en: 'CRM: customer relationship management', es: 'CRM: gestión de relaciones con clientes', x: 430, y: 95, w: 200 },
+  { id: 'ecm', en: 'ECM: enterprise content management', es: 'ECM: gestión de contenidos empresariales', x: 215, y: 140, w: 170 },
+  { id: 'scm', en: 'SCM: supply chain management', es: 'SCM: gestión de la cadena de suministro', x: 645, y: 140, w: 170 },
+  { id: 'erp', en: 'ERP: enterprise resource planning', es: 'ERP: planificación de recursos empresariales', x: 430, y: 180, w: 200, kind: 'tool' },
+  { id: 'bpm', en: 'BPM: business process management', es: 'BPM: gestión de procesos de negocio', x: 215, y: 225, w: 170 },
+  { id: 'wms', en: 'WMS: warehouse management system', es: 'WMS: sistema de gestión de almacenes', x: 645, y: 225, w: 170 },
+  { id: 'b2b', en: 'B2B: ebXML', es: 'B2B: ebXML', x: 335, y: 295, w: 130 },
+  { id: 'plm', en: 'PLM: product lifecycle management', es: 'PLM: gestión del ciclo de vida del producto', x: 525, y: 295, w: 170, focus: true },
+  { id: 'cli', en: 'Clients', es: 'Clientes', x: 430, y: 25, w: 110, kind: 'human' },
+  { id: 'emp', en: 'Employees', es: 'Empleados', x: 60, y: 140, w: 110, kind: 'human' },
+  { id: 'man', en: 'Management', es: 'Dirección', x: 60, y: 225, w: 110, kind: 'human' },
+  { id: 'pro', en: 'Providers', es: 'Proveedores', x: 800, y: 140, w: 110, kind: 'human' },
+  { id: 'wh', en: 'Warehouse', es: 'Almacén', x: 800, y: 225, w: 110, kind: 'data' },
+  { id: 'oc', en: 'Other companies', es: 'Otras empresas', x: 290, y: 365, w: 110, kind: 'human' },
+  { id: 'pr', en: 'Products', es: 'Productos', x: 570, y: 365, w: 110, kind: 'data' },
+]" :links="[
+  { from: 'cli', to: 'crm', arrow: false },
+  { from: 'emp', to: 'ecm', arrow: false },
+  { from: 'man', to: 'bpm', arrow: false },
+  { from: 'pro', to: 'scm', arrow: false },
+  { from: 'wh', to: 'wms', arrow: false },
+  { from: 'oc', to: 'b2b', arrow: false },
+  { from: 'pr', to: 'plm', arrow: false },
+  { from: 'erp', to: 'crm', both: true },
+  { from: 'erp', to: 'ecm', both: true },
+  { from: 'erp', to: 'scm', both: true },
+  { from: 'erp', to: 'bpm', both: true },
+  { from: 'erp', to: 'wms', both: true },
+  { from: 'erp', to: 'b2b', both: true },
+  { from: 'erp', to: 'plm', both: true },
+]" :groups="[
+  { id: 'co', en: 'Company', es: 'Empresa', nodes: ['crm', 'ecm', 'scm', 'erp', 'bpm', 'wms', 'b2b', 'plm'] },
+]" />
+</div>
 
 ---
 
@@ -1162,10 +1477,42 @@ Taxonomía de software empresarial
 
 # <T en="Enterprise Information Systems" es="Sistemas información empresarial" />
 
-<En><img src="/images/enterprise-information-systems-en.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></En>
-<Es><img src="/images/enterprise-information-systems-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" /></Es>
-<En><img src="/images/enterprise-information-systems-9-en.png" class="absolute mix-blend-multiply" style="left: 15.8%; top: 32.7%; width: 71.0%" /></En>
-<Es><img src="/images/enterprise-information-systems-9-es.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" /></Es>
+<div class="absolute left-12 right-12 bottom-6">
+<DragDiagram :width="860" :height="402" :box-width="150" :legend="false" :nodes="[
+  { id: 'crm', en: 'CRM: customer relationship management', es: 'CRM: gestión de relaciones con clientes', x: 430, y: 95, w: 200 },
+  { id: 'ecm', en: 'ECM: enterprise content management', es: 'ECM: gestión de contenidos empresariales', x: 215, y: 140, w: 170 },
+  { id: 'scm', en: 'SCM: supply chain management', es: 'SCM: gestión de la cadena de suministro', x: 645, y: 140, w: 170 },
+  { id: 'erp', en: 'ERP: enterprise resource planning', es: 'ERP: planificación de recursos empresariales', x: 430, y: 180, w: 200, kind: 'tool' },
+  { id: 'bpm', en: 'BPM: business process management', es: 'BPM: gestión de procesos de negocio', x: 215, y: 225, w: 170 },
+  { id: 'wms', en: 'WMS: warehouse management system', es: 'WMS: sistema de gestión de almacenes', x: 645, y: 225, w: 170 },
+  { id: 'b2b', en: 'B2B: ebXML', es: 'B2B: ebXML', x: 335, y: 295, w: 130, focus: true },
+  { id: 'plm', en: 'PLM: product lifecycle management', es: 'PLM: gestión del ciclo de vida del producto', x: 525, y: 295, w: 170 },
+  { id: 'cli', en: 'Clients', es: 'Clientes', x: 430, y: 25, w: 110, kind: 'human' },
+  { id: 'emp', en: 'Employees', es: 'Empleados', x: 60, y: 140, w: 110, kind: 'human' },
+  { id: 'man', en: 'Management', es: 'Dirección', x: 60, y: 225, w: 110, kind: 'human' },
+  { id: 'pro', en: 'Providers', es: 'Proveedores', x: 800, y: 140, w: 110, kind: 'human' },
+  { id: 'wh', en: 'Warehouse', es: 'Almacén', x: 800, y: 225, w: 110, kind: 'data' },
+  { id: 'oc', en: 'Other companies', es: 'Otras empresas', x: 290, y: 365, w: 110, kind: 'human' },
+  { id: 'pr', en: 'Products', es: 'Productos', x: 570, y: 365, w: 110, kind: 'data' },
+]" :links="[
+  { from: 'cli', to: 'crm', arrow: false },
+  { from: 'emp', to: 'ecm', arrow: false },
+  { from: 'man', to: 'bpm', arrow: false },
+  { from: 'pro', to: 'scm', arrow: false },
+  { from: 'wh', to: 'wms', arrow: false },
+  { from: 'oc', to: 'b2b', arrow: false },
+  { from: 'pr', to: 'plm', arrow: false },
+  { from: 'erp', to: 'crm', both: true },
+  { from: 'erp', to: 'ecm', both: true },
+  { from: 'erp', to: 'scm', both: true },
+  { from: 'erp', to: 'bpm', both: true },
+  { from: 'erp', to: 'wms', both: true },
+  { from: 'erp', to: 'b2b', both: true },
+  { from: 'erp', to: 'plm', both: true },
+]" :groups="[
+  { id: 'co', en: 'Company', es: 'Empresa', nodes: ['crm', 'ecm', 'scm', 'erp', 'bpm', 'wms', 'b2b', 'plm'] },
+]" />
+</div>
 
 ---
 
@@ -1198,10 +1545,44 @@ Taxonomía de software empresarial
 
 ---
 
-# <T en="Enterprise Application Integration" es="Sistemas información empresarial" />
+# <T en="Enterprise Application Integration" es="Integración de aplicaciones empresariales" />
 
-<img src="/images/enterprise-information-systems-es.png" class="absolute mix-blend-multiply" style="left: 40.1%; top: 20.1%; width: 22.0%" />
-<img src="/images/enterprise-application-integration.png" class="absolute mix-blend-multiply" style="left: 16.0%; top: 32.7%; width: 70.8%" />
+<div class="absolute left-12 right-12 bottom-6">
+<DragDiagram :width="860" :height="402" :box-width="150" :legend="false" :nodes="[
+  { id: 'crm', en: 'CRM: customer relationship management', es: 'CRM: gestión de relaciones con clientes', x: 430, y: 95, w: 200 },
+  { id: 'ecm', en: 'ECM: enterprise content management', es: 'ECM: gestión de contenidos empresariales', x: 215, y: 140, w: 170 },
+  { id: 'scm', en: 'SCM: supply chain management', es: 'SCM: gestión de la cadena de suministro', x: 645, y: 140, w: 170 },
+  { id: 'erp', en: 'ERP: enterprise resource planning', es: 'ERP: planificación de recursos empresariales', x: 430, y: 180, w: 200, kind: 'tool' },
+  { id: 'bpm', en: 'BPM: business process management', es: 'BPM: gestión de procesos de negocio', x: 215, y: 225, w: 170 },
+  { id: 'wms', en: 'WMS: warehouse management system', es: 'WMS: sistema de gestión de almacenes', x: 645, y: 225, w: 170 },
+  { id: 'b2b', en: 'B2B: ebXML', es: 'B2B: ebXML', x: 335, y: 295, w: 130 },
+  { id: 'plm', en: 'PLM: product lifecycle management', es: 'PLM: gestión del ciclo de vida del producto', x: 525, y: 295, w: 170 },
+  { id: 'cli', en: 'Clients', es: 'Clientes', x: 430, y: 25, w: 110, kind: 'human' },
+  { id: 'emp', en: 'Employees', es: 'Empleados', x: 60, y: 140, w: 110, kind: 'human' },
+  { id: 'man', en: 'Management', es: 'Dirección', x: 60, y: 225, w: 110, kind: 'human' },
+  { id: 'pro', en: 'Providers', es: 'Proveedores', x: 800, y: 140, w: 110, kind: 'human' },
+  { id: 'wh', en: 'Warehouse', es: 'Almacén', x: 800, y: 225, w: 110, kind: 'data' },
+  { id: 'oc', en: 'Other companies', es: 'Otras empresas', x: 290, y: 365, w: 110, kind: 'human' },
+  { id: 'pr', en: 'Products', es: 'Productos', x: 570, y: 365, w: 110, kind: 'data' },
+]" :links="[
+  { from: 'cli', to: 'crm', arrow: false },
+  { from: 'emp', to: 'ecm', arrow: false },
+  { from: 'man', to: 'bpm', arrow: false },
+  { from: 'pro', to: 'scm', arrow: false },
+  { from: 'wh', to: 'wms', arrow: false },
+  { from: 'oc', to: 'b2b', arrow: false },
+  { from: 'pr', to: 'plm', arrow: false },
+  { from: 'erp', to: 'crm', both: true, connector: true },
+  { from: 'erp', to: 'ecm', both: true, connector: true },
+  { from: 'erp', to: 'scm', both: true, connector: true },
+  { from: 'erp', to: 'bpm', both: true, connector: true },
+  { from: 'erp', to: 'wms', both: true, connector: true },
+  { from: 'erp', to: 'b2b', both: true, connector: true },
+  { from: 'erp', to: 'plm', both: true, connector: true },
+]" :groups="[
+  { id: 'co', en: 'Company: integrated with EAI', es: 'Empresa: integrada con EAI', nodes: ['crm', 'ecm', 'scm', 'erp', 'bpm', 'wms', 'b2b', 'plm'] },
+]" />
+</div>
 
 ---
 

@@ -144,10 +144,29 @@ layout: section
 
 </Es>
 
-<En><img src="/images/the-problem-of-shipping-software-en.jpg" class="absolute mix-blend-multiply" style="left: 56.2%; top: 51.0%; width: 30.9%" /></En>
-<Es><img src="/images/the-problem-of-shipping-software-es.jpg" class="absolute mix-blend-multiply" style="left: 56.2%; top: 51.0%; width: 30.9%" /></Es>
-<En><img src="/images/the-problem-of-shipping-software-2-en.jpg" class="absolute mix-blend-multiply" style="left: 17.0%; top: 54.1%; width: 37.5%" /></En>
-<Es><img src="/images/the-problem-of-shipping-software-2-es.jpg" class="absolute mix-blend-multiply" style="left: 17.0%; top: 54.1%; width: 37.5%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[760px]">
+<DragDiagram :width="760" :height="175" :box-width="110" :nodes="[
+  { id: 'dapp', en: 'Application', es: 'Aplicación', x: 180, y: 55, w: 120, kind: 'code' },
+  { id: 'dlib', en: 'Libraries', es: 'Librerías', x: 75, y: 140, w: 100 },
+  { id: 'dos', en: 'Developer OS', es: 'SO de desarrollo', x: 185, y: 140, w: 110 },
+  { id: 'ddb', en: 'Test DB', es: 'BD de pruebas', x: 300, y: 140, w: 110, kind: 'data' },
+  { id: 'papp', en: 'Application', es: 'Aplicación', x: 580, y: 55, w: 120, kind: 'code' },
+  { id: 'plib', en: 'Libraries', es: 'Librerías', x: 475, y: 140, w: 100 },
+  { id: 'pos', en: 'Production OS', es: 'SO de producción', x: 585, y: 140, w: 110 },
+  { id: 'pdb', en: 'Production DB', es: 'BD de producción', x: 700, y: 140, w: 110, kind: 'data' },
+]" :links="[
+  { from: 'dapp', to: 'dlib' },
+  { from: 'dapp', to: 'dos' },
+  { from: 'dapp', to: 'ddb' },
+  { from: 'papp', to: 'plib' },
+  { from: 'papp', to: 'pos' },
+  { from: 'papp', to: 'pdb' },
+  { from: 'dapp', to: 'papp', en: 'ship', es: 'enviar' },
+]" :groups="[
+  { id: 'dg', en: 'Developer environment', es: 'Entorno de desarrollo', nodes: ['dapp', 'dlib', 'dos', 'ddb'] },
+  { id: 'pg', en: 'Production environment', es: 'Entorno de producción', nodes: ['papp', 'plib', 'pos', 'pdb'] },
+]" />
+</div>
 
 ---
 
@@ -222,7 +241,18 @@ layout: section
 
 </Es>
 
-<img src="/images/deployment-view.png" class="absolute mix-blend-multiply" style="left: 45.9%; top: 60.5%; width: 36.6%" />
+<div class="absolute right-12 bottom-6 w-[500px]">
+<DragDiagram :width="500" :height="185" :box-width="160" :nodes="[
+  { id: 'a1', en: '«artifact» Angular 1', es: '«artefacto» Angular 1', x: 110, y: 60, w: 160, kind: 'code' },
+  { id: 'a2', en: '«artifact» Artifact 2', es: '«artefacto» Artefacto 2', x: 110, y: 150, w: 160, kind: 'code' },
+  { id: 'a3', en: '«artifact» Artifact 3', es: '«artefacto» Artefacto 3', x: 370, y: 150, w: 160, kind: 'code' },
+]" :links="[
+  { from: 'a2', to: 'a3', en: 'TCP/IP', es: 'TCP/IP', dashed: true },
+]" :groups="[
+  { id: 'n1', en: '«device» Node one', es: '«dispositivo» Nodo uno', nodes: ['a1', 'a2'] },
+  { id: 'n2', en: '«execution environment» Node two', es: '«entorno de ejecución» Nodo dos', nodes: ['a3'] },
+]" />
+</div>
 
 ---
 
@@ -247,7 +277,7 @@ layout: section
 
 ---
 
-# <T en="On premises computing" es="Computación *on premises*" />
+# <T en="On premises computing" es="Computación on premises" />
 
 <En>
 
@@ -262,8 +292,57 @@ layout: section
 
 </Es>
 
-<En><img src="/images/on-premises-computing-en.jpg" class="absolute mix-blend-multiply" style="left: 6.3%; top: 31.4%; width: 86.4%" /></En>
-<Es><img src="/images/on-premises-computing-es.jpg" class="absolute mix-blend-multiply" style="left: 5.7%; top: 26.8%; width: 93.2%" /></Es>
+<div class="grid grid-cols-2 gap-8">
+<div>
+
+<En>
+
+- Advantages
+  - More control of the hardware environment
+    - Upgrades, customization
+  - Security
+    - When it is well configured
+
+</En>
+<Es>
+
+- Ventajas
+  - Más control del entorno hardware
+    - Actualizaciones, personalización
+  - Seguridad
+    - Cuando está bien configurado
+
+</Es>
+
+</div>
+<div>
+
+<En>
+
+- Challenges
+  - It requires hardware investment
+    - Which hardware is necessary? Return of investment?
+  - Maintenance costs
+    - Also costs of licenses, space, ...
+  - System administration skills are necessary
+  - Reliability usually requires on-call people
+
+</En>
+<Es>
+
+- Retos
+  - Requiere inversión en hardware
+    - ¿Qué hardware es necesario? ¿Retorno de la inversión?
+  - Costes de mantenimiento
+    - También costes de licencias, espacio, ...
+  - Son necesarios conocimientos de administración de sistemas
+  - La fiabilidad suele requerir personal de guardia
+
+</Es>
+
+</div>
+</div>
+
 
 ---
 
@@ -282,16 +361,127 @@ layout: section
 
 </Es>
 
-<En><img src="/images/cloud-computing-en.jpg" class="absolute mix-blend-multiply" style="left: 4.0%; top: 34.0%; width: 84.7%" /></En>
-<Es><img src="/images/cloud-computing-es.jpg" class="absolute mix-blend-multiply" style="left: 5.5%; top: 34.9%; width: 89.5%" /></Es>
+<div class="grid grid-cols-2 gap-8">
+<div>
+
+<En>
+
+- Advantages
+  - No initial investment
+  - Less expensive
+  - Affordable access to expensive hardware
+  - No need for system administration skills
+
+</En>
+<Es>
+
+- Ventajas
+  - Sin inversión inicial
+  - Menos caro
+  - Acceso asequible a hardware caro
+  - No son necesarios conocimientos de administración de sistemas
+
+</Es>
+
+</div>
+<div>
+
+<En>
+
+- Challenges
+  - Security
+  - Dependency on cloud providers
+  - Variable costs (possible surprises)
+  - It requires configuration skills
+
+</En>
+<Es>
+
+- Retos
+  - Seguridad
+  - Dependencia de los proveedores de la nube
+  - Costes variables (posibles sorpresas)
+  - Requiere conocimientos de configuración
+
+</Es>
+
+</div>
+</div>
+
 
 ---
 
 # <T en="Pets vs cattle metaphor" es="Metáfora mascota (pet) vs ganado (cattle)" />
 
-<En><img src="/images/pets-vs-cattle-metaphor-en.png" class="absolute mix-blend-multiply" style="left: 3.3%; top: 19.9%; width: 94.7%" /></En>
-<En><img src="/images/pets-vs-cattle-metaphor-2-en.jpg" class="absolute mix-blend-multiply" style="left: 5.2%; top: 38.1%; width: 82.6%" /></En>
-<Es><img src="/images/pets-vs-cattle-metaphor-es.jpg" class="absolute mix-blend-multiply" style="left: 2.6%; top: 19.1%; width: 95.6%" /></Es>
+<En>
+
+- Old way: servers are pets
+  - Each server has a name, for example "Bob", the mail server
+  - When Bob fails, everybody works to repair him
+- New way: servers are cattle
+  - Servers have numbers, for example www001 to www100
+  - When a server fails, you replace it
+
+</En>
+<Es>
+
+- Forma antigua: los servidores son mascotas
+  - Cada servidor tiene un nombre, por ejemplo "Bob", el servidor de correo
+  - Cuando Bob falla, todos trabajan para repararlo
+- Forma nueva: los servidores son ganado
+  - Los servidores tienen números, por ejemplo www001 a www100
+  - Cuando un servidor falla, se sustituye
+
+</Es>
+
+<div class="grid grid-cols-2 gap-8">
+<div>
+
+<En>
+
+- *Pet* servers
+  - Unique and indispensable
+  - GUI driven, hand crafted
+  - Reserved, scale-up
+
+</En>
+<Es>
+
+- Servidores mascota (*pet*)
+  - Únicos e indispensables
+  - Gestionados con interfaz gráfica, artesanales
+  - Reservados, escalado vertical
+
+</Es>
+
+</div>
+<div>
+
+<En>
+
+- *Cattle* servers
+  - Disposable, one of the herd
+  - API driven, automated
+  - On demand, scale-out
+
+</En>
+<Es>
+
+- Servidores ganado (*cattle*)
+  - Desechables, uno del rebaño
+  - Gestionados con API, automatizados
+  - Bajo demanda, escalado horizontal
+
+</Es>
+
+</div>
+</div>
+
+<div class="absolute right-14 top-10 text-xs opacity-70">
+
+[cloudscaling.com/blog/cloud-computing/the-history-of-pets-vs-cattle/](http://cloudscaling.com/blog/cloud-computing/the-history-of-pets-vs-cattle/)
+
+</div>
 
 ---
 
@@ -312,8 +502,51 @@ layout: section
 
 </Es>
 
-<En><img src="/images/edge-computing-en.jpg" class="absolute mix-blend-multiply" style="left: 8.0%; top: 39.9%; width: 75.5%" /></En>
-<Es><img src="/images/edge-computing-es.jpg" class="absolute mix-blend-multiply" style="left: 5.5%; top: 45.2%; width: 87.5%" /></Es>
+<div class="grid grid-cols-2 gap-8">
+<div>
+
+<En>
+
+- Advantages
+  - Faster response (real time)
+  - Micro data storage
+  - On-premises visualization
+  - Independence (no network)
+
+</En>
+<Es>
+
+- Ventajas
+  - Respuesta más rápida (tiempo real)
+  - Microalmacenamiento de datos
+  - Visualización local
+  - Independencia (sin red)
+
+</Es>
+
+</div>
+<div>
+
+<En>
+
+- Challenges
+  - Less computing power
+  - No access to the necessary data
+  - Development of embedded systems
+
+</En>
+<Es>
+
+- Retos
+  - Menos potencia de cálculo
+  - Sin acceso a los datos necesarios
+  - Desarrollo de sistemas empotrados
+
+</Es>
+
+</div>
+</div>
+
 
 ---
 
@@ -321,7 +554,7 @@ layout: section
 
 <En>
 
-- Computating at intermediate nodes
+- Computing at intermediate nodes
   - Local Area Network
 
 </En>
@@ -332,8 +565,52 @@ layout: section
 
 </Es>
 
-<En><img src="/images/fog-computing-en.png" class="absolute mix-blend-multiply" style="left: 14.2%; top: 34.1%; width: 70.1%" /></En>
-<Es><img src="/images/fog-computing-es.png" class="absolute mix-blend-multiply" style="left: 14.9%; top: 34.1%; width: 69.6%" /></Es>
+<div class="absolute left-14 bottom-6 w-[480px]">
+<DragDiagram :width="480" :height="280" :box-width="120" :nodes="[
+  { id: 'ba', en: 'Business analytics and intelligence', es: 'Analítica e inteligencia de negocio', x: 240, y: 55, w: 230, kind: 'server' },
+  { id: 'f1', en: 'Fog node', es: 'Nodo fog', x: 130, y: 155, w: 120, kind: 'server' },
+  { id: 'f2', en: 'Fog node', es: 'Nodo fog', x: 350, y: 155, w: 120, kind: 'server' },
+  { id: 'a0', en: 'Application', es: 'Aplicación', x: 60, y: 255, w: 100, kind: 'device' },
+  { id: 'a1', en: 'Application', es: 'Aplicación', x: 180, y: 255, w: 100, kind: 'device' },
+  { id: 'a2', en: 'Application', es: 'Aplicación', x: 300, y: 255, w: 100, kind: 'device' },
+  { id: 'a3', en: 'Application', es: 'Aplicación', x: 420, y: 255, w: 100, kind: 'device' },
+]" :links="[
+  { from: 'f1', to: 'ba' },
+  { from: 'f2', to: 'ba' },
+  { from: 'a0', to: 'f1' },
+  { from: 'a1', to: 'f1' },
+  { from: 'a2', to: 'f2' },
+  { from: 'a3', to: 'f2' },
+]" :groups="[
+  { id: 'cl', en: 'Cloud layer: slower', es: 'Capa cloud: más lenta', nodes: ['ba'] },
+  { id: 'fl', en: 'Fog layer', es: 'Capa fog', nodes: ['f1', 'f2'] },
+  { id: 'el', en: 'Edge layer: faster', es: 'Capa edge: más rápida', nodes: ['a0', 'a1', 'a2', 'a3'] },
+]" />
+</div>
+<div class="absolute right-14 top-36 w-[340px]">
+
+<En>
+
+- Advantages
+  - Local network
+  - Control of the response
+- Challenges
+  - Complexity
+  - Security
+
+</En>
+<Es>
+
+- Ventajas
+  - Red local
+  - Control de la respuesta
+- Retos
+  - Complejidad
+  - Seguridad
+
+</Es>
+
+</div>
 
 ---
 
@@ -391,8 +668,48 @@ layout: section
 
 <En><img src="/images/physical-hosts-en.jpg" class="absolute mix-blend-multiply" style="left: 51.3%; top: 15.0%; width: 37.0%" /></En>
 <Es><img src="/images/physical-hosts-es.jpg" class="absolute mix-blend-multiply" style="left: 51.2%; top: 15.0%; width: 40.6%" /></Es>
-<En><img src="/images/physical-hosts-2-en.png" class="absolute mix-blend-multiply" style="left: 18.1%; top: 64.2%; width: 53.6%" /></En>
-<Es><img src="/images/physical-hosts-2-es.png" class="absolute mix-blend-multiply" style="left: 17.7%; top: 72.8%; width: 51.1%" /></Es>
+<div class="absolute left-14 bottom-10 w-[440px]">
+
+<div class="grid grid-cols-2 gap-8">
+<div>
+
+<En>
+
+- Advantages
+  - Control
+  - Performance
+
+</En>
+<Es>
+
+- Ventajas
+  - Control
+  - Rendimiento
+
+</Es>
+
+</div>
+<div>
+
+<En>
+
+- Challenges
+  - Reliability
+  - Portability
+
+</En>
+<Es>
+
+- Retos
+  - Fiabilidad
+  - Portabilidad
+
+</Es>
+
+</div>
+</div>
+
+</div>
 
 ---
 
@@ -442,10 +759,73 @@ layout: section
 
 </Es>
 
-<En><img src="/images/virtual-machines-en.png" class="absolute mix-blend-multiply" style="left: 62.7%; top: 9.0%; width: 25.6%" /></En>
-<Es><img src="/images/virtual-machines-es.png" class="absolute mix-blend-multiply" style="left: 70.3%; top: 8.4%; width: 25.6%" /></Es>
-<En><img src="/images/virtual-machines-2-en.png" class="absolute mix-blend-multiply" style="left: 18.7%; top: 68.9%; width: 65.0%" /></En>
-<Es><img src="/images/virtual-machines-2-es.png" class="absolute mix-blend-multiply" style="left: 6.4%; top: 68.9%; width: 89.2%" /></Es>
+<div class="absolute right-12 top-8 w-[300px]">
+<DragDiagram :width="300" :height="275" :box-width="85" :legend="false" :nodes="[
+  { id: 'aA', en: 'App A', es: 'App A', x: 55, y: 50, w: 85, kind: 'code' },
+  { id: 'lA', en: 'Bins/libs', es: 'Bins/libs', x: 55, y: 100, w: 85 },
+  { id: 'oA', en: 'Guest OS', es: 'SO invitado', x: 55, y: 150, w: 85 },
+  { id: 'aB', en: 'App B', es: 'App B', x: 150, y: 50, w: 85, kind: 'code' },
+  { id: 'lB', en: 'Bins/libs', es: 'Bins/libs', x: 150, y: 100, w: 85 },
+  { id: 'oB', en: 'Guest OS', es: 'SO invitado', x: 150, y: 150, w: 85 },
+  { id: 'aC', en: 'App C', es: 'App C', x: 245, y: 50, w: 85, kind: 'code' },
+  { id: 'lC', en: 'Bins/libs', es: 'Bins/libs', x: 245, y: 100, w: 85 },
+  { id: 'oC', en: 'Guest OS', es: 'SO invitado', x: 245, y: 150, w: 85 },
+  { id: 'hv', en: 'Virtual hardware (hypervisor)', es: 'Hardware virtual (hipervisor)', x: 150, y: 205, w: 275 },
+  { id: 'inf', en: 'Infrastructure', es: 'Infraestructura', x: 150, y: 255, w: 275, kind: 'server' },
+]" :links="[]" :groups="[
+  { id: 'vm', en: 'VM', es: 'VM', nodes: ['aB', 'lB', 'oB'] },
+]" />
+</div>
+<div class="absolute left-14 bottom-8 w-[560px]">
+
+<div class="grid grid-cols-2 gap-8">
+<div>
+
+<En>
+
+- Advantages
+  - Portability
+  - Isolation
+  - Emulation of whole machines
+
+</En>
+<Es>
+
+- Ventajas
+  - Portabilidad
+  - Aislamiento
+  - Emulación de máquinas completas
+
+</Es>
+
+</div>
+<div>
+
+<En>
+
+- Challenges
+  - Resource consumption
+  - Startup times
+  - Less performance than bare metal
+  - They can take a lot of space
+    - Each VM requires its own guest OS
+
+</En>
+<Es>
+
+- Retos
+  - Consumo de recursos
+  - Tiempos de arranque
+  - Menos rendimiento que el hardware sin virtualizar
+  - Pueden ocupar mucho espacio
+    - Cada VM requiere su propio SO invitado
+
+</Es>
+
+</div>
+</div>
+
+</div>
 
 ---
 
@@ -487,25 +867,33 @@ layout: section
 
 <En>
 
-<div style="width: 68%">
-
 - Client-server architecture
-
-</div>
 
 </En>
 <Es>
 
-<div style="width: 68%">
-
 - Arquitectura cliente-servidor
-
-</div>
 
 </Es>
 
-<En><img src="/images/docker-high-level-architecture-en.jpg" class="absolute mix-blend-multiply" style="left: 14.8%; top: 30.8%; width: 72.3%" /></En>
-<Es><img src="/images/docker-high-level-architecture-es.jpg" class="absolute mix-blend-multiply" style="left: 14.9%; top: 30.8%; width: 72.1%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[720px]">
+<DragDiagram :width="720" :height="225" :box-width="130" :nodes="[
+  { id: 'cl', en: 'Docker client: build, pull, run', es: 'Cliente Docker: build, pull, run', x: 85, y: 125, w: 150, kind: 'device' },
+  { id: 'dm', en: 'Docker daemon (dockerd)', es: 'Demonio Docker (dockerd)', x: 345, y: 60, w: 180 },
+  { id: 'ct', en: 'Containers', es: 'Contenedores', x: 265, y: 190, w: 125 },
+  { id: 'im', en: 'Images', es: 'Imágenes', x: 430, y: 190, w: 110, kind: 'data' },
+  { id: 'rg', en: 'Docker registry (Docker Hub)', es: 'Registro Docker (Docker Hub)', x: 630, y: 125, w: 150, kind: 'data' },
+]" :links="[
+  { from: 'cl', to: 'dm', en: 'commands', es: 'órdenes' },
+  { from: 'dm', to: 'ct', en: 'runs', es: 'ejecuta' },
+  { from: 'dm', to: 'im', en: 'builds', es: 'construye' },
+  { from: 'im', to: 'ct', dashed: true },
+  { from: 'rg', to: 'im', en: 'pull', es: 'pull', curve: 18 },
+  { from: 'im', to: 'rg', en: 'push', es: 'push', curve: 18 },
+]" :groups="[
+  { id: 'host', en: 'Docker host (server)', es: 'Host Docker (servidor)', nodes: ['dm', 'ct', 'im'] },
+]" />
+</div>
 
 ---
 
@@ -534,8 +922,24 @@ layout: section
 
 </Es>
 
-<En><img src="/images/docker-images-en.jpg" class="absolute mix-blend-multiply" style="left: 58.3%; top: 62.9%; width: 37.6%" /></En>
-<Es><img src="/images/docker-images-es.jpg" class="absolute mix-blend-multiply" style="left: 54.5%; top: 70.6%; width: 31.9%" /></Es>
+<div class="absolute right-12 bottom-6 w-[560px]">
+<DragDiagram :width="560" :height="225" :box-width="101" :legend="false" :nodes="[
+  { id: 'cl', en: 'Docker client: build, pull, run', es: 'Cliente Docker: build, pull, run', x: 66, y: 125, w: 130, kind: 'device' },
+  { id: 'dm', en: 'Docker daemon (dockerd)', es: 'Demonio Docker (dockerd)', x: 268, y: 60, w: 140 },
+  { id: 'ct', en: 'Containers', es: 'Contenedores', x: 206, y: 190, w: 97 },
+  { id: 'im', en: 'Images', es: 'Imágenes', x: 334, y: 190, w: 85, kind: 'data' },
+  { id: 'rg', en: 'Docker registry (Docker Hub)', es: 'Registro Docker (Docker Hub)', x: 490, y: 125, w: 130, kind: 'data' },
+]" :links="[
+  { from: 'cl', to: 'dm', en: 'commands', es: 'órdenes' },
+  { from: 'dm', to: 'ct', en: 'runs', es: 'ejecuta' },
+  { from: 'dm', to: 'im', en: 'builds', es: 'construye' },
+  { from: 'im', to: 'ct', dashed: true },
+  { from: 'rg', to: 'im', en: 'pull', es: 'pull', curve: 18 },
+  { from: 'im', to: 'rg', en: 'push', es: 'push', curve: 18 },
+]" :groups="[
+  { id: 'host', en: 'Docker host (server)', es: 'Host Docker (servidor)', nodes: ['dm', 'ct', 'im'] },
+]" />
+</div>
 
 ---
 
@@ -562,8 +966,24 @@ layout: section
 
 </Es>
 
-<En><img src="/images/docker-containers-en.jpg" class="absolute mix-blend-multiply" style="left: 50.7%; top: 18.0%; width: 45.7%" /></En>
-<Es><img src="/images/docker-containers-es.jpg" class="absolute mix-blend-multiply" style="left: 54.1%; top: 70.3%; width: 32.2%" /></Es>
+<div class="absolute right-12 bottom-6 w-[560px]">
+<DragDiagram :width="560" :height="225" :box-width="101" :legend="false" :nodes="[
+  { id: 'cl', en: 'Docker client: build, pull, run', es: 'Cliente Docker: build, pull, run', x: 66, y: 125, w: 130, kind: 'device' },
+  { id: 'dm', en: 'Docker daemon (dockerd)', es: 'Demonio Docker (dockerd)', x: 268, y: 60, w: 140 },
+  { id: 'ct', en: 'Containers', es: 'Contenedores', x: 206, y: 190, w: 97 },
+  { id: 'im', en: 'Images', es: 'Imágenes', x: 334, y: 190, w: 85, kind: 'data' },
+  { id: 'rg', en: 'Docker registry (Docker Hub)', es: 'Registro Docker (Docker Hub)', x: 490, y: 125, w: 130, kind: 'data' },
+]" :links="[
+  { from: 'cl', to: 'dm', en: 'commands', es: 'órdenes' },
+  { from: 'dm', to: 'ct', en: 'runs', es: 'ejecuta' },
+  { from: 'dm', to: 'im', en: 'builds', es: 'construye' },
+  { from: 'im', to: 'ct', dashed: true },
+  { from: 'rg', to: 'im', en: 'pull', es: 'pull', curve: 18 },
+  { from: 'im', to: 'rg', en: 'push', es: 'push', curve: 18 },
+]" :groups="[
+  { id: 'host', en: 'Docker host (server)', es: 'Host Docker (servidor)', nodes: ['dm', 'ct', 'im'] },
+]" />
+</div>
 
 ---
 
@@ -580,12 +1000,28 @@ layout: section
 
 - Base de datos de imágenes de contenedores
 - Docker Hub es un registro público (utilizado por defecto)
-- Es possible utilizar registros privados
+- Es posible utilizar registros privados
 
 </Es>
 
-<En><img src="/images/docker-registry-en.jpg" class="absolute mix-blend-multiply" style="left: 55.6%; top: 57.6%; width: 38.7%" /></En>
-<Es><img src="/images/docker-containers-es.jpg" class="absolute mix-blend-multiply" style="left: 54.1%; top: 70.3%; width: 32.2%" /></Es>
+<div class="absolute right-12 bottom-6 w-[560px]">
+<DragDiagram :width="560" :height="225" :box-width="101" :legend="false" :nodes="[
+  { id: 'cl', en: 'Docker client: build, pull, run', es: 'Cliente Docker: build, pull, run', x: 66, y: 125, w: 130, kind: 'device' },
+  { id: 'dm', en: 'Docker daemon (dockerd)', es: 'Demonio Docker (dockerd)', x: 268, y: 60, w: 140 },
+  { id: 'ct', en: 'Containers', es: 'Contenedores', x: 206, y: 190, w: 97 },
+  { id: 'im', en: 'Images', es: 'Imágenes', x: 334, y: 190, w: 85, kind: 'data' },
+  { id: 'rg', en: 'Docker registry (Docker Hub)', es: 'Registro Docker (Docker Hub)', x: 490, y: 125, w: 130, kind: 'data' },
+]" :links="[
+  { from: 'cl', to: 'dm', en: 'commands', es: 'órdenes' },
+  { from: 'dm', to: 'ct', en: 'runs', es: 'ejecuta' },
+  { from: 'dm', to: 'im', en: 'builds', es: 'construye' },
+  { from: 'im', to: 'ct', dashed: true },
+  { from: 'rg', to: 'im', en: 'pull', es: 'pull', curve: 18 },
+  { from: 'im', to: 'rg', en: 'push', es: 'push', curve: 18 },
+]" :groups="[
+  { id: 'host', en: 'Docker host (server)', es: 'Host Docker (servidor)', nodes: ['dm', 'ct', 'im'] },
+]" />
+</div>
 
 ---
 
@@ -606,8 +1042,24 @@ layout: section
 
 </Es>
 
-<En><img src="/images/docker-client-en.jpg" class="absolute mix-blend-multiply" style="left: 40.8%; top: 45.6%; width: 51.3%" /></En>
-<Es><img src="/images/docker-client-es.jpg" class="absolute mix-blend-multiply" style="left: 34.6%; top: 51.9%; width: 50.7%" /></Es>
+<div class="absolute right-12 bottom-6 w-[560px]">
+<DragDiagram :width="560" :height="225" :box-width="101" :legend="false" :nodes="[
+  { id: 'cl', en: 'Docker client: build, pull, run', es: 'Cliente Docker: build, pull, run', x: 66, y: 125, w: 130, kind: 'device' },
+  { id: 'dm', en: 'Docker daemon (dockerd)', es: 'Demonio Docker (dockerd)', x: 268, y: 60, w: 140 },
+  { id: 'ct', en: 'Containers', es: 'Contenedores', x: 206, y: 190, w: 97 },
+  { id: 'im', en: 'Images', es: 'Imágenes', x: 334, y: 190, w: 85, kind: 'data' },
+  { id: 'rg', en: 'Docker registry (Docker Hub)', es: 'Registro Docker (Docker Hub)', x: 490, y: 125, w: 130, kind: 'data' },
+]" :links="[
+  { from: 'cl', to: 'dm', en: 'commands', es: 'órdenes' },
+  { from: 'dm', to: 'ct', en: 'runs', es: 'ejecuta' },
+  { from: 'dm', to: 'im', en: 'builds', es: 'construye' },
+  { from: 'im', to: 'ct', dashed: true },
+  { from: 'rg', to: 'im', en: 'pull', es: 'pull', curve: 18 },
+  { from: 'im', to: 'rg', en: 'push', es: 'push', curve: 18 },
+]" :groups="[
+  { id: 'host', en: 'Docker host (server)', es: 'Host Docker (servidor)', nodes: ['dm', 'ct', 'im'] },
+]" />
+</div>
 
 ---
 
@@ -626,8 +1078,24 @@ layout: section
 
 </Es>
 
-<En><img src="/images/docker-daemon-en.jpg" class="absolute mix-blend-multiply" style="left: 29.3%; top: 47.8%; width: 57.1%" /></En>
-<Es><img src="/images/docker-daemon-es.jpg" class="absolute mix-blend-multiply" style="left: 31.1%; top: 49.8%; width: 55.4%" /></Es>
+<div class="absolute right-12 bottom-6 w-[560px]">
+<DragDiagram :width="560" :height="225" :box-width="101" :legend="false" :nodes="[
+  { id: 'cl', en: 'Docker client: build, pull, run', es: 'Cliente Docker: build, pull, run', x: 66, y: 125, w: 130, kind: 'device' },
+  { id: 'dm', en: 'Docker daemon (dockerd)', es: 'Demonio Docker (dockerd)', x: 268, y: 60, w: 140 },
+  { id: 'ct', en: 'Containers', es: 'Contenedores', x: 206, y: 190, w: 97 },
+  { id: 'im', en: 'Images', es: 'Imágenes', x: 334, y: 190, w: 85, kind: 'data' },
+  { id: 'rg', en: 'Docker registry (Docker Hub)', es: 'Registro Docker (Docker Hub)', x: 490, y: 125, w: 130, kind: 'data' },
+]" :links="[
+  { from: 'cl', to: 'dm', en: 'commands', es: 'órdenes' },
+  { from: 'dm', to: 'ct', en: 'runs', es: 'ejecuta' },
+  { from: 'dm', to: 'im', en: 'builds', es: 'construye' },
+  { from: 'im', to: 'ct', dashed: true },
+  { from: 'rg', to: 'im', en: 'pull', es: 'pull', curve: 18 },
+  { from: 'im', to: 'rg', en: 'push', es: 'push', curve: 18 },
+]" :groups="[
+  { id: 'host', en: 'Docker host (server)', es: 'Host Docker (servidor)', nodes: ['dm', 'ct', 'im'] },
+]" />
+</div>
 
 ---
 
@@ -652,17 +1120,102 @@ layout: section
 
 # <T en="Virtual machines vs Containers" es="Máquinas virtuales vs Contenedores" />
 
-<En><img src="/images/virtual-machines-vs-containers-en.png" class="absolute mix-blend-multiply" style="left: 7.1%; top: 27.6%; width: 25.6%" /></En>
-<Es><img src="/images/virtual-machines-vs-containers-es.png" class="absolute mix-blend-multiply" style="left: 19.0%; top: 27.3%; width: 25.6%" /></Es>
-<En><img src="/images/virtual-machines-vs-containers-2-en.png" class="absolute mix-blend-multiply" style="left: 65.6%; top: 27.3%; width: 25.6%" /></En>
-<Es><img src="/images/virtual-machines-vs-containers-2-es.png" class="absolute mix-blend-multiply" style="left: 52.6%; top: 27.3%; width: 25.6%" /></Es>
+<div class="absolute left-20 bottom-6 w-[300px]">
+<DragDiagram :width="300" :height="275" :box-width="85" :legend="false" :nodes="[
+  { id: 'aA', en: 'App A', es: 'App A', x: 55, y: 50, w: 85, kind: 'code' },
+  { id: 'lA', en: 'Bins/libs', es: 'Bins/libs', x: 55, y: 100, w: 85 },
+  { id: 'oA', en: 'Guest OS', es: 'SO invitado', x: 55, y: 150, w: 85 },
+  { id: 'aB', en: 'App B', es: 'App B', x: 150, y: 50, w: 85, kind: 'code' },
+  { id: 'lB', en: 'Bins/libs', es: 'Bins/libs', x: 150, y: 100, w: 85 },
+  { id: 'oB', en: 'Guest OS', es: 'SO invitado', x: 150, y: 150, w: 85 },
+  { id: 'aC', en: 'App C', es: 'App C', x: 245, y: 50, w: 85, kind: 'code' },
+  { id: 'lC', en: 'Bins/libs', es: 'Bins/libs', x: 245, y: 100, w: 85 },
+  { id: 'oC', en: 'Guest OS', es: 'SO invitado', x: 245, y: 150, w: 85 },
+  { id: 'hv', en: 'Virtual hardware (hypervisor)', es: 'Hardware virtual (hipervisor)', x: 150, y: 205, w: 275 },
+  { id: 'inf', en: 'Infrastructure', es: 'Infraestructura', x: 150, y: 255, w: 275, kind: 'server' },
+]" :links="[]" :groups="[
+  { id: 'vm', en: 'VM', es: 'VM', nodes: ['aB', 'lB', 'oB'] },
+]" />
+</div>
+<div class="absolute right-20 bottom-6 w-[300px]">
+<DragDiagram :width="300" :height="275" :box-width="85" :legend="false" :nodes="[
+  { id: 'aA', en: 'App A', es: 'App A', x: 55, y: 50, w: 85, kind: 'code' },
+  { id: 'lA', en: 'Bins/libs', es: 'Bins/libs', x: 55, y: 100, w: 85 },
+  { id: 'aB', en: 'App B', es: 'App B', x: 150, y: 50, w: 85, kind: 'code' },
+  { id: 'lB', en: 'Bins/libs', es: 'Bins/libs', x: 150, y: 100, w: 85 },
+  { id: 'aC', en: 'App C', es: 'App C', x: 245, y: 50, w: 85, kind: 'code' },
+  { id: 'lC', en: 'Bins/libs', es: 'Bins/libs', x: 245, y: 100, w: 85 },
+  { id: 'dk', en: 'Docker', es: 'Docker', x: 150, y: 155, w: 275, kind: 'tool' },
+  { id: 'hos', en: 'Host OS', es: 'SO anfitrión', x: 150, y: 205, w: 275 },
+  { id: 'inf', en: 'Infrastructure', es: 'Infraestructura', x: 150, y: 255, w: 275, kind: 'server' },
+]" :links="[]" :groups="[
+  { id: 'ct', en: 'Container', es: 'Contenedor', nodes: ['aB', 'lB'] },
+]" />
+</div>
 
 ---
 
-# <T en="Containers consequences" es="Consecuencias dontenedores" />
+# <T en="Containers consequences" es="Consecuencias de los contenedores" />
 
-<En><img src="/images/containers-consequences-en.png" class="absolute mix-blend-multiply" style="left: 5.6%; top: 21.2%; width: 91.4%" /></En>
-<Es><img src="/images/containers-consequences-es.png" class="absolute mix-blend-multiply" style="left: 5.0%; top: 14.8%; width: 92.7%" /></Es>
+<div class="grid grid-cols-2 gap-8">
+<div>
+
+<En>
+
+- Advantages
+  - Consistency and portability
+  - Easy to deploy
+  - Isolation
+  - Performance
+    - Less space than VMs
+    - Thousands of containers
+  - Immutable architecture
+    - Declarative configuration
+    - Infrastructure as code
+  - Automation
+
+</En>
+<Es>
+
+- Ventajas
+  - Consistencia y portabilidad
+  - Fácil de desplegar
+  - Aislamiento
+  - Rendimiento
+    - Menos espacio que las VM
+    - Miles de contenedores
+  - Arquitectura inmutable
+    - Configuración declarativa
+    - Infraestructura como código
+  - Automatización
+
+</Es>
+
+</div>
+<div>
+
+<En>
+
+- Challenges
+  - Orchestration
+  - Persistence is more complex
+  - Graphical applications
+  - Dependency on the platform (Linux)
+
+</En>
+<Es>
+
+- Retos
+  - Orquestación
+  - La persistencia es más compleja
+  - Aplicaciones gráficas
+  - Dependencia de la plataforma (Linux)
+
+</Es>
+
+</div>
+</div>
+
 
 ---
 
@@ -670,28 +1223,55 @@ layout: section
 
 <En>
 
-<div style="width: 35%">
-
-- Mutable infrastructure
-
-</div>
+- Mutable: you change the servers after the deployment
+- Immutable: each change creates new servers from a new base image
 
 </En>
 <Es>
 
-<div style="width: 35%">
-
-- Infraestructura mutable
-
-</div>
+- Mutable: se cambian los servidores después del despliegue
+- Inmutable: cada cambio crea servidores nuevos a partir de una imagen base nueva
 
 </Es>
 
-<En><img src="/images/mutable-vs-immutable-infrastructure-en.png" class="absolute mix-blend-multiply" style="left: 50.4%; top: 22.9%; width: 30.6%" /></En>
-<En><img src="/images/mutable-vs-immutable-infrastructure-2-en.png" class="absolute mix-blend-multiply" style="left: 5.7%; top: 34.1%; width: 33.0%" /></En>
-<En><img src="/images/mutable-vs-immutable-infrastructure-3-en.png" class="absolute mix-blend-multiply" style="left: 49.3%; top: 31.4%; width: 38.1%" /></En>
-<Es><img src="/images/mutable-vs-immutable-infrastructure-es.png" class="absolute mix-blend-multiply" style="left: 50.1%; top: 22.5%; width: 33.7%" /></Es>
-<Es><img src="/images/mutable-vs-immutable-infrastructure-2-es.png" class="absolute mix-blend-multiply" style="left: 13.8%; top: 31.4%; width: 74.0%" /></Es>
+<div class="absolute left-12 right-12 bottom-6">
+<DragDiagram :width="900" :height="275" :box-width="110" :nodes="[
+  { id: 'mcs', en: 'Config scripts', es: 'Scripts de configuración', x: 75, y: 70, w: 110, kind: 'code' },
+  { id: 'mpr', en: 'Package repository', es: 'Repositorio de paquetes', x: 75, y: 150, w: 110, kind: 'data' },
+  { id: 'mcm', en: 'Config management', es: 'Gestión de configuración', x: 205, y: 110, w: 110, kind: 'tool' },
+  { id: 'mb', en: 'Base image', es: 'Imagen base', x: 350, y: 60, w: 110, kind: 'data' },
+  { id: 'ms1', en: 'State 1', es: 'Estado 1', x: 350, y: 115, w: 110 },
+  { id: 'ms2', en: 'State 2', es: 'Estado 2', x: 350, y: 170, w: 110 },
+  { id: 'ms3', en: 'State 3', es: 'Estado 3', x: 350, y: 225, w: 110 },
+  { id: 'ics', en: 'Config scripts', es: 'Scripts de configuración', x: 495, y: 70, w: 110, kind: 'code' },
+  { id: 'ipr', en: 'Package repository', es: 'Repositorio de paquetes', x: 495, y: 150, w: 110, kind: 'data' },
+  { id: 'icm', en: 'Config management', es: 'Gestión de configuración', x: 625, y: 110, w: 110, kind: 'tool' },
+  { id: 'ib1', en: 'Base image 1', es: 'Imagen base 1', x: 740, y: 70, w: 100, kind: 'data' },
+  { id: 'is1', en: 'State 1', es: 'Estado 1', x: 850, y: 70, w: 80 },
+  { id: 'ib2', en: 'Base image 2', es: 'Imagen base 2', x: 740, y: 145, w: 100, kind: 'data' },
+  { id: 'is2', en: 'State 2', es: 'Estado 2', x: 850, y: 145, w: 80 },
+  { id: 'ib3', en: 'Base image 3', es: 'Imagen base 3', x: 740, y: 220, w: 100, kind: 'data' },
+  { id: 'is3', en: 'State 3', es: 'Estado 3', x: 850, y: 220, w: 80 },
+]" :links="[
+  { from: 'mcs', to: 'mcm' },
+  { from: 'mpr', to: 'mcm' },
+  { from: 'mcm', to: 'mb' },
+  { from: 'mb', to: 'ms1' },
+  { from: 'ms1', to: 'ms2' },
+  { from: 'ms2', to: 'ms3' },
+  { from: 'ics', to: 'icm' },
+  { from: 'ipr', to: 'icm' },
+  { from: 'icm', to: 'ib1' },
+  { from: 'ib1', to: 'is1' },
+  { from: 'icm', to: 'ib2' },
+  { from: 'ib2', to: 'is2' },
+  { from: 'icm', to: 'ib3' },
+  { from: 'ib3', to: 'is3' },
+]" :groups="[
+  { id: 'mg', en: 'Mutable infrastructure', es: 'Infraestructura mutable', nodes: ['mcs', 'mpr', 'mcm', 'mb', 'ms1', 'ms2', 'ms3'] },
+  { id: 'ig', en: 'Immutable infrastructure', es: 'Infraestructura inmutable', nodes: ['ics', 'ipr', 'icm', 'ib1', 'is1', 'ib2', 'is2', 'ib3', 'is3'] },
+]" />
+</div>
 
 ---
 
@@ -794,8 +1374,42 @@ layout: section
 
 # Deployment pipeline
 
-<En><img src="/images/deployment-pipeline-en.png" class="absolute mix-blend-multiply" style="left: 17.1%; top: 26.3%; width: 66.9%" /></En>
-<Es><img src="/images/deployment-pipeline-es.png" class="absolute mix-blend-multiply" style="left: 12.3%; top: 25.8%; width: 72.9%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[680px]">
+<DragDiagram :width="760" :height="350" :box-width="130" :nodes="[
+  { id: 'dev', en: 'Developer', es: 'Desarrollador', x: 70, y: 60, w: 110, kind: 'human' },
+  { id: 'vc', en: 'Version control', es: 'Control de versiones', x: 70, y: 170, w: 120, kind: 'data' },
+  { id: 'bm', en: 'Build manager', es: 'Gestor de construcción', x: 260, y: 170, w: 130, kind: 'tool' },
+  { id: 'bl', en: 'Build logs', es: 'Registros de construcción', x: 265, y: 275, w: 130, kind: 'data' },
+  { id: 'an', en: 'Analyze', es: 'Analizar', x: 470, y: 50, w: 190 },
+  { id: 'co', en: 'Compile', es: 'Compilar', x: 470, y: 89, w: 190 },
+  { id: 'ut', en: 'Unit test', es: 'Pruebas unitarias', x: 470, y: 128, w: 190 },
+  { id: 'pk', en: 'Package', es: 'Empaquetar', x: 470, y: 167, w: 190 },
+  { id: 'pu', en: 'Publish', es: 'Publicar', x: 470, y: 206, w: 190 },
+  { id: 'dt', en: 'Deploy trial', es: 'Despliegue de prueba', x: 470, y: 245, w: 190 },
+  { id: 'at', en: 'Acceptance test', es: 'Pruebas de aceptación', x: 470, y: 284, w: 190 },
+  { id: 'dr', en: 'Deploy real', es: 'Despliegue real', x: 470, y: 323, w: 190 },
+  { id: 'art', en: 'Artifacts', es: 'Artefactos', x: 685, y: 170, w: 110, kind: 'data' },
+  { id: 'cm', en: 'Config management', es: 'Gestión de configuración', x: 685, y: 285, w: 130, kind: 'tool' },
+]" :links="[
+  { from: 'dev', to: 'vc', en: 'commit', es: 'commit' },
+  { from: 'vc', to: 'bm', en: 'notify', es: 'notifica' },
+  { from: 'bm', to: 'bl', en: 'log', es: 'registra' },
+  { from: 'bm', to: 'an', en: 'run', es: 'ejecuta' },
+  { from: 'an', to: 'co' },
+  { from: 'co', to: 'ut' },
+  { from: 'ut', to: 'pk' },
+  { from: 'pk', to: 'pu' },
+  { from: 'pu', to: 'dt' },
+  { from: 'dt', to: 'at' },
+  { from: 'at', to: 'dr' },
+  { from: 'pu', to: 'art', en: 'post', es: 'publica' },
+  { from: 'art', to: 'dt', en: 'use', es: 'usa', dashed: true },
+  { from: 'dt', to: 'cm', en: 'deploy', es: 'despliega' },
+  { from: 'dr', to: 'cm' },
+]" :groups="[
+  { id: 'pl', en: 'Pipeline', es: 'Pipeline', nodes: ['an', 'co', 'ut', 'pk', 'pu', 'dt', 'at', 'dr'] },
+]" />
+</div>
 
 ---
 
@@ -812,8 +1426,19 @@ layout: section
 
 </Es>
 
-<En><img src="/images/manual-deployment-en.png" class="absolute mix-blend-multiply" style="left: 26.4%; top: 33.4%; width: 51.3%" /></En>
-<Es><img src="/images/manual-deployment-es.png" class="absolute mix-blend-multiply" style="left: 26.4%; top: 33.4%; width: 51.3%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[720px]">
+<DragDiagram :width="720" :height="250" :box-width="190" :nodes="[
+  { id: 'd', en: 'Longer delay between deployments', es: 'Más tiempo entre despliegues', x: 360, y: 35, w: 190 },
+  { id: 'c', en: 'More changes in each deployment', es: 'Más cambios en cada despliegue', x: 610, y: 125, w: 190 },
+  { id: 'r', en: 'Higher risk of bugs and downtime', es: 'Más riesgo de errores y caídas', x: 360, y: 215, w: 190, kind: 'decision' },
+  { id: 'v', en: 'Longer review processes', es: 'Procesos de revisión más largos', x: 110, y: 125, w: 190 },
+]" :links="[
+  { from: 'd', to: 'c', curve: -30 },
+  { from: 'c', to: 'r', curve: -30 },
+  { from: 'r', to: 'v', curve: -30 },
+  { from: 'v', to: 'd', curve: -30 },
+]" />
+</div>
 
 ---
 
@@ -1113,7 +1738,8 @@ layout: section
 <Es>
 
 - Falta (fault):
-  - Estado interno incorrecto, iniciado por un defecto o inyectado
+  - Estado interno incorrecto (no necesariamente observable)
+  - Iniciado por un defecto o inyectado
 - Error:
   - Operación incorrecta observable
 - Fallo (failure):
@@ -1121,10 +1747,18 @@ layout: section
 
 </Es>
 
-<En><img src="/images/system-problems-en.png" class="absolute mix-blend-multiply" style="left: 52.4%; top: 82.4%; width: 29.0%" /></En>
-<Es><img src="/images/system-problems-es.png" class="absolute mix-blend-multiply" style="left: 52.4%; top: 82.4%; width: 29.0%" /></Es>
-<En><img src="/images/system-problems-2-en.png" class="absolute mix-blend-multiply" style="left: 57.1%; top: 76.7%; width: 17.8%" /></En>
-<Es><img src="/images/system-problems-2-es.png" class="absolute mix-blend-multiply" style="left: 54.5%; top: 76.7%; width: 25.4%" /></Es>
+<div class="absolute right-12 bottom-6 w-[420px]">
+<DragDiagram :width="420" :height="80" :box-width="100" :nodes="[
+  { id: 'f', en: 'Fault', es: 'Falta (fault)', x: 60, y: 50, w: 100 },
+  { id: 'e', en: 'Error', es: 'Error', x: 210, y: 50, w: 100 },
+  { id: 'fl', en: 'Failure', es: 'Fallo (failure)', x: 360, y: 50, w: 110, kind: 'result' },
+]" :links="[
+  { from: 'f', to: 'e' },
+  { from: 'e', to: 'fl' },
+]" :groups="[
+  { id: 'cr', en: 'Chain reaction', es: 'Reacción en cadena', nodes: ['f', 'e', 'fl'] },
+]" />
+</div>
 
 ---
 
@@ -1273,8 +1907,20 @@ layout: section
 
 </Es>
 
-<En><img src="/images/circuit-breaker-en.jpg" class="absolute mix-blend-multiply" style="left: 17.5%; top: 40.9%; width: 67.8%" /></En>
-<Es><img src="/images/circuit-breaker-es.jpg" class="absolute mix-blend-multiply" style="left: 17.5%; top: 40.9%; width: 67.8%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[640px]">
+<DragDiagram :width="640" :height="225" :box-width="150" :nodes="[
+  { id: 's', en: 'Start', es: 'Inicio', x: 40, y: 55, w: 60, kind: 'start' },
+  { id: 'cl', en: 'Closed: pass through', es: 'Cerrado: deja pasar', x: 200, y: 55, w: 150 },
+  { id: 'op', en: 'Open: do not try', es: 'Abierto: no intentar', x: 540, y: 55, w: 150, kind: 'decision' },
+  { id: 'hf', en: 'Half-open: give it a try', es: 'Semiabierto: hacer un intento', x: 540, y: 190, w: 180 },
+]" :links="[
+  { from: 's', to: 'cl' },
+  { from: 'cl', to: 'op', en: 'too many errors', es: 'demasiados errores' },
+  { from: 'op', to: 'hf', en: 'every x minutes', es: 'cada x minutos', curve: 40 },
+  { from: 'hf', to: 'cl', en: 'success', es: 'éxito' },
+  { from: 'hf', to: 'op', en: 'fail', es: 'fallo', curve: 40 },
+]" />
+</div>
 
 ---
 
@@ -1295,15 +1941,31 @@ layout: section
 
 </Es>
 
-<En><img src="/images/bulkheads-en.png" class="absolute mix-blend-multiply" style="left: 40.0%; top: 37.4%; width: 56.4%" /></En>
-<En><img src="/images/bulkheads-2-en.png" class="absolute mix-blend-multiply" style="left: 18.9%; top: 52.5%; width: 17.9%" /></En>
-<Es><img src="/images/bulkheads-2-en.png" class="absolute mix-blend-multiply" style="left: 18.9%; top: 52.5%; width: 17.9%" /></Es>
-<Es><img src="/images/bulkheads-2-es.png" class="absolute mix-blend-multiply" style="left: 40.0%; top: 52.6%; width: 20.7%" /></Es>
-<Es><img src="/images/bulkheads-3-es.png" class="absolute mix-blend-multiply" style="left: 74.3%; top: 53.3%; width: 23.0%" /></Es>
+<div class="absolute left-14 bottom-6 w-[520px]">
+<DragDiagram :width="520" :height="215" :box-width="60" :nodes="[
+  { id: 'a', en: 'A', es: 'A', x: 60, y: 60, w: 60 },
+  { id: 'b', en: 'B', es: 'B', x: 170, y: 60, w: 60 },
+  { id: 'c', en: 'C', es: 'C', x: 115, y: 160, w: 80 },
+  { id: 'a2', en: 'A', es: 'A', x: 330, y: 60, w: 60 },
+  { id: 'b2', en: 'B', es: 'B', x: 440, y: 60, w: 60 },
+  { id: 'c1', en: 'C1', es: 'C1', x: 330, y: 180, w: 60 },
+  { id: 'c2', en: 'C2', es: 'C2', x: 440, y: 180, w: 60 },
+]" :links="[
+  { from: 'a', to: 'c' },
+  { from: 'b', to: 'c' },
+  { from: 'a2', to: 'c1' },
+  { from: 'b2', to: 'c2' },
+]" :groups="[
+  { id: 'wo', en: 'Without bulkheads', es: 'Sin mamparos', nodes: ['a', 'b', 'c'] },
+  { id: 'gc', en: 'C (replicated)', es: 'C (replicado)', nodes: ['c1', 'c2'] },
+  { id: 'w', en: 'With bulkheads', es: 'Con mamparos', nodes: ['a2', 'b2', 'gc'] },
+]" />
+</div>
+<img src="/images/bulkheads-3-es.png" class="absolute mix-blend-multiply" style="left: 65%; top: 50%; width: 28%" />
 
 ---
 
-# <T en="Steady state" es="Estado estacionario (*steady* *state*)" />
+# <T en="Steady state" es="Estado estacionario (steady state)" />
 
 <En>
 
@@ -1430,7 +2092,7 @@ layout: section
 
 ---
 
-# <T en="Create backpressure" es="Crear *backpressure*" />
+# <T en="Create backpressure" es="Crear backpressure" />
 
 <En>
 
@@ -1459,12 +2121,19 @@ layout: section
 
 </Es>
 
-<En><img src="/images/create-backpressure-en.png" class="absolute mix-blend-multiply" style="left: 46.1%; top: 82.0%; width: 38.5%" /></En>
-<Es><img src="/images/create-backpressure-es.png" class="absolute mix-blend-multiply" style="left: 58.5%; top: 75.7%; width: 38.5%" /></Es>
+<div class="absolute right-12 bottom-6 w-[400px]">
+<DragDiagram :width="400" :height="80" :box-width="110" :nodes="[
+  { id: 'p', en: 'Producer', es: 'Productor', x: 70, y: 40, w: 110 },
+  { id: 's', en: 'Server', es: 'Servidor', x: 330, y: 40, w: 110, kind: 'server' },
+]" :links="[
+  { from: 'p', to: 's', en: 'requests', es: 'peticiones', curve: 18 },
+  { from: 's', to: 'p', en: 'slow down', es: 'más despacio', curve: 18, dashed: true },
+]" />
+</div>
 
 ---
 
-# <T en="Governor" es="Regulador (*governor*)" />
+# <T en="Governor" es="Regulador (governor)" />
 
 <En>
 
@@ -1601,7 +2270,7 @@ layout: section
 
 ---
 
-# <T en="Testing in production" es="*Pruebas* *en* *producción*" />
+# <T en="Testing in production" es="Pruebas en producción" />
 
 <En>
 
@@ -1652,8 +2321,32 @@ layout: section
 
 </Es>
 
-<En><img src="/images/canary-release-en.jpg" class="absolute mix-blend-multiply" style="left: 15.9%; top: 46.5%; width: 63.1%" /></En>
-<Es><img src="/images/canary-release-es.jpg" class="absolute mix-blend-multiply" style="left: 15.9%; top: 46.5%; width: 63.1%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[660px]">
+<DragDiagram :width="660" :height="215" :box-width="130" :nodes="[
+  { id: 'mu', en: 'Most users (95%)', es: 'Mayoría de usuarios (95%)', x: 80, y: 45, w: 150, kind: 'human' },
+  { id: 'su', en: 'Some users (5%)', es: 'Algunos usuarios (5%)', x: 80, y: 175, w: 150, kind: 'human' },
+  { id: 'rt', en: 'Router / load balancer', es: 'Rúter / balanceador de carga', x: 290, y: 110, w: 150, kind: 'connector' },
+  { id: 'o0', en: 'v1.0', es: 'v1.0', x: 450, y: 45, w: 65, kind: 'server' },
+  { id: 'o1', en: 'v1.0', es: 'v1.0', x: 530, y: 45, w: 65, kind: 'server' },
+  { id: 'o2', en: 'v1.0', es: 'v1.0', x: 610, y: 45, w: 65, kind: 'server' },
+  { id: 'n0', en: 'v1.1', es: 'v1.1', x: 450, y: 175, w: 65, kind: 'server' },
+  { id: 'n1', en: 'v1.1', es: 'v1.1', x: 530, y: 175, w: 65, kind: 'server' },
+  { id: 'n2', en: 'v1.1', es: 'v1.1', x: 610, y: 175, w: 65, kind: 'server' },
+]" :links="[
+  { from: 'mu', to: 'rt' },
+  { from: 'su', to: 'rt' },
+  { from: 'rt', to: 'o0' },
+  { from: 'rt', to: 'n0' },
+]" :groups="[
+  { id: 'old', en: 'Old release', es: 'Versión anterior', nodes: ['o0', 'o1', 'o2'] },
+  { id: 'new', en: 'New release', es: 'Versión nueva', nodes: ['n0', 'n1', 'n2'] },
+]" />
+</div>
+<div class="absolute right-14 top-10 text-xs opacity-70">
+
+[martinfowler.com/bliki/CanaryRelease.html](https://martinfowler.com/bliki/CanaryRelease.html)
+
+</div>
 
 ---
 
@@ -1674,12 +2367,25 @@ layout: section
 
 </Es>
 
-<En><img src="/images/feature-toggles-en.jpg" class="absolute mix-blend-multiply" style="left: 13.7%; top: 48.0%; width: 51.1%" /></En>
-<Es><img src="/images/feature-toggles-es.jpg" class="absolute mix-blend-multiply" style="left: 15.7%; top: 48.0%; width: 47.7%" /></Es>
-<img src="/images/feature-toggles-2.png" class="absolute mix-blend-multiply" style="left: 65.2%; top: 55.6%; width: 6.1%" />
-<img src="/images/feature-toggles-3.png" class="absolute mix-blend-multiply" style="left: 73.1%; top: 56.0%; width: 5.7%" />
-<img src="/images/feature-toggles-4.png" class="absolute mix-blend-multiply" style="left: 65.2%; top: 72.5%; width: 6.1%" />
-<img src="/images/feature-toggles-5.png" class="absolute mix-blend-multiply" style="left: 73.1%; top: 73.0%; width: 5.7%" />
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[660px]">
+<DragDiagram :width="660" :height="215" :box-width="130" :nodes="[
+  { id: 'mu', en: 'Most users (95%)', es: 'Mayoría de usuarios (95%)', x: 80, y: 45, w: 150, kind: 'human' },
+  { id: 'su', en: 'Some users (5%)', es: 'Algunos usuarios (5%)', x: 80, y: 175, w: 150, kind: 'human' },
+  { id: 'rt', en: 'Router / load balancer', es: 'Rúter / balanceador de carga', x: 290, y: 110, w: 150, kind: 'connector' },
+  { id: 'o', en: 'v1.0: feature off', es: 'v1.0: funcionalidad desactivada', x: 530, y: 45, w: 190, kind: 'server' },
+  { id: 'nw', en: 'v1.0: feature on', es: 'v1.0: funcionalidad activada', x: 530, y: 175, w: 190, kind: 'server' },
+]" :links="[
+  { from: 'mu', to: 'rt' },
+  { from: 'su', to: 'rt' },
+  { from: 'rt', to: 'o' },
+  { from: 'rt', to: 'nw' },
+]" />
+</div>
+<div class="absolute right-14 top-10 text-xs opacity-70">
+
+[martinfowler.com/articles/feature-toggles.html](https://martinfowler.com/articles/feature-toggles.html)
+
+</div>
 
 ---
 

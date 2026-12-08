@@ -17,6 +17,7 @@
 //         connector (pipe, bus, channel, broker), interface (port, stub,
 //         adapter, API), network, device (client), server, code (a program),
 //         start (start or end of a flow)
+//   focus: true: highlight the box (the topic of the slide)
 // Links
 //   from, to: node ids; en, es: optional label
 //   both: arrow heads at the two ends; dashed: dashed line
@@ -35,7 +36,7 @@ import { drag, select } from 'd3'
 import { computed, onMounted, ref, watch } from 'vue'
 import { lang, t } from '../composables/useLang'
 
-interface DiagramNode { id: string, en: string, es: string, x: number, y: number, w?: number, kind?: string }
+interface DiagramNode { id: string, en: string, es: string, x: number, y: number, w?: number, kind?: string, focus?: boolean }
 interface DiagramLink { from: string, to: string, en?: string, es?: string, both?: boolean, dashed?: boolean, curve?: number, connector?: boolean, arrow?: boolean, tree?: boolean }
 interface DiagramGroup { id: string, en: string, es: string, nodes: string[] }
 interface Box extends DiagramNode { w: number, h: number, lines: string[], kind: string }
@@ -195,7 +196,7 @@ function draw() {
   const labelPos = new Map<DiagramLink, Point>()
 
   const nodes = root.append('g').selectAll('g').data([...boxes.values()]).join('g')
-    .attr('class', b => `dd-node dd-${b.kind}`)
+    .attr('class', b => `dd-node dd-${b.kind}${b.focus ? ' dd-focus' : ''}`)
     .attr('data-node', b => b.id)
   nodes.append('rect')
     .attr('x', b => -b.w / 2).attr('y', b => -b.h / 2)
@@ -356,6 +357,7 @@ watch(() => [props.nodes, props.links, props.groups], () => { resetPositions(); 
 .drag-diagram .dd-node rect { fill: var(--dd-fill); stroke: var(--dd-stroke); }
 .drag-diagram .dd-model rect, .drag-diagram .dd-agent rect { stroke-width: 2.2; }
 .drag-diagram .dd-decision rect { stroke-dasharray: 5 3; }
+.drag-diagram .dd-focus rect { stroke: #d97706; stroke-width: 3.5; filter: drop-shadow(0 0 6px rgba(245, 158, 11, 0.8)); }
 .drag-diagram .dd-icon { stroke: var(--dd-stroke); }
 
 .drag-diagram .dd-group { cursor: move; }
