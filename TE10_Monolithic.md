@@ -85,10 +85,19 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
 
 </Es>
 
-<En><img src="/images/batch-en.jpg" class="absolute mix-blend-multiply" style="left: 20.8%; top: 29.5%; width: 78.7%" /></En>
-<Es><img src="/images/batch-es.png" class="absolute mix-blend-multiply" style="left: 79.0%; top: 18.9%; width: 17.2%" /></Es>
-<Es><img src="/images/batch-2-es.png" class="absolute mix-blend-multiply" style="left: 29.6%; top: 42.5%; width: 46.4%" /></Es>
-<Es><img src="/images/batch-3-es.jpg" class="absolute mix-blend-multiply" style="left: 47.2%; top: 67.1%; width: 52.4%" /></Es>
+<DragDiagram class="mt-6" :width="900" :height="80" :box-width="150" :nodes="[
+  { id: 'p1', en: 'Program 1', es: 'Programa 1', x: 100, y: 40, kind: 'code' },
+  { id: 'p2', en: 'Program 2', es: 'Programa 2', x: 450, y: 40, kind: 'code' },
+  { id: 'p3', en: 'Program 3', es: 'Programa 3', x: 800, y: 40, kind: 'code' },
+]" :links="[
+  { from: 'p1', to: 'p2', en: 'data', es: 'datos', connector: true },
+  { from: 'p2', to: 'p3', en: 'data', es: 'datos', connector: true },
+]" />
+
+<div class="absolute right-14 bottom-8 flex items-end gap-4">
+<div class="border border-black px-3 py-1 text-sm font-serif w-64"><b><T en="Note" es="Nota" /></b><br><T en="The batch style is the grandfather of the software architecture styles" es="El estilo secuencial (batch) es el abuelo de los estilos arquitectónicos" /></div>
+<img src="/images/batch-grandfather.jpg" class="h-44" />
+</div>
 
 ---
 
@@ -113,16 +122,25 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
 
 </Es>
 
-<En><img src="/images/batch-4-en.jpg" class="absolute mix-blend-multiply" style="left: 48.7%; top: 79.3%; width: 46.4%" /></En>
-<Es><img src="/images/batch-4-es.jpg" class="absolute mix-blend-multiply" style="left: 51.3%; top: 83.2%; width: 46.4%" /></Es>
+<div class="absolute left-14 right-14 bottom-6">
+<DragDiagram :width="900" :height="70" :box-width="150" :nodes="[
+  { id: 'p1', en: 'Program 1', es: 'Programa 1', x: 100, y: 35, kind: 'code' },
+  { id: 'p2', en: 'Program 2', es: 'Programa 2', x: 450, y: 35, kind: 'code' },
+  { id: 'p3', en: 'Program 3', es: 'Programa 3', x: 800, y: 35, kind: 'code' },
+]" :links="[
+  { from: 'p1', to: 'p2', en: 'data', es: 'datos', connector: true },
+  { from: 'p2', to: 'p3', en: 'data', es: 'datos', connector: true },
+]" />
+</div>
 
 ---
 
 # <T en="Batch" es="Secuencial - Batch" />
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 47%">
+<En>
 
 - Advantages
   - Low coupling between components
@@ -130,12 +148,8 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
   - Debugging
     - It is possible to debug each input independently
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 45%">
 
 - Ventajas
   - Débil acoplamiento entre componentes
@@ -143,12 +157,51 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
   - Depuración
     - Se puede depurar cada entrada de forma independiente
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - No interactive interface
+  - Requires external intervention
+  - No support for concurrency
+    - Low throughput
+  - High latency
+
+</En>
+<Es>
+
+- Retos
+  - No proporciona una interfaz interactiva
+  - Requiere intervención externa
+  - No hay soporte para concurrencia
+    - Baja productividad (*throughput*)
+  - Alta latencia
 
 </Es>
 
-<En><img src="/images/batch-5-en.png" class="absolute mix-blend-multiply" style="left: 6.4%; top: 16.9%; width: 91.0%" /></En>
-<Es><img src="/images/batch-5-es.jpg" class="absolute mix-blend-multiply" style="left: 13.0%; top: 16.9%; width: 84.7%" /></Es>
+<div class="border border-black px-3 py-1 text-xs mt-2">
+<b><T en="Definitions" es="Definiciones" /></b><br>
+<T en="Throughput: the rate at which a system processes work. Example: jobs per second" es="Productividad (throughput): velocidad a la que el sistema procesa trabajo. Ejemplo: trabajos por segundo" /><br>
+<T en="Latency: the delay of one process. Example: 2 seconds" es="Latencia: retardo de un proceso. Ejemplo: 2 segundos" />
+</div>
+
+</div>
+</div>
+
+<div class="absolute left-14 right-14 bottom-6">
+<DragDiagram :width="900" :height="70" :box-width="150" :nodes="[
+  { id: 'p1', en: 'Program 1', es: 'Programa 1', x: 100, y: 35, kind: 'code' },
+  { id: 'p2', en: 'Program 2', es: 'Programa 2', x: 450, y: 35, kind: 'code' },
+  { id: 'p3', en: 'Program 3', es: 'Programa 3', x: 800, y: 35, kind: 'code' },
+]" :links="[
+  { from: 'p1', to: 'p2', en: 'data', es: 'datos', connector: true },
+  { from: 'p2', to: 'p3', en: 'data', es: 'datos', connector: true },
+]" />
+</div>
 
 ---
 
@@ -165,10 +218,21 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
 
 </Es>
 
-<En><img src="/images/pipes-filters-en.png" class="absolute mix-blend-multiply" style="left: 76.8%; top: 10.6%; width: 17.2%" /></En>
-<En><img src="/images/pipes-filters-2-en.png" class="absolute mix-blend-multiply" style="left: 3.8%; top: 33.7%; width: 65.1%" /></En>
-<En><img src="/images/pipes-filters-3-en.jpg" class="absolute mix-blend-multiply" style="left: 74.1%; top: 56.8%; width: 24.9%" /></En>
-<Es><img src="/images/pipes-filters-es.jpg" class="absolute mix-blend-multiply" style="left: 8.1%; top: 17.9%; width: 90.9%" /></Es>
+<div class="absolute left-14 top-36 w-[520px]">
+<DragDiagram :width="520" :height="150" :box-width="96" :nodes="[
+  { id: 'f1', en: 'Filter', es: 'Filtro', x: 56, y: 75 },
+  { id: 'f2', en: 'Filter', es: 'Filtro', x: 156, y: 30 },
+  { id: 'f3', en: 'Filter', es: 'Filtro', x: 156, y: 120 },
+  { id: 'f4', en: 'Filter', es: 'Filtro', x: 312, y: 75 },
+  { id: 'f5', en: 'Filter', es: 'Filtro', x: 464, y: 75 },
+]" :links="[
+  { from: 'f1', to: 'f2', connector: true }, { from: 'f1', to: 'f3', connector: true },
+  { from: 'f2', to: 'f4', connector: true }, { from: 'f3', to: 'f4', connector: true },
+  { from: 'f4', to: 'f5', connector: true },
+]" />
+</div>
+
+<img src="/images/pipes-filters-3-en.jpg" class="absolute right-14 bottom-8 h-60" />
 
 ---
 
@@ -207,8 +271,19 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
 
 </Es>
 
-<En><img src="/images/pipes-filters-4-en.jpg" class="absolute mix-blend-multiply" style="left: 51.8%; top: 73.9%; width: 46.4%" /></En>
-<Es><img src="/images/pipes-filters-4-es.jpg" class="absolute mix-blend-multiply" style="left: 54.1%; top: 77.0%; width: 44.0%" /></Es>
+<div class="absolute right-10 bottom-6 w-[460px]">
+<DragDiagram :width="460" :height="150" :box-width="96" :legend="false" :nodes="[
+  { id: 'f1', en: 'Filter', es: 'Filtro', x: 56, y: 75 },
+  { id: 'f2', en: 'Filter', es: 'Filtro', x: 138, y: 30 },
+  { id: 'f3', en: 'Filter', es: 'Filtro', x: 138, y: 120 },
+  { id: 'f4', en: 'Filter', es: 'Filtro', x: 276, y: 75 },
+  { id: 'f5', en: 'Filter', es: 'Filtro', x: 404, y: 75 },
+]" :links="[
+  { from: 'f1', to: 'f2', connector: true }, { from: 'f1', to: 'f3', connector: true },
+  { from: 'f2', to: 'f4', connector: true }, { from: 'f3', to: 'f4', connector: true },
+  { from: 'f4', to: 'f5', connector: true },
+]" />
+</div>
 
 ---
 
@@ -229,16 +304,28 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
 
 </Es>
 
-<En><img src="/images/pipes-filters-4-en.jpg" class="absolute mix-blend-multiply" style="left: 51.8%; top: 73.9%; width: 46.4%" /></En>
-<Es><img src="/images/pipes-filters-5-es.jpg" class="absolute mix-blend-multiply" style="left: 31.2%; top: 63.9%; width: 65.1%" /></Es>
+<div class="absolute left-14 right-14 bottom-6">
+<DragDiagram :width="900" :height="170" :box-width="120" :nodes="[
+  { id: 'f1', en: 'Filter', es: 'Filtro', x: 68, y: 85 },
+  { id: 'f2', en: 'Filter', es: 'Filtro', x: 270, y: 40 },
+  { id: 'f3', en: 'Filter', es: 'Filtro', x: 270, y: 130 },
+  { id: 'f4', en: 'Filter', es: 'Filtro', x: 540, y: 85 },
+  { id: 'f5', en: 'Filter', es: 'Filtro', x: 832, y: 85 },
+]" :links="[
+  { from: 'f1', to: 'f2', connector: true }, { from: 'f1', to: 'f3', connector: true },
+  { from: 'f2', to: 'f4', connector: true }, { from: 'f3', to: 'f4', connector: true },
+  { from: 'f4', to: 'f5', connector: true },
+]" />
+</div>
 
 ---
 
 # Pipes & Filters
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 48%">
+<En>
 
 - Advantages
   - Better understanding of global system
@@ -253,12 +340,8 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
   - Performance
     - It enables concurrent execution of filters
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 49%">
 
 - Ventajas
   - Comprensión global sistema
@@ -273,12 +356,50 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
   - Rendimiento
     - Permite ejecución concurrente entre filtros
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - Possible delays with long pipes
+  - It can be difficult to pass complex data structures
+  - No interactivity
+    - A filter cannot interact with its environment
+  - Backpressure
+    - Consumers receive more data than they can process
+
+</En>
+<Es>
+
+- Retos
+  - Posibles retardos si hay tuberías largas
+  - Difícil pasar estructuras de datos complejas
+  - No hay interactividad
+    - Un filtro no puede interactuar con su entorno
+  - Contrapresión (*backpressure*)
+    - Los consumidores reciben más datos de los que pueden procesar
 
 </Es>
 
-<En><img src="/images/pipes-filters-6-en.jpg" class="absolute mix-blend-multiply" style="left: 48.5%; top: 16.9%; width: 49.6%" /></En>
-<Es><img src="/images/pipes-filters-6-es.jpg" class="absolute mix-blend-multiply" style="left: 50.0%; top: 16.9%; width: 48.0%" /></Es>
+<div class="mt-2 w-[420px]">
+<DragDiagram :width="420" :height="150" :box-width="96" :legend="false" :nodes="[
+  { id: 'f1', en: 'Filter', es: 'Filtro', x: 56, y: 75 },
+  { id: 'f2', en: 'Filter', es: 'Filtro', x: 126, y: 30 },
+  { id: 'f3', en: 'Filter', es: 'Filtro', x: 126, y: 120 },
+  { id: 'f4', en: 'Filter', es: 'Filtro', x: 252, y: 75 },
+  { id: 'f5', en: 'Filter', es: 'Filtro', x: 364, y: 75 },
+]" :links="[
+  { from: 'f1', to: 'f2', connector: true }, { from: 'f1', to: 'f3', connector: true },
+  { from: 'f2', to: 'f4', connector: true }, { from: 'f3', to: 'f4', connector: true },
+  { from: 'f4', to: 'f5', connector: true },
+]" />
+</div>
+
+</div>
+</div>
 
 ---
 
@@ -309,7 +430,19 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
 
 </Es>
 
-<img src="/images/pipes-filters-7.jpg" class="absolute mix-blend-multiply" style="left: 58.3%; top: 80.9%; width: 39.7%" />
+<div class="absolute right-10 bottom-6 w-[420px]">
+<DragDiagram :width="420" :height="150" :box-width="96" :legend="false" :nodes="[
+  { id: 'f1', en: 'Filter', es: 'Filtro', x: 56, y: 75 },
+  { id: 'f2', en: 'Filter', es: 'Filtro', x: 126, y: 30 },
+  { id: 'f3', en: 'Filter', es: 'Filtro', x: 126, y: 120 },
+  { id: 'f4', en: 'Filter', es: 'Filtro', x: 252, y: 75 },
+  { id: 'f5', en: 'Filter', es: 'Filtro', x: 364, y: 75 },
+]" :links="[
+  { from: 'f1', to: 'f2', connector: true }, { from: 'f1', to: 'f3', connector: true },
+  { from: 'f2', to: 'f4', connector: true }, { from: 'f3', to: 'f4', connector: true },
+  { from: 'f4', to: 'f5', connector: true },
+]" />
+</div>
 
 ---
 
@@ -334,8 +467,19 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
 
 </Es>
 
-<En><img src="/images/pipes-filters-uniform-interface-en.png" class="absolute mix-blend-multiply" style="left: 24.9%; top: 58.8%; width: 65.1%" /></En>
-<Es><img src="/images/pipes-filters-uniform-interface-es.jpg" class="absolute mix-blend-multiply" style="left: 51.0%; top: 75.9%; width: 45.8%" /></Es>
+<div class="absolute left-14 right-14 bottom-6">
+<DragDiagram :width="900" :height="170" :box-width="120" :nodes="[
+  { id: 'f1', en: 'Filter', es: 'Filtro', x: 68, y: 85 },
+  { id: 'f2', en: 'Filter', es: 'Filtro', x: 270, y: 40 },
+  { id: 'f3', en: 'Filter', es: 'Filtro', x: 270, y: 130 },
+  { id: 'f4', en: 'Filter', es: 'Filtro', x: 540, y: 85 },
+  { id: 'f5', en: 'Filter', es: 'Filtro', x: 832, y: 85 },
+]" :links="[
+  { from: 'f1', to: 'f2', connector: true, en: 'text', es: 'texto' }, { from: 'f1', to: 'f3', connector: true, en: 'text', es: 'texto' },
+  { from: 'f2', to: 'f4', connector: true, en: 'text', es: 'texto' }, { from: 'f3', to: 'f4', connector: true, en: 'text', es: 'texto' },
+  { from: 'f4', to: 'f5', connector: true, en: 'text', es: 'texto' },
+]" />
+</div>
 
 ---
 
@@ -345,6 +489,7 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
 
 - Advantages:
   - Independent development of filters
+    - Easier because the interface is known
   - Re-configurability
   - Facilitates system understanding
 - Challenges:
@@ -359,13 +504,25 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
     - Más fácil porque el interfaz es conocido
   - Reconfigurabilidad
   - Facilita la comprensión del sistema
-- Problemas:
+- Retos:
   - Empeora rendimiento si los datos deben transformarse desde su representación original
     - Marshalling
 
 </Es>
 
-<img src="/images/pipes-filters-uniform-interface-es.jpg" class="absolute mix-blend-multiply" style="left: 51.0%; top: 75.9%; width: 45.8%" />
+<div class="absolute right-10 bottom-6 w-[460px]">
+<DragDiagram :width="460" :height="150" :box-width="96" :legend="false" :nodes="[
+  { id: 'f1', en: 'Filter', es: 'Filtro', x: 56, y: 75 },
+  { id: 'f2', en: 'Filter', es: 'Filtro', x: 138, y: 30 },
+  { id: 'f3', en: 'Filter', es: 'Filtro', x: 138, y: 120 },
+  { id: 'f4', en: 'Filter', es: 'Filtro', x: 276, y: 75 },
+  { id: 'f5', en: 'Filter', es: 'Filtro', x: 404, y: 75 },
+]" :links="[
+  { from: 'f1', to: 'f2', connector: true, en: 'text', es: 'texto' }, { from: 'f1', to: 'f3', connector: true, en: 'text', es: 'texto' },
+  { from: 'f2', to: 'f4', connector: true, en: 'text', es: 'texto' }, { from: 'f3', to: 'f4', connector: true, en: 'text', es: 'texto' },
+  { from: 'f4', to: 'f5', connector: true, en: 'text', es: 'texto' },
+]" />
+</div>
 
 ---
 
@@ -388,7 +545,19 @@ Secuencial Batch · Pipes & Filters · Pipes & Filters Interfaz Uniforme
 
 </Es>
 
-<img src="/images/pipes-filters-uniform-interface-es.jpg" class="absolute mix-blend-multiply" style="left: 51.0%; top: 75.9%; width: 45.8%" />
+<div class="absolute right-10 bottom-6 w-[460px]">
+<DragDiagram :width="460" :height="150" :box-width="96" :legend="false" :nodes="[
+  { id: 'f1', en: 'Filter', es: 'Filtro', x: 56, y: 75 },
+  { id: 'f2', en: 'Filter', es: 'Filtro', x: 138, y: 30 },
+  { id: 'f3', en: 'Filter', es: 'Filtro', x: 138, y: 120 },
+  { id: 'f4', en: 'Filter', es: 'Filtro', x: 276, y: 75 },
+  { id: 'f5', en: 'Filter', es: 'Filtro', x: 404, y: 75 },
+]" :links="[
+  { from: 'f1', to: 'f2', connector: true, en: 'text', es: 'texto' }, { from: 'f1', to: 'f3', connector: true, en: 'text', es: 'texto' },
+  { from: 'f2', to: 'f4', connector: true, en: 'text', es: 'texto' }, { from: 'f3', to: 'f4', connector: true, en: 'text', es: 'texto' },
+  { from: 'f4', to: 'f5', connector: true, en: 'text', es: 'texto' },
+]" />
+</div>
 
 ---
 layout: section
@@ -430,8 +599,21 @@ Master-Slave
 
 </Es>
 
-<En><img src="/images/master-slave-en.png" class="absolute mix-blend-multiply" style="left: 19.4%; top: 53.7%; width: 57.2%" /></En>
-<Es><img src="/images/master-slave-es.png" class="absolute mix-blend-multiply" style="left: 19.4%; top: 53.7%; width: 57.2%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[760px]">
+<DragDiagram :width="760" :height="200" :box-width="120" :nodes="[
+  { id: 'pb', en: 'Problem', es: 'Problema', x: 70, y: 35, kind: 'data' },
+  { id: 'm', en: 'Master', es: 'Maestro (master)', x: 380, y: 35, w: 140 },
+  { id: 'sol', en: 'Solution', es: 'Solución', x: 690, y: 35, kind: 'result' },
+  { id: 's1', en: 'Slave 1', es: 'Esclavo 1', x: 129, y: 175, kind: 'server' },
+  { id: 's2', en: 'Slave 2', es: 'Esclavo 2', x: 380, y: 175, kind: 'server' },
+  { id: 'sn', en: 'Slave N', es: 'Esclavo N', x: 630, y: 175, kind: 'server' },
+]" :links="[
+  { from: 'pb', to: 'm' }, { from: 'm', to: 'sol' },
+  { from: 'm', to: 's1', both: true, en: 'task 1 / result 1', es: 'tarea 1 / resultado 1' },
+  { from: 'm', to: 's2', both: true, en: 'task 2 / result 2', es: 'tarea 2 / resultado 2' },
+  { from: 'm', to: 'sn', both: true, en: 'task N / result N', es: 'tarea N / resultado N' },
+]" />
+</div>
 
 ---
 
@@ -458,8 +640,20 @@ Master-Slave
 
 </Es>
 
-<En><img src="/images/master-slave-2-en.jpg" class="absolute mix-blend-multiply" style="left: 47.0%; top: 66.1%; width: 50.6%" /></En>
-<Es><img src="/images/master-slave-2-es.jpg" class="absolute mix-blend-multiply" style="left: 51.8%; top: 63.6%; width: 46.9%" /></Es>
+<div class="absolute right-10 bottom-6 w-[520px]">
+<DragDiagram :width="520" :height="180" :box-width="112" :legend="false" :nodes="[
+  { id: 'pb', en: 'Problem', es: 'Problema', x: 66, y: 35, kind: 'data' },
+  { id: 'm', en: 'Master', es: 'Maestro (master)', x: 260, y: 35, w: 132 },
+  { id: 'sol', en: 'Solution', es: 'Solución', x: 454, y: 35, kind: 'result' },
+  { id: 's1', en: 'Slave 1', es: 'Esclavo 1', x: 88, y: 155, kind: 'server' },
+  { id: 's2', en: 'Slave 2', es: 'Esclavo 2', x: 260, y: 155, kind: 'server' },
+  { id: 'sn', en: 'Slave N', es: 'Esclavo N', x: 431, y: 155, kind: 'server' },
+]" :links="[
+  { from: 'pb', to: 'm' }, { from: 'm', to: 'sol' },
+  { from: 'm', to: 's1', both: true }, { from: 'm', to: 'sn', both: true },
+  { from: 'm', to: 's2', both: true, en: 'tasks / results', es: 'tareas / resultados' },
+]" />
+</div>
 
 ---
 
@@ -481,15 +675,27 @@ Master-Slave
 - Ventajas
   - Computación paralela
   - Tolerancia a fallos
-- Problemas
+- Retos
   - Dificultad de coordinación entre nodos *slave*
   - Dependencia de nodo *Master*
   - Dependencia de configuración física
 
 </Es>
 
-<En><img src="/images/master-slave-3-en.jpg" class="absolute mix-blend-multiply" style="left: 50.0%; top: 68.0%; width: 47.7%" /></En>
-<Es><img src="/images/master-slave-3-es.jpg" class="absolute mix-blend-multiply" style="left: 54.1%; top: 61.4%; width: 44.5%" /></Es>
+<div class="absolute right-10 bottom-6 w-[520px]">
+<DragDiagram :width="520" :height="180" :box-width="112" :legend="false" :nodes="[
+  { id: 'pb', en: 'Problem', es: 'Problema', x: 66, y: 35, kind: 'data' },
+  { id: 'm', en: 'Master', es: 'Maestro (master)', x: 260, y: 35, w: 132 },
+  { id: 'sol', en: 'Solution', es: 'Solución', x: 454, y: 35, kind: 'result' },
+  { id: 's1', en: 'Slave 1', es: 'Esclavo 1', x: 88, y: 155, kind: 'server' },
+  { id: 's2', en: 'Slave 2', es: 'Esclavo 2', x: 260, y: 155, kind: 'server' },
+  { id: 'sn', en: 'Slave N', es: 'Esclavo N', x: 431, y: 155, kind: 'server' },
+]" :links="[
+  { from: 'pb', to: 'm' }, { from: 'm', to: 'sol' },
+  { from: 'm', to: 's1', both: true }, { from: 'm', to: 'sn', both: true },
+  { from: 'm', to: 's2', both: true, en: 'tasks / results', es: 'tareas / resultados' },
+]" />
+</div>
 
 ---
 
@@ -514,7 +720,20 @@ Master-Slave
 
 </Es>
 
-<img src="/images/master-slave-4.jpg" class="absolute mix-blend-multiply" style="left: 43.6%; top: 64.0%; width: 54.1%" />
+<div class="absolute right-10 bottom-6 w-[520px]">
+<DragDiagram :width="520" :height="180" :box-width="112" :legend="false" :nodes="[
+  { id: 'pb', en: 'Problem', es: 'Problema', x: 66, y: 35, kind: 'data' },
+  { id: 'm', en: 'Master', es: 'Maestro (master)', x: 260, y: 35, w: 132 },
+  { id: 'sol', en: 'Solution', es: 'Solución', x: 454, y: 35, kind: 'result' },
+  { id: 's1', en: 'Slave 1', es: 'Esclavo 1', x: 88, y: 155, kind: 'server' },
+  { id: 's2', en: 'Slave 2', es: 'Esclavo 2', x: 260, y: 155, kind: 'server' },
+  { id: 'sn', en: 'Slave N', es: 'Esclavo N', x: 431, y: 155, kind: 'server' },
+]" :links="[
+  { from: 'pb', to: 'm' }, { from: 'm', to: 'sol' },
+  { from: 'm', to: 's1', both: true }, { from: 'm', to: 'sn', both: true },
+  { from: 'm', to: 's2', both: true, en: 'tasks / results', es: 'tareas / resultados' },
+]" />
+</div>
 
 ---
 layout: section
@@ -560,8 +779,20 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 
 </Es>
 
-<En><img src="/images/mvc-en.jpg" class="absolute mix-blend-multiply" style="left: 30.0%; top: 50.0%; width: 68.8%" /></En>
-<Es><img src="/images/mvc-es.jpg" class="absolute mix-blend-multiply" style="left: 41.1%; top: 59.3%; width: 57.2%" /></Es>
+<div class="absolute right-10 bottom-6 w-[560px]">
+<DragDiagram :width="560" :height="290" :box-width="140" :nodes="[
+  { id: 'user', en: 'User', es: 'Usuario', x: 55, y: 130, w: 100, kind: 'human' },
+  { id: 'v1', en: 'View 1: icons', es: 'Vista 1: iconos', x: 265, y: 40, w: 140, kind: 'interface' },
+  { id: 'v2', en: 'View 2: 3D scene', es: 'Vista 2: escena 3D', x: 265, y: 130, w: 140, kind: 'interface' },
+  { id: 'c', en: 'Controller', es: 'Controlador', x: 265, y: 255, w: 140 },
+  { id: 'm', en: 'Model: cube, sphere, cone', es: 'Modelo: cubo, esfera, cono', x: 478, y: 130, w: 150, kind: 'data' },
+]" :links="[
+  { from: 'v1', to: 'user', en: 'mental model', es: 'modelo mental' }, { from: 'v2', to: 'user' },
+  { from: 'user', to: 'c', en: 'events', es: 'eventos' },
+  { from: 'c', to: 'v2', en: 'updates', es: 'actualiza' }, { from: 'c', to: 'm', en: 'updates', es: 'actualiza' },
+  { from: 'm', to: 'v1', en: 'state', es: 'estado', dashed: true }, { from: 'm', to: 'v2', dashed: true },
+]" />
+</div>
 
 ---
 
@@ -582,7 +813,20 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 
 </Es>
 
-<img src="/images/mvc-2.jpg" class="absolute mix-blend-multiply" style="left: 12.9%; top: 49.5%; width: 73.1%" />
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[620px]">
+<DragDiagram :width="620" :height="290" :box-width="140" :nodes="[
+  { id: 'user', en: 'User', es: 'Usuario', x: 57, y: 130, w: 100, kind: 'human' },
+  { id: 'v1', en: 'View 1: icons', es: 'Vista 1: iconos', x: 293, y: 40, w: 140, kind: 'interface' },
+  { id: 'v2', en: 'View 2: 3D scene', es: 'Vista 2: escena 3D', x: 293, y: 130, w: 140, kind: 'interface' },
+  { id: 'c', en: 'Controller', es: 'Controlador', x: 293, y: 255, w: 140 },
+  { id: 'm', en: 'Model: cube, sphere, cone', es: 'Modelo: cubo, esfera, cono', x: 538, y: 130, w: 150, kind: 'data' },
+]" :links="[
+  { from: 'v1', to: 'user', en: 'mental model', es: 'modelo mental' }, { from: 'v2', to: 'user' },
+  { from: 'user', to: 'c', en: 'events', es: 'eventos' },
+  { from: 'c', to: 'v2', en: 'updates', es: 'actualiza' }, { from: 'c', to: 'm', en: 'updates', es: 'actualiza' },
+  { from: 'm', to: 'v1', en: 'state', es: 'estado', dashed: true }, { from: 'm', to: 'v2', dashed: true },
+]" />
+</div>
 
 ---
 
@@ -611,8 +855,20 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 
 </Es>
 
-<En><img src="/images/mvc-3-en.jpg" class="absolute mix-blend-multiply" style="left: 42.3%; top: 59.0%; width: 56.1%" /></En>
-<Es><img src="/images/mvc-3-es.jpg" class="absolute mix-blend-multiply" style="left: 55.2%; top: 15.0%; width: 44.8%" /></Es>
+<div class="absolute right-8 bottom-6 w-[470px]">
+<DragDiagram :width="470" :height="290" :box-width="140" :legend="false" :nodes="[
+  { id: 'user', en: 'User', es: 'Usuario', x: 55, y: 130, w: 100, kind: 'human' },
+  { id: 'v1', en: 'View 1: icons', es: 'Vista 1: iconos', x: 222, y: 40, w: 140, kind: 'interface' },
+  { id: 'v2', en: 'View 2: 3D scene', es: 'Vista 2: escena 3D', x: 222, y: 130, w: 140, kind: 'interface' },
+  { id: 'c', en: 'Controller', es: 'Controlador', x: 222, y: 255, w: 140 },
+  { id: 'm', en: 'Model: cube, sphere, cone', es: 'Modelo: cubo, esfera, cono', x: 388, y: 130, w: 150, kind: 'data' },
+]" :links="[
+  { from: 'v1', to: 'user', en: 'mental model', es: 'modelo mental' }, { from: 'v2', to: 'user' },
+  { from: 'user', to: 'c', en: 'events', es: 'eventos' },
+  { from: 'c', to: 'v2', en: 'updates', es: 'actualiza' }, { from: 'c', to: 'm', en: 'updates', es: 'actualiza' },
+  { from: 'm', to: 'v1', en: 'state', es: 'estado', dashed: true }, { from: 'm', to: 'v2', dashed: true },
+]" />
+</div>
 
 ---
 
@@ -637,16 +893,29 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 
 </Es>
 
-<En><img src="/images/mvc-3-en.jpg" class="absolute mix-blend-multiply" style="left: 42.3%; top: 59.0%; width: 56.1%" /></En>
-<Es><img src="/images/mvc-4-es.jpg" class="absolute mix-blend-multiply" style="left: 54.7%; top: 54.9%; width: 43.3%" /></Es>
+<div class="absolute right-8 bottom-6 w-[470px]">
+<DragDiagram :width="470" :height="290" :box-width="140" :legend="false" :nodes="[
+  { id: 'user', en: 'User', es: 'Usuario', x: 55, y: 130, w: 100, kind: 'human' },
+  { id: 'v1', en: 'View 1: icons', es: 'Vista 1: iconos', x: 222, y: 40, w: 140, kind: 'interface' },
+  { id: 'v2', en: 'View 2: 3D scene', es: 'Vista 2: escena 3D', x: 222, y: 130, w: 140, kind: 'interface' },
+  { id: 'c', en: 'Controller', es: 'Controlador', x: 222, y: 255, w: 140 },
+  { id: 'm', en: 'Model: cube, sphere, cone', es: 'Modelo: cubo, esfera, cono', x: 388, y: 130, w: 150, kind: 'data' },
+]" :links="[
+  { from: 'v1', to: 'user', en: 'mental model', es: 'modelo mental' }, { from: 'v2', to: 'user' },
+  { from: 'user', to: 'c', en: 'events', es: 'eventos' },
+  { from: 'c', to: 'v2', en: 'updates', es: 'actualiza' }, { from: 'c', to: 'm', en: 'updates', es: 'actualiza' },
+  { from: 'm', to: 'v1', en: 'state', es: 'estado', dashed: true }, { from: 'm', to: 'v2', dashed: true },
+]" />
+</div>
 
 ---
 
 # MVC
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 47%">
+<En>
 
 - Advantages
   - Supports multiple views of the same model
@@ -657,12 +926,8 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
   - Easy to modify *look & feel*
   - Creation of generic frameworks
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 47%">
 
 - Ventajas
   - Múltiples vistas del mismo modelo
@@ -673,12 +938,32 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
     - Intercambiar *look &* *feel*
   - Potencial para creación de marcos genéricos
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - More complex development of GUIs
+  - Coupling between controllers and views
+  - Controllers and views depend on the model interface
+  - Some difficulties for GUI tools
+
+</En>
+<Es>
+
+- Retos
+  - Mayor complejidad en el desarrollo de GUIs
+  - Acoplamiento entre controladores y vistas
+  - Controladores y vistas dependen de la interfaz del modelo
+  - Dificultades con herramientas GUI
 
 </Es>
 
-<En><img src="/images/mvc-5-en.jpg" class="absolute mix-blend-multiply" style="left: 50.0%; top: 16.9%; width: 48.5%" /></En>
-<Es><img src="/images/mvc-5-es.jpg" class="absolute mix-blend-multiply" style="left: 50.0%; top: 16.9%; width: 45.0%" /></Es>
+</div>
+</div>
 
 ---
 
@@ -709,8 +994,20 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 
 </Es>
 
-<En><img src="/images/mvc-6-en.jpg" class="absolute mix-blend-multiply" style="left: 54.0%; top: 67.4%; width: 44.4%" /></En>
-<Es><img src="/images/mvc-4-es.jpg" class="absolute mix-blend-multiply" style="left: 55.2%; top: 68.6%; width: 43.3%" /></Es>
+<div class="absolute right-8 bottom-6 w-[420px]">
+<DragDiagram :width="470" :height="290" :box-width="140" :legend="false" :nodes="[
+  { id: 'user', en: 'User', es: 'Usuario', x: 55, y: 130, w: 100, kind: 'human' },
+  { id: 'v1', en: 'View 1: icons', es: 'Vista 1: iconos', x: 222, y: 40, w: 140, kind: 'interface' },
+  { id: 'v2', en: 'View 2: 3D scene', es: 'Vista 2: escena 3D', x: 222, y: 130, w: 140, kind: 'interface' },
+  { id: 'c', en: 'Controller', es: 'Controlador', x: 222, y: 255, w: 140 },
+  { id: 'm', en: 'Model: cube, sphere, cone', es: 'Modelo: cubo, esfera, cono', x: 388, y: 130, w: 150, kind: 'data' },
+]" :links="[
+  { from: 'v1', to: 'user', en: 'mental model', es: 'modelo mental' }, { from: 'v2', to: 'user' },
+  { from: 'user', to: 'c', en: 'events', es: 'eventos' },
+  { from: 'c', to: 'v2', en: 'updates', es: 'actualiza' }, { from: 'c', to: 'm', en: 'updates', es: 'actualiza' },
+  { from: 'm', to: 'v1', en: 'state', es: 'estado', dashed: true }, { from: 'm', to: 'v2', dashed: true },
+]" />
+</div>
 
 ---
 
@@ -735,7 +1032,20 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 
 </Es>
 
-<En><img src="/images/mvc-3-en.jpg" class="absolute mix-blend-multiply" style="left: 42.3%; top: 59.0%; width: 56.1%" /></En>
+<div class="absolute right-8 bottom-6 w-[520px]">
+<DragDiagram :width="520" :height="290" :box-width="140" :nodes="[
+  { id: 'user', en: 'User', es: 'Usuario', x: 55, y: 130, w: 100, kind: 'human' },
+  { id: 'v1', en: 'View 1: icons', es: 'Vista 1: iconos', x: 246, y: 40, w: 140, kind: 'interface' },
+  { id: 'v2', en: 'View 2: 3D scene', es: 'Vista 2: escena 3D', x: 246, y: 130, w: 140, kind: 'interface' },
+  { id: 'c', en: 'Controller', es: 'Controlador', x: 246, y: 255, w: 140 },
+  { id: 'm', en: 'Model: cube, sphere, cone', es: 'Modelo: cubo, esfera, cono', x: 438, y: 130, w: 150, kind: 'data' },
+]" :links="[
+  { from: 'v1', to: 'user', en: 'mental model', es: 'modelo mental' }, { from: 'v2', to: 'user' },
+  { from: 'user', to: 'c', en: 'events', es: 'eventos' },
+  { from: 'c', to: 'v2', en: 'updates', es: 'actualiza' }, { from: 'c', to: 'm', en: 'updates', es: 'actualiza' },
+  { from: 'm', to: 'v1', en: 'state', es: 'estado', dashed: true }, { from: 'm', to: 'v2', dashed: true },
+]" />
+</div>
 
 ---
 
@@ -756,8 +1066,28 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 
 </Es>
 
-<En><img src="/images/pac-en.png" class="absolute mix-blend-multiply" style="left: 15.1%; top: 48.4%; width: 72.5%" /></En>
-<Es><img src="/images/pac-es.png" class="absolute mix-blend-multiply" style="left: 15.1%; top: 48.4%; width: 72.5%" /></Es>
+<div class="absolute left-14 right-14 bottom-6">
+<DragDiagram :width="900" :height="240" :box-width="100" :nodes="[
+  { id: 'at', en: 'Abstraction', es: 'Abstracción', x: 325, y: 62, w: 108, kind: 'data' },
+  { id: 'ct', en: 'Control', es: 'Control', x: 450, y: 62, w: 100 },
+  { id: 'pt', en: 'Presentation', es: 'Presentación', x: 575, y: 62, w: 108, kind: 'interface' },
+  { id: 'al', en: 'Abstraction', es: 'Abstracción', x: 67, y: 205, w: 108, kind: 'data' },
+  { id: 'cl', en: 'Control', es: 'Control', x: 192, y: 205, w: 100 },
+  { id: 'pl', en: 'Presentation', es: 'Presentación', x: 317, y: 205, w: 108, kind: 'interface' },
+  { id: 'ar', en: 'Abstraction', es: 'Abstracción', x: 583, y: 205, w: 108, kind: 'data' },
+  { id: 'cr', en: 'Control', es: 'Control', x: 708, y: 205, w: 100 },
+  { id: 'pr', en: 'Presentation', es: 'Presentación', x: 833, y: 205, w: 108, kind: 'interface' },
+]" :links="[
+  { from: 'ct', to: 'at', both: true }, { from: 'ct', to: 'pt', both: true },
+  { from: 'cl', to: 'al', both: true }, { from: 'cl', to: 'pl', both: true },
+  { from: 'cr', to: 'ar', both: true }, { from: 'cr', to: 'pr', both: true },
+  { from: 'ct', to: 'cl', both: true }, { from: 'ct', to: 'cr', both: true },
+]" :groups="[
+  { id: 'gt', en: 'PAC agent', es: 'Agente PAC', nodes: ['at', 'ct', 'pt'] },
+  { id: 'gl', en: 'PAC agent', es: 'Agente PAC', nodes: ['al', 'cl', 'pl'] },
+  { id: 'gr', en: 'PAC agent', es: 'Agente PAC', nodes: ['ar', 'cr', 'pr'] },
+]" />
+</div>
 
 ---
 
@@ -799,16 +1129,16 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 
 </Es>
 
-<En><img src="/images/pac-3-en.jpg" class="absolute mix-blend-multiply" style="left: 48.7%; top: 15.0%; width: 51.1%" /></En>
-<Es><img src="/images/pac-3-es.jpg" class="absolute mix-blend-multiply" style="left: 48.7%; top: 15.0%; width: 51.3%" /></Es>
+
 
 ---
 
 # PAC
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 47%">
+<En>
 
 - Advantages
   - Separation of concerns
@@ -818,12 +1148,8 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
   - Multitask
     - Agents can reside in different threads, processes or machines
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 47%">
 
 - Ventajas
   - Separación de responsabilidades
@@ -832,12 +1158,40 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
   - Multitarea
     - Los agentes pueden ejecutarse en paralelo
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - Complexity of the system
+    - Too many agents create a complex structure that is difficult to maintain
+  - Complexity of the control components
+    - The control components handle the communication
+    - Their quality is essential for the quality of the system
+  - Performance
+    - Communication overhead between agents
+
+</En>
+<Es>
+
+- Retos
+  - Complejidad del sistema
+    - Demasiados agentes generan una estructura compleja y difícil de mantener
+  - Complejidad de los componentes de control
+    - Los componentes de control gestionan la comunicación
+    - Su calidad es fundamental para la calidad del sistema
+  - Rendimiento
+    - Sobrecarga de comunicación entre agentes
 
 </Es>
 
-<En><img src="/images/pac-4-en.jpg" class="absolute mix-blend-multiply" style="left: 48.7%; top: 15.0%; width: 51.4%" /></En>
-<Es><img src="/images/pac-4-es.jpg" class="absolute mix-blend-multiply" style="left: 3.9%; top: 16.9%; width: 95.1%" /></Es>
+</div>
+</div>
+
+
 
 ---
 
@@ -850,9 +1204,10 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
   - Mobile robots
   - Drupal is based on PAC
 - Relationships
-  - This patterns is related with MVC
-    - MVC has no agent hierarchy
-  - This pattern was re-discovered as Hierarchical MVC
+  - This pattern is related to MVC
+    - In MVC, the presentation component is split into view and controller
+    - MVC has no control components and no agent hierarchy
+  - This pattern was rediscovered as Hierarchical MVC
 
 </En>
 <Es>
@@ -860,6 +1215,7 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 - Aplicaciones
   - Sistema de monitorización de redes
   - Robots móviles
+  - Drupal se basa en PAC
 - Relaciones
   - Relacionado con MVC
     - En MVC el componente de Presentación se separa en Vista y Controlador
@@ -868,7 +1224,28 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 
 </Es>
 
-<Es><img src="/images/pac-5-es.jpg" class="absolute mix-blend-multiply" style="left: 45.8%; top: 15.0%; width: 52.5%" /></Es>
+<div class="absolute right-8 bottom-6 w-[560px]">
+<DragDiagram :width="800" :height="240" :box-width="100" :legend="false" :nodes="[
+  { id: 'at', en: 'Abstraction', es: 'Abstracción', x: 275, y: 62, w: 108, kind: 'data' },
+  { id: 'ct', en: 'Control', es: 'Control', x: 400, y: 62, w: 100 },
+  { id: 'pt', en: 'Presentation', es: 'Presentación', x: 525, y: 62, w: 108, kind: 'interface' },
+  { id: 'al', en: 'Abstraction', es: 'Abstracción', x: 67, y: 205, w: 108, kind: 'data' },
+  { id: 'cl', en: 'Control', es: 'Control', x: 192, y: 205, w: 100 },
+  { id: 'pl', en: 'Presentation', es: 'Presentación', x: 317, y: 205, w: 108, kind: 'interface' },
+  { id: 'ar', en: 'Abstraction', es: 'Abstracción', x: 483, y: 205, w: 108, kind: 'data' },
+  { id: 'cr', en: 'Control', es: 'Control', x: 608, y: 205, w: 100 },
+  { id: 'pr', en: 'Presentation', es: 'Presentación', x: 733, y: 205, w: 108, kind: 'interface' },
+]" :links="[
+  { from: 'ct', to: 'at', both: true }, { from: 'ct', to: 'pt', both: true },
+  { from: 'cl', to: 'al', both: true }, { from: 'cl', to: 'pl', both: true },
+  { from: 'cr', to: 'ar', both: true }, { from: 'cr', to: 'pr', both: true },
+  { from: 'ct', to: 'cl', both: true }, { from: 'ct', to: 'cr', both: true },
+]" :groups="[
+  { id: 'gt', en: 'PAC agent', es: 'Agente PAC', nodes: ['at', 'ct', 'pt'] },
+  { id: 'gl', en: 'PAC agent', es: 'Agente PAC', nodes: ['al', 'cl', 'pl'] },
+  { id: 'gr', en: 'PAC agent', es: 'Agente PAC', nodes: ['ar', 'cr', 'pr'] },
+]" />
+</div>
 
 ---
 layout: section
@@ -908,8 +1285,16 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<En><img src="/images/shared-data-en.png" class="absolute mix-blend-multiply" style="left: 25.4%; top: 58.8%; width: 49.9%" /></En>
-<Es><img src="/images/shared-data-es.png" class="absolute mix-blend-multiply" style="left: 25.4%; top: 58.8%; width: 49.9%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[700px]">
+<DragDiagram :width="760" :height="170" :box-width="130" :nodes="[
+  { id: 'sd', en: 'Shared data', es: 'Datos compartidos', x: 380, y: 30, w: 160, kind: 'data' },
+  { id: 'c1', en: 'Component 1', es: 'Componente 1', x: 75, y: 145 },
+  { id: 'c2', en: 'Component 2', es: 'Componente 2', x: 380, y: 145 },
+  { id: 'cn', en: 'Component N', es: 'Componente N', x: 685, y: 145 },
+]" :links="[
+  { from: 'c1', to: 'sd', both: true }, { from: 'c2', to: 'sd', both: true, en: 'read / write', es: 'leer / escribir' }, { from: 'cn', to: 'sd', both: true },
+]" />
+</div>
 
 ---
 
@@ -934,8 +1319,16 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<En><img src="/images/shared-data-2-en.png" class="absolute mix-blend-multiply" style="left: 36.7%; top: 69.7%; width: 49.9%" /></En>
-<Es><img src="/images/shared-data-2-es.jpg" class="absolute mix-blend-multiply" style="left: 48.1%; top: 68.9%; width: 49.8%" /></Es>
+<div class="absolute right-10 bottom-6 w-[560px]">
+<DragDiagram :width="600" :height="170" :box-width="130" :legend="false" :nodes="[
+  { id: 'sd', en: 'Shared data', es: 'Datos compartidos', x: 300, y: 30, w: 160, kind: 'data' },
+  { id: 'c1', en: 'Component 1', es: 'Componente 1', x: 75, y: 145 },
+  { id: 'c2', en: 'Component 2', es: 'Componente 2', x: 300, y: 145 },
+  { id: 'cn', en: 'Component N', es: 'Componente N', x: 525, y: 145 },
+]" :links="[
+  { from: 'c1', to: 'sd', both: true }, { from: 'c2', to: 'sd', both: true, en: 'read / write', es: 'leer / escribir' }, { from: 'cn', to: 'sd', both: true },
+]" />
+</div>
 
 ---
 
@@ -960,30 +1353,36 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<En><img src="/images/shared-data-3-en.jpg" class="absolute mix-blend-multiply" style="left: 45.4%; top: 68.9%; width: 49.9%" /></En>
-<Es><img src="/images/shared-data-3-es.jpg" class="absolute mix-blend-multiply" style="left: 47.2%; top: 66.9%; width: 49.8%" /></Es>
+<div class="absolute right-10 bottom-6 w-[560px]">
+<DragDiagram :width="600" :height="170" :box-width="130" :legend="false" :nodes="[
+  { id: 'sd', en: 'Shared data', es: 'Datos compartidos', x: 300, y: 30, w: 160, kind: 'data' },
+  { id: 'c1', en: 'Component 1', es: 'Componente 1', x: 75, y: 145 },
+  { id: 'c2', en: 'Component 2', es: 'Componente 2', x: 300, y: 145 },
+  { id: 'cn', en: 'Component N', es: 'Componente N', x: 525, y: 145 },
+]" :links="[
+  { from: 'c1', to: 'sd', both: true }, { from: 'c2', to: 'sd', both: true, en: 'read / write', es: 'leer / escribir' }, { from: 'cn', to: 'sd', both: true },
+]" />
+</div>
 
 ---
 
 # <T en="Shared data" es="Datos compartidos" />
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 44%">
+<En>
 
 - Advantages
   - Independent components
     - They don't need to be aware of the existence of other components
+  - It facilitates the communication between components
   - Data consistency
     - Centralized global state
     - Unique *Backup* of all the system state
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 47%">
 
 - Ventajas
   - Componentes independientes
@@ -993,12 +1392,40 @@ Datos compartidos · Blackboard · Basados en reglas
     - Estado global centralizado
     - *Backup* único de todo el sistema
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - Single point of failure
+    - A failure in the central repository can affect the whole system
+    - It can be difficult to distribute the central data
+  - Possible bottleneck
+    - Inefficient communication
+    - Problems for scalability
+  - Synchronization to access the shared data
+
+</En>
+<Es>
+
+- Retos
+  - Punto único de fallo
+    - Un fallo en el repositorio central puede afectar a todo el sistema
+    - Distribuir los datos centrales puede ser difícil
+  - Posible cuello de botella
+    - Comunicación ineficiente
+    - Problemas de escalabilidad
+  - Sincronización para acceder a los datos compartidos
 
 </Es>
 
-<En><img src="/images/shared-data-4-en.jpg" class="absolute mix-blend-multiply" style="left: 50.8%; top: 15.0%; width: 48.1%" /></En>
-<Es><img src="/images/shared-data-4-es.jpg" class="absolute mix-blend-multiply" style="left: 51.3%; top: 15.0%; width: 46.8%" /></Es>
+</div>
+</div>
+
+
 
 ---
 
@@ -1027,8 +1454,16 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<En><img src="/images/shared-data-3-en.jpg" class="absolute mix-blend-multiply" style="left: 48.1%; top: 69.2%; width: 49.9%" /></En>
-<Es><img src="/images/shared-data-5-es.jpg" class="absolute mix-blend-multiply" style="left: 55.9%; top: 74.4%; width: 42.2%" /></Es>
+<div class="absolute right-10 bottom-6 w-[500px]">
+<DragDiagram :width="560" :height="170" :box-width="130" :legend="false" :nodes="[
+  { id: 'sd', en: 'Shared data', es: 'Datos compartidos', x: 280, y: 30, w: 160, kind: 'data' },
+  { id: 'c1', en: 'Component 1', es: 'Componente 1', x: 75, y: 145 },
+  { id: 'c2', en: 'Component 2', es: 'Componente 2', x: 280, y: 145 },
+  { id: 'cn', en: 'Component N', es: 'Componente N', x: 485, y: 145 },
+]" :links="[
+  { from: 'c1', to: 'sd', both: true }, { from: 'c2', to: 'sd', both: true, en: 'read / write', es: 'leer / escribir' }, { from: 'cn', to: 'sd', both: true },
+]" />
+</div>
 
 ---
 
@@ -1051,8 +1486,19 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<En><img src="/images/blackboard-en.png" class="absolute mix-blend-multiply" style="left: 16.5%; top: 64.2%; width: 68.3%" /></En>
-<Es><img src="/images/blackboard-es.png" class="absolute mix-blend-multiply" style="left: 16.5%; top: 64.2%; width: 68.3%" /></Es>
+<div class="absolute left-14 right-14 bottom-6">
+<DragDiagram :width="900" :height="200" :box-width="130" :nodes="[
+  { id: 'bb', en: 'Blackboard', es: 'Pizarra (blackboard)', x: 324, y: 30, w: 170, kind: 'data' },
+  { id: 'k1', en: 'Knowledge source 1', es: 'Fuente de conocimiento 1', x: 79, y: 164 },
+  { id: 'k2', en: 'Knowledge source 2', es: 'Fuente de conocimiento 2', x: 324, y: 164 },
+  { id: 'kn', en: 'Knowledge source N', es: 'Fuente de conocimiento N', x: 583, y: 164 },
+  { id: 'ctl', en: 'Control', es: 'Control', x: 825, y: 30, kind: 'decision' },
+]" :links="[
+  { from: 'k1', to: 'bb', both: true }, { from: 'k2', to: 'bb', both: true, en: 'partial solutions', es: 'soluciones parciales' }, { from: 'kn', to: 'bb', both: true },
+  { from: 'ctl', to: 'bb', en: 'checks', es: 'comprueba', dashed: true },
+  { from: 'ctl', to: 'kn', en: 'activates', es: 'activa', dashed: true },
+]" />
+</div>
 
 ---
 
@@ -1075,8 +1521,19 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<En><img src="/images/blackboard-2-en.png" class="absolute mix-blend-multiply" style="left: 16.5%; top: 64.2%; width: 68.3%" /></En>
-<Es><img src="/images/blackboard-es.png" class="absolute mix-blend-multiply" style="left: 16.5%; top: 64.2%; width: 68.3%" /></Es>
+<div class="absolute left-14 right-14 bottom-6">
+<DragDiagram :width="900" :height="200" :box-width="130" :legend="false" :nodes="[
+  { id: 'bb', en: 'Blackboard', es: 'Pizarra (blackboard)', x: 324, y: 30, w: 170, kind: 'data' },
+  { id: 'k1', en: 'Knowledge source 1', es: 'Fuente de conocimiento 1', x: 79, y: 164 },
+  { id: 'k2', en: 'Knowledge source 2', es: 'Fuente de conocimiento 2', x: 324, y: 164 },
+  { id: 'kn', en: 'Knowledge source N', es: 'Fuente de conocimiento N', x: 583, y: 164 },
+  { id: 'ctl', en: 'Control', es: 'Control', x: 825, y: 30, kind: 'decision' },
+]" :links="[
+  { from: 'k1', to: 'bb', both: true }, { from: 'k2', to: 'bb', both: true, en: 'partial solutions', es: 'soluciones parciales' }, { from: 'kn', to: 'bb', both: true },
+  { from: 'ctl', to: 'bb', en: 'checks', es: 'comprueba', dashed: true },
+  { from: 'ctl', to: 'kn', en: 'activates', es: 'activa', dashed: true },
+]" />
+</div>
 
 ---
 
@@ -1099,16 +1556,28 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<En><img src="/images/blackboard-2-en.png" class="absolute mix-blend-multiply" style="left: 16.5%; top: 64.2%; width: 68.3%" /></En>
-<Es><img src="/images/blackboard-es.png" class="absolute mix-blend-multiply" style="left: 16.5%; top: 64.2%; width: 68.3%" /></Es>
+<div class="absolute left-14 right-14 bottom-6">
+<DragDiagram :width="900" :height="200" :box-width="130" :legend="false" :nodes="[
+  { id: 'bb', en: 'Blackboard', es: 'Pizarra (blackboard)', x: 324, y: 30, w: 170, kind: 'data' },
+  { id: 'k1', en: 'Knowledge source 1', es: 'Fuente de conocimiento 1', x: 79, y: 164 },
+  { id: 'k2', en: 'Knowledge source 2', es: 'Fuente de conocimiento 2', x: 324, y: 164 },
+  { id: 'kn', en: 'Knowledge source N', es: 'Fuente de conocimiento N', x: 583, y: 164 },
+  { id: 'ctl', en: 'Control', es: 'Control', x: 825, y: 30, kind: 'decision' },
+]" :links="[
+  { from: 'k1', to: 'bb', both: true }, { from: 'k2', to: 'bb', both: true, en: 'partial solutions', es: 'soluciones parciales' }, { from: 'kn', to: 'bb', both: true },
+  { from: 'ctl', to: 'bb', en: 'checks', es: 'comprueba', dashed: true },
+  { from: 'ctl', to: 'kn', en: 'activates', es: 'activa', dashed: true },
+]" />
+</div>
 
 ---
 
 # Blackboard
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 45%">
+<En>
 
 - Advantages
   - Experimentability
@@ -1118,12 +1587,8 @@ Datos compartidos · Blackboard · Basados en reglas
     - Knowledge sources can be reused
   - Fault tolerance
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 46%">
 
 - Ventajas
   - Experimentación
@@ -1133,12 +1598,42 @@ Datos compartidos · Blackboard · Basados en reglas
     - Fuentes de conocimiento reutilizables
   - Tolerancia a fallos
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - Debugging
+    - No guarantee that the system finds the right solution
+    - It is difficult to define the control strategy
+  - Performance
+    - It may need to review incorrect hypotheses
+  - High development cost
+    - Implementation of parallelism
+    - Access to the blackboard must be synchronized
+
+</En>
+<Es>
+
+- Retos
+  - Depuración
+    - No hay garantía de que el sistema encuentre la solución correcta
+    - Es difícil definir la estrategia de control
+  - Rendimiento
+    - Puede necesitar revisar hipótesis incorrectas
+  - Alto coste de desarrollo
+    - Implementación del paralelismo
+    - El acceso al *blackboard* debe sincronizarse
 
 </Es>
 
-<En><img src="/images/blackboard-3-en.jpg" class="absolute mix-blend-multiply" style="left: 48.2%; top: 19.8%; width: 50.9%" /></En>
-<Es><img src="/images/blackboard-3-es.jpg" class="absolute mix-blend-multiply" style="left: 48.1%; top: 15.0%; width: 50.5%" /></Es>
+</div>
+</div>
+
+
 
 ---
 
@@ -1165,8 +1660,19 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<En><img src="/images/blackboard-4-en.jpg" class="absolute mix-blend-multiply" style="left: 39.4%; top: 15.0%; width: 60.6%" /></En>
-<Es><img src="/images/blackboard-4-es.png" class="absolute mix-blend-multiply" style="left: 36.0%; top: 15.0%; width: 64.0%" /></Es>
+<div class="absolute right-10 bottom-6 w-[560px]">
+<DragDiagram :width="700" :height="200" :box-width="130" :legend="false" :nodes="[
+  { id: 'bb', en: 'Blackboard', es: 'Pizarra (blackboard)', x: 252, y: 30, w: 170, kind: 'data' },
+  { id: 'k1', en: 'Knowledge source 1', es: 'Fuente de conocimiento 1', x: 79, y: 164 },
+  { id: 'k2', en: 'Knowledge source 2', es: 'Fuente de conocimiento 2', x: 252, y: 164 },
+  { id: 'kn', en: 'Knowledge source N', es: 'Fuente de conocimiento N', x: 439, y: 164 },
+  { id: 'ctl', en: 'Control', es: 'Control', x: 625, y: 30, kind: 'decision' },
+]" :links="[
+  { from: 'k1', to: 'bb', both: true }, { from: 'k2', to: 'bb', both: true, en: 'partial solutions', es: 'soluciones parciales' }, { from: 'kn', to: 'bb', both: true },
+  { from: 'ctl', to: 'bb', en: 'checks', es: 'comprueba', dashed: true },
+  { from: 'ctl', to: 'kn', en: 'activates', es: 'activa', dashed: true },
+]" />
+</div>
 
 ---
 
@@ -1187,10 +1693,16 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<En><img src="/images/rule-based-systems-en.png" class="absolute mix-blend-multiply" style="left: 53.7%; top: 43.5%; width: 23.9%" /></En>
-<Es><img src="/images/rule-based-systems-es.png" class="absolute mix-blend-multiply" style="left: 26.7%; top: 56.7%; width: 23.9%" /></Es>
-<En><img src="/images/rule-based-systems-2-en.png" class="absolute mix-blend-multiply" style="left: 77.6%; top: 52.4%; width: 15.8%" /></En>
-<Es><img src="/images/rule-based-systems-2-es.png" class="absolute mix-blend-multiply" style="left: 50.7%; top: 65.1%; width: 15.8%" /></Es>
+<div class="absolute right-12 bottom-6 w-[560px]">
+<DragDiagram :width="560" :height="200" :box-width="150" :nodes="[
+  { id: 'kb', en: 'Knowledge base: rules + facts', es: 'Base de conocimiento: reglas + hechos', x: 110, y: 35, w: 190, kind: 'data' },
+  { id: 'ie', en: 'Inference engine', es: 'Motor de inferencia', x: 110, y: 165, w: 170 },
+  { id: 'ui', en: 'User interface', es: 'Interfaz de usuario', x: 470, y: 100, kind: 'interface' },
+]" :links="[
+  { from: 'ie', to: 'kb', en: 'reads, adds facts', es: 'lee, añade hechos' },
+  { from: 'ui', to: 'ie', en: 'queries', es: 'consultas' },
+]" />
+</div>
 
 ---
 
@@ -1213,10 +1725,16 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<En><img src="/images/rule-based-systems-3-en.png" class="absolute mix-blend-multiply" style="left: 45.0%; top: 66.8%; width: 23.9%" /></En>
-<Es><img src="/images/rule-based-systems-3-es.png" class="absolute mix-blend-multiply" style="left: 46.5%; top: 69.7%; width: 17.7%" /></Es>
-<En><img src="/images/rule-based-systems-4-en.png" class="absolute mix-blend-multiply" style="left: 69.0%; top: 75.5%; width: 15.8%" /></En>
-<Es><img src="/images/rule-based-systems-4-es.png" class="absolute mix-blend-multiply" style="left: 70.5%; top: 78.0%; width: 15.8%" /></Es>
+<div class="absolute right-12 bottom-6 w-[520px]">
+<DragDiagram :width="560" :height="200" :box-width="150" :legend="false" :nodes="[
+  { id: 'kb', en: 'Knowledge base: rules + facts', es: 'Base de conocimiento: reglas + hechos', x: 110, y: 35, w: 190, kind: 'data' },
+  { id: 'ie', en: 'Inference engine', es: 'Motor de inferencia', x: 110, y: 165, w: 170 },
+  { id: 'ui', en: 'User interface', es: 'Interfaz de usuario', x: 470, y: 100, kind: 'interface' },
+]" :links="[
+  { from: 'ie', to: 'kb', en: 'reads, adds facts', es: 'lee, añade hechos' },
+  { from: 'ui', to: 'ie', en: 'queries', es: 'consultas' },
+]" />
+</div>
 
 ---
 
@@ -1235,6 +1753,7 @@ Datos compartidos · Blackboard · Basados en reglas
 <Es>
 
 - Restricciones:
+  - El conocimiento del dominio está en la base de conocimiento
   - Base de conocimiento declarativa
     - Se basa en reglas del tipo:
       - IF *antecedentes* THEN *consecuente*
@@ -1242,18 +1761,25 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<En><img src="/images/rule-based-systems-5-en.png" class="absolute mix-blend-multiply" style="left: 44.8%; top: 66.6%; width: 24.1%" /></En>
-<Es><img src="/images/rule-based-systems-5-es.png" class="absolute mix-blend-multiply" style="left: 46.5%; top: 68.7%; width: 23.9%" /></Es>
-<En><img src="/images/rule-based-systems-4-en.png" class="absolute mix-blend-multiply" style="left: 69.0%; top: 75.5%; width: 15.8%" /></En>
-<Es><img src="/images/rule-based-systems-6-es.png" class="absolute mix-blend-multiply" style="left: 70.5%; top: 76.8%; width: 15.8%" /></Es>
+<div class="absolute right-12 bottom-6 w-[520px]">
+<DragDiagram :width="560" :height="200" :box-width="150" :legend="false" :nodes="[
+  { id: 'kb', en: 'Knowledge base: rules + facts', es: 'Base de conocimiento: reglas + hechos', x: 110, y: 35, w: 190, kind: 'data' },
+  { id: 'ie', en: 'Inference engine', es: 'Motor de inferencia', x: 110, y: 165, w: 170 },
+  { id: 'ui', en: 'User interface', es: 'Interfaz de usuario', x: 470, y: 100, kind: 'interface' },
+]" :links="[
+  { from: 'ie', to: 'kb', en: 'reads, adds facts', es: 'lee, añade hechos' },
+  { from: 'ui', to: 'ie', en: 'queries', es: 'consultas' },
+]" />
+</div>
 
 ---
 
 # <T en="Rule based systems" es="Sistemas basados en reglas" />
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 48%">
+<En>
 
 - Advantages
   - Maintainability
@@ -1264,12 +1790,8 @@ Datos compartidos · Blackboard · Basados en reglas
     - Domain knowledge
   - Reusability
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 47%">
 
 - Ventajas
   - Mantenibilidad
@@ -1280,12 +1802,38 @@ Datos compartidos · Blackboard · Basados en reglas
     - Conocimiento del dominio
   - Reutilización
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - Debugging
+  - Performance
+  - Creation and maintenance of rules
+    - Introspection
+    - Automatic learning of rules
+    - Update of rules at runtime
+
+</En>
+<Es>
+
+- Retos
+  - Depuración
+  - Rendimiento
+  - Creación y mantenimiento de reglas
+    - Introspección
+    - Aprendizaje automático de reglas
+    - Actualización de reglas en tiempo de ejecución
 
 </Es>
 
-<En><img src="/images/rule-based-systems-7-en.png" class="absolute mix-blend-multiply" style="left: 49.9%; top: 20.1%; width: 44.7%" /></En>
-<Es><img src="/images/rule-based-systems-7-es.png" class="absolute mix-blend-multiply" style="left: 55.0%; top: 15.0%; width: 45.0%" /></Es>
+</div>
+</div>
+
+
 
 ---
 
@@ -1316,7 +1864,16 @@ Datos compartidos · Blackboard · Basados en reglas
 
 </Es>
 
-<Es><img src="/images/rule-based-systems-8-es.png" class="absolute mix-blend-multiply" style="left: 57.2%; top: 17.6%; width: 40.0%" /></Es>
+<div class="absolute right-12 bottom-6 w-[480px]">
+<DragDiagram :width="520" :height="200" :box-width="150" :legend="false" :nodes="[
+  { id: 'kb', en: 'Knowledge base: rules + facts', es: 'Base de conocimiento: reglas + hechos', x: 110, y: 35, w: 190, kind: 'data' },
+  { id: 'ie', en: 'Inference engine', es: 'Motor de inferencia', x: 110, y: 165, w: 170 },
+  { id: 'ui', en: 'User interface', es: 'Interfaz de usuario', x: 430, y: 100, kind: 'interface' },
+]" :links="[
+  { from: 'ie', to: 'kb', en: 'reads, adds facts', es: 'lee, añade hechos' },
+  { from: 'ui', to: 'ie', en: 'queries', es: 'consultas' },
+]" />
+</div>
 
 ---
 layout: section
@@ -1354,8 +1911,15 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/call-return-en.png" class="absolute mix-blend-multiply" style="left: 31.3%; top: 77.6%; width: 41.2%" /></En>
-<Es><img src="/images/call-return-es.png" class="absolute mix-blend-multiply" style="left: 52.3%; top: 36.0%; width: 41.2%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[560px]">
+<DragDiagram :width="560" :height="110" :box-width="150" :nodes="[
+  { id: 'a', en: 'Component A', es: 'Componente A', x: 90, y: 55 },
+  { id: 'b', en: 'Component B', es: 'Componente B', x: 470, y: 55 },
+]" :links="[
+  { from: 'a', to: 'b', en: 'call', es: 'llamada', curve: 22 },
+  { from: 'b', to: 'a', en: 'return', es: 'retorno', curve: 22 },
+]" />
+</div>
 
 ---
 
@@ -1382,7 +1946,15 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<img src="/images/call-return-2.png" class="absolute mix-blend-multiply" style="left: 31.3%; top: 77.6%; width: 41.2%" />
+<div class="absolute right-12 bottom-6 w-[500px]">
+<DragDiagram :width="560" :height="110" :box-width="150" :legend="false" :nodes="[
+  { id: 'a', en: 'Component A', es: 'Componente A', x: 90, y: 55 },
+  { id: 'b', en: 'Component B', es: 'Componente B', x: 470, y: 55 },
+]" :links="[
+  { from: 'a', to: 'b', en: 'call', es: 'llamada', curve: 22 },
+  { from: 'b', to: 'a', en: 'return', es: 'retorno', curve: 22 },
+]" />
+</div>
 
 ---
 
@@ -1404,7 +1976,7 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 - Ventajas
   - Sencillo de implementar
-- Problemas
+- Retos
   - Problemas para ejecución concurrente
     - Componente queda bloqueado esperando respuesta
       - Puede estar ocupando recursos generando bloqueos
@@ -1436,8 +2008,17 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/client-server-en.jpg" class="absolute mix-blend-multiply" style="left: 37.8%; top: 60.0%; width: 47.9%" /></En>
-<Es><img src="/images/client-server-es.jpg" class="absolute mix-blend-multiply" style="left: 38.2%; top: 60.0%; width: 47.5%" /></Es>
+<div class="absolute right-12 bottom-6 w-[560px]">
+<DragDiagram :width="600" :height="150" :box-width="130" :nodes="[
+  { id: 'c', en: 'Client', es: 'Cliente', x: 80, y: 75, kind: 'device' },
+  { id: 's', en: 'Server', es: 'Servidor', x: 480, y: 75, kind: 'server' },
+]" :links="[
+  { from: 'c', to: 's', en: 'request', es: 'petición', curve: 24 },
+  { from: 's', to: 'c', en: 'response', es: 'respuesta', curve: 24 },
+]" :groups="[
+  { id: 'net', en: 'Network', es: 'Red', nodes: ['s'] },
+]" />
+</div>
 
 ---
 
@@ -1460,8 +2041,17 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/client-server-en.jpg" class="absolute mix-blend-multiply" style="left: 37.8%; top: 60.0%; width: 47.9%" /></En>
-<Es><img src="/images/client-server-2-es.jpg" class="absolute mix-blend-multiply" style="left: 38.2%; top: 60.0%; width: 47.5%" /></Es>
+<div class="absolute right-12 bottom-6 w-[520px]">
+<DragDiagram :width="600" :height="150" :box-width="130" :legend="false" :nodes="[
+  { id: 'c', en: 'Client', es: 'Cliente', x: 80, y: 75, kind: 'device' },
+  { id: 's', en: 'Server', es: 'Servidor', x: 480, y: 75, kind: 'server' },
+]" :links="[
+  { from: 'c', to: 's', en: 'request', es: 'petición', curve: 24 },
+  { from: 's', to: 'c', en: 'response', es: 'respuesta', curve: 24 },
+]" :groups="[
+  { id: 'net', en: 'Network', es: 'Red', nodes: ['s'] },
+]" />
+</div>
 
 ---
 
@@ -1488,20 +2078,30 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/client-server-en.jpg" class="absolute mix-blend-multiply" style="left: 37.8%; top: 60.0%; width: 47.9%" /></En>
-<Es><img src="/images/client-server-3-es.jpg" class="absolute mix-blend-multiply" style="left: 38.2%; top: 69.3%; width: 38.9%" /></Es>
+<div class="absolute right-12 bottom-6 w-[520px]">
+<DragDiagram :width="600" :height="150" :box-width="130" :legend="false" :nodes="[
+  { id: 'c', en: 'Client', es: 'Cliente', x: 80, y: 75, kind: 'device' },
+  { id: 's', en: 'Server', es: 'Servidor', x: 480, y: 75, kind: 'server' },
+]" :links="[
+  { from: 'c', to: 's', en: 'request', es: 'petición', curve: 24 },
+  { from: 's', to: 'c', en: 'response', es: 'respuesta', curve: 24 },
+]" :groups="[
+  { id: 'net', en: 'Network', es: 'Red', nodes: ['s'] },
+]" />
+</div>
 
 ---
 
 # <T en="Client-Server" es="Cliente-Servidor" />
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 45%">
+<En>
 
 - Advantages
   - Distribution
-- Servers can be distributed
+    - Servers can be distributed
   - Low coupling
     - Separation of functionality between clients/servers
     - Independent development
@@ -1510,12 +2110,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
     - Functionality available to all clients
     - But not all the servers need to offer all functionality
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 48%">
 
 - Ventajas
   - Servidores pueden estar distribuidos
@@ -1525,12 +2121,38 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
   - Funcionalidad general disponible para todos los clientes
     - Aunque no todos los servidores deben ofrecer toda la funcionalidad
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - Each server can be a single point of failure
+    - Server attacks
+  - Unpredictable performance
+    - Dependency on the system and the network
+    - Problems when servers belong to other organizations
+      - How can we guarantee the quality of service?
+
+</En>
+<Es>
+
+- Retos
+  - Cada servidor puede ser un punto único de fallo
+    - Ataques a servidores
+  - Rendimiento impredecible
+    - Dependencia del sistema y de la red
+    - Problemas cuando los servidores pertenecen a otras organizaciones
+      - ¿Cómo se garantiza la calidad de servicio?
 
 </Es>
 
-<En><img src="/images/client-server-4-en.png" class="absolute mix-blend-multiply" style="left: 47.7%; top: 20.2%; width: 51.1%" /></En>
-<Es><img src="/images/client-server-4-es.jpg" class="absolute mix-blend-multiply" style="left: 49.9%; top: 20.1%; width: 46.5%" /></Es>
+</div>
+</div>
+
+
 
 ---
 
@@ -1553,7 +2175,17 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<Es><img src="/images/client-server-3-es.jpg" class="absolute mix-blend-multiply" style="left: 38.2%; top: 69.3%; width: 38.9%" /></Es>
+<div class="absolute right-12 bottom-6 w-[520px]">
+<DragDiagram :width="600" :height="150" :box-width="130" :legend="false" :nodes="[
+  { id: 'c', en: 'Client', es: 'Cliente', x: 80, y: 75, kind: 'device' },
+  { id: 's', en: 'Server', es: 'Servidor', x: 480, y: 75, kind: 'server' },
+]" :links="[
+  { from: 'c', to: 's', en: 'request', es: 'petición', curve: 24 },
+  { from: 's', to: 'c', en: 'response', es: 'respuesta', curve: 24 },
+]" :groups="[
+  { id: 'net', en: 'Network', es: 'Red', nodes: ['s'] },
+]" />
+</div>
 
 ---
 
@@ -1574,8 +2206,17 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/client-server-stateless-en.jpg" class="absolute mix-blend-multiply" style="left: 38.2%; top: 60.0%; width: 47.5%" /></En>
-<Es><img src="/images/client-server-2-es.jpg" class="absolute mix-blend-multiply" style="left: 38.2%; top: 60.0%; width: 47.5%" /></Es>
+<div class="absolute right-12 bottom-6 w-[520px]">
+<DragDiagram :width="600" :height="150" :box-width="130" :legend="false" :nodes="[
+  { id: 'c', en: 'Client', es: 'Cliente', x: 80, y: 75, kind: 'device' },
+  { id: 's', en: 'Server', es: 'Servidor', x: 480, y: 75, kind: 'server' },
+]" :links="[
+  { from: 'c', to: 's', en: 'query', es: 'consulta', curve: 24 },
+  { from: 's', to: 'c', en: 'answer', es: 'respuesta', curve: 24 },
+]" :groups="[
+  { id: 'net', en: 'Network', es: 'Red', nodes: ['s'] },
+]" />
+</div>
 
 ---
 
@@ -1595,7 +2236,7 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 - Ventajas
   - Escalabilidad
-- Problemas
+- Retos
   - Gestión del estado de la aplicación
     - Cliente debe recordar peticiones
     - Estrategias mantener información entre peticiones
@@ -1621,8 +2262,23 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/replicated-server-en.jpg" class="absolute mix-blend-multiply" style="left: 23.4%; top: 47.4%; width: 56.9%" /></En>
-<Es><img src="/images/replicated-server-es.jpg" class="absolute mix-blend-multiply" style="left: 23.4%; top: 49.3%; width: 56.9%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[620px]">
+<DragDiagram :width="640" :height="230" :box-width="120" :nodes="[
+  { id: 'c', en: 'Client', es: 'Cliente', x: 70, y: 115, kind: 'device' },
+  { id: 'as', en: 'Abstract server', es: 'Servidor abstracto', x: 300, y: 115, w: 130, kind: 'interface' },
+  { id: 's1', en: 'Server 1', es: 'Servidor 1', x: 540, y: 45, kind: 'server' },
+  { id: 's2', en: 'Server 2', es: 'Servidor 2', x: 540, y: 115, kind: 'server' },
+  { id: 's3', en: 'Server 3', es: 'Servidor 3', x: 540, y: 185, kind: 'server' },
+]" :links="[
+  { from: 'c', to: 'as', en: 'query', es: 'petición', curve: 18 },
+  { from: 'as', to: 'c', en: 'answer', es: 'respuesta', curve: 18 },
+  { from: 'as', to: 's1' },
+  { from: 'as', to: 's2' },
+  { from: 'as', to: 's3' },
+]" :groups="[
+  { id: 'net', en: 'Network', es: 'Red', nodes: ['as', 's1', 's2', 's3'] },
+]" />
+</div>
 
 ---
 
@@ -1645,8 +2301,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
   - Mejora tiempos de respuesta
   - Menor latencia
   - Tolerancia a fallos
-- Problemas
-  - Mantenimiento de consistencia
+- Retos
+  - Mantenimiento de la consistencia entre servidores replicados
   - Sincronización
 
 </Es>
@@ -1670,8 +2326,20 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/client-server-with-cache-en.jpg" class="absolute mix-blend-multiply" style="left: 23.4%; top: 61.0%; width: 46.1%" /></En>
-<Es><img src="/images/client-server-with-cache-es.jpg" class="absolute mix-blend-multiply" style="left: 23.4%; top: 61.0%; width: 46.1%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[620px]">
+<DragDiagram :width="640" :height="150" :box-width="120" :nodes="[
+  { id: 'c', en: 'Client', es: 'Cliente', x: 70, y: 75, kind: 'device' },
+  { id: 'k', en: 'Cache', es: 'Caché', x: 310, y: 75, kind: 'data' },
+  { id: 's', en: 'Server', es: 'Servidor', x: 550, y: 75, kind: 'server' },
+]" :links="[
+  { from: 'c', to: 'k', en: 'query', es: 'petición', curve: 22 },
+  { from: 'k', to: 'c', en: 'answer', es: 'respuesta', curve: 22 },
+  { from: 'k', to: 's', dashed: true, curve: 22 },
+  { from: 's', to: 'k', dashed: true, curve: 22 },
+]" :groups="[
+  { id: 'net', en: 'Network', es: 'Red', nodes: ['k', 's'] },
+]" />
+</div>
 
 ---
 
@@ -1698,13 +2366,29 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
+<div class="absolute right-12 bottom-6 w-[560px]">
+<DragDiagram :width="640" :height="150" :box-width="120" :legend="false" :nodes="[
+  { id: 'c', en: 'Client', es: 'Cliente', x: 70, y: 75, kind: 'device' },
+  { id: 'k', en: 'Cache', es: 'Caché', x: 310, y: 75, kind: 'data' },
+  { id: 's', en: 'Server', es: 'Servidor', x: 550, y: 75, kind: 'server' },
+]" :links="[
+  { from: 'c', to: 'k', en: 'query', es: 'petición', curve: 22 },
+  { from: 'k', to: 'c', en: 'answer', es: 'respuesta', curve: 22 },
+  { from: 'k', to: 's', dashed: true, curve: 22 },
+  { from: 's', to: 'k', dashed: true, curve: 22 },
+]" :groups="[
+  { id: 'net', en: 'Network', es: 'Red', nodes: ['k', 's'] },
+]" />
+</div>
+
 ---
 
 # <T en="Client-server with cache" es="Cliente-servidor con caché" />
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 43%">
+<En>
 
 - Advantages:
   - Less network overload
@@ -1712,12 +2396,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
   - Less answer time
     - Cached answers arrive earlier
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 47%">
 
 - Ventajas:
   - Menor carga en la red
@@ -1725,26 +2405,64 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
   - Menor tiempo de respuesta
     - Respuestas de caché llegan antes
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - Complexity of configuration
+  - Expiration policy
+  - Not appropriate for some domains
+    - When answers must be very accurate
+    - Example: real-time systems
+
+</En>
+<Es>
+
+- Retos
+  - Complejidad de configuración
+  - Política de expiración
+  - No es apropiado para algunos dominios
+    - Cuando las respuestas deben ser muy precisas
+    - Ejemplo: sistemas de tiempo real
 
 </Es>
 
-<En><img src="/images/client-server-with-cache-2-en.png" class="absolute mix-blend-multiply" style="left: 48.2%; top: 20.1%; width: 48.0%" /></En>
-<Es><img src="/images/client-server-with-cache-2-es.png" class="absolute mix-blend-multiply" style="left: 48.2%; top: 20.1%; width: 42.0%" /></Es>
+</div>
+</div>
+
+
 
 ---
 
-# <T en="Event driven architecture (EDA)" es="Arquitectura basada en eventos" />
+# <T en="Event driven architecture (EDA)" es="Arquitectura basada en eventos (EDA)" />
 
+<En>
+
+- Components communicate with events
+  - An event is something that has happened
+
+</En>
 <Es>
 
-  - EDA (Event-Driven-Architecture)
+- Los componentes se comunican mediante eventos
+  - Un evento es algo que ha ocurrido
 
 </Es>
 
-<En><img src="/images/event-driven-architecture-eda-en.png" class="absolute mix-blend-multiply" style="left: 15.9%; top: 46.8%; width: 63.7%" /></En>
-<Es><img src="/images/event-driven-architecture-eda-es.png" class="absolute mix-blend-multiply" style="left: 21.2%; top: 57.9%; width: 36.5%" /></Es>
-<Es><img src="/images/event-driven-architecture-eda-2-es.png" class="absolute mix-blend-multiply" style="left: 59.0%; top: 57.2%; width: 25.8%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[760px]">
+<DragDiagram :width="760" :height="90" :box-width="150" :nodes="[
+  { id: 'p', en: 'Event producer', es: 'Productor de eventos', x: 85, y: 45 },
+  { id: 'pr', en: 'Event processor', es: 'Procesador de eventos', x: 380, y: 45, kind: 'connector' },
+  { id: 'c', en: 'Event consumer', es: 'Consumidor de eventos', x: 675, y: 45 },
+]" :links="[
+  { from: 'p', to: 'pr', en: 'event', es: 'evento' },
+  { from: 'pr', to: 'c', en: 'event', es: 'evento' },
+]" />
+</div>
 
 ---
 
@@ -1779,8 +2497,16 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/event-driven-architecture-en.png" class="absolute mix-blend-multiply" style="left: 37.1%; top: 82.8%; width: 48.6%" /></En>
-<Es><img src="/images/event-driven-architecture-es.png" class="absolute mix-blend-multiply" style="left: 38.3%; top: 84.6%; width: 48.7%" /></Es>
+<div class="absolute right-12 bottom-6 w-[600px]">
+<DragDiagram :width="700" :height="90" :box-width="150" :legend="false" :nodes="[
+  { id: 'p', en: 'Event producer', es: 'Productor de eventos', x: 85, y: 45 },
+  { id: 'pr', en: 'Event processor', es: 'Procesador de eventos', x: 350, y: 45, kind: 'connector' },
+  { id: 'c', en: 'Event consumer', es: 'Consumidor de eventos', x: 615, y: 45 },
+]" :links="[
+  { from: 'p', to: 'pr', en: 'event', es: 'evento' },
+  { from: 'pr', to: 'c', en: 'event', es: 'evento' },
+]" />
+</div>
 
 ---
 
@@ -1807,16 +2533,25 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/event-driven-architecture-en.png" class="absolute mix-blend-multiply" style="left: 37.1%; top: 82.8%; width: 48.6%" /></En>
-<Es><img src="/images/event-driven-architecture-es.png" class="absolute mix-blend-multiply" style="left: 38.3%; top: 84.6%; width: 48.7%" /></Es>
+<div class="absolute right-12 bottom-6 w-[600px]">
+<DragDiagram :width="700" :height="90" :box-width="150" :legend="false" :nodes="[
+  { id: 'p', en: 'Event producer', es: 'Productor de eventos', x: 85, y: 45 },
+  { id: 'pr', en: 'Event processor', es: 'Procesador de eventos', x: 350, y: 45, kind: 'connector' },
+  { id: 'c', en: 'Event consumer', es: 'Consumidor de eventos', x: 615, y: 45 },
+]" :links="[
+  { from: 'p', to: 'pr', en: 'event', es: 'evento' },
+  { from: 'pr', to: 'c', en: 'event', es: 'evento' },
+]" />
+</div>
 
 ---
 
 # <T en="Event driven architecture" es="Basados en eventos" />
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 43%">
+<En>
 
 - Advantages
   - Decoupling
@@ -1826,12 +2561,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
   - Asynchronous
     - In order to publish an event there is no need to finish any process
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 47%">
 
 - Ventajas
   - Desacoplamiento
@@ -1841,12 +2572,34 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
   - Asincronicidad
     - Para publicar un evento no es necesario esperar a terminar de procesar otro evento
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - Execution is not sequential
+    - Possible lack of control
+  - Consistency
+  - Difficult to debug
+
+</En>
+<Es>
+
+- Retos
+  - La ejecución no es secuencial
+    - Posible falta de control
+  - Consistencia
+  - Difícil de depurar
 
 </Es>
 
-<En><img src="/images/event-driven-architecture-2-en.png" class="absolute mix-blend-multiply" style="left: 38.3%; top: 20.0%; width: 48.7%" /></En>
-<Es><img src="/images/event-driven-architecture-2-es.png" class="absolute mix-blend-multiply" style="left: 38.3%; top: 20.1%; width: 48.7%" /></Es>
+</div>
+</div>
+
+
 
 ---
 
@@ -1879,8 +2632,16 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/event-driven-architecture-3-en.png" class="absolute mix-blend-multiply" style="left: 38.3%; top: 84.6%; width: 48.7%" /></En>
-<Es><img src="/images/event-driven-architecture-es.png" class="absolute mix-blend-multiply" style="left: 38.3%; top: 84.6%; width: 48.7%" /></Es>
+<div class="absolute right-12 bottom-6 w-[560px]">
+<DragDiagram :width="700" :height="90" :box-width="150" :legend="false" :nodes="[
+  { id: 'p', en: 'Event producer', es: 'Productor de eventos', x: 85, y: 45 },
+  { id: 'pr', en: 'Event processor', es: 'Procesador de eventos', x: 350, y: 45, kind: 'connector' },
+  { id: 'c', en: 'Event consumer', es: 'Consumidor de eventos', x: 615, y: 45 },
+]" :links="[
+  { from: 'p', to: 'pr', en: 'event', es: 'evento' },
+  { from: 'pr', to: 'c', en: 'event', es: 'evento' },
+]" />
+</div>
 
 ---
 
@@ -1897,10 +2658,22 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/publish-subscribe-en.png" class="absolute mix-blend-multiply" style="left: 16.7%; top: 43.2%; width: 50.9%" /></En>
-<Es><img src="/images/publish-subscribe-es.png" class="absolute mix-blend-multiply" style="left: 17.3%; top: 57.9%; width: 50.9%" /></Es>
-<En><img src="/images/publish-subscribe-2-en.png" class="absolute mix-blend-multiply" style="left: 77.7%; top: 42.1%; width: 16.0%" /></En>
-<Es><img src="/images/publish-subscribe-2-es.png" class="absolute mix-blend-multiply" style="left: 69.6%; top: 74.7%; width: 16.4%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[700px]">
+<DragDiagram :width="760" :height="210" :box-width="130" :nodes="[
+  { id: 'a', en: 'Component A', es: 'Componente A', x: 114, y: 30 },
+  { id: 'b', en: 'Component B', es: 'Componente B', x: 380, y: 30 },
+  { id: 'c', en: 'Component C', es: 'Componente C', x: 646, y: 30 },
+  { id: 'bus', en: 'Event bus', es: 'Bus de eventos', x: 380, y: 105, w: 700, kind: 'connector' },
+  { id: 'd', en: 'Component D', es: 'Componente D', x: 228, y: 180 },
+  { id: 'e', en: 'Component E', es: 'Componente E', x: 532, y: 180 },
+]" :links="[
+  { from: 'a', to: 'bus', en: 'publish', es: 'publica' },
+  { from: 'bus', to: 'b', en: 'notify', es: 'notifica' },
+  { from: 'bus', to: 'c' },
+  { from: 'd', to: 'bus', both: true },
+  { from: 'e', to: 'bus' },
+]" />
+</div>
 
 ---
 
@@ -1933,9 +2706,22 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/publish-subscribe-3-en.png" class="absolute mix-blend-multiply" style="left: 50.8%; top: 15.0%; width: 47.8%" /></En>
-<En><img src="/images/publish-subscribe-4-en.png" class="absolute mix-blend-multiply" style="left: 84.1%; top: 34.7%; width: 13.7%" /></En>
-<Es><img src="/images/publish-subscribe-3-es.png" class="absolute mix-blend-multiply" style="left: 37.3%; top: 78.7%; width: 47.8%" /></Es>
+<div class="absolute right-12 bottom-6 w-[560px]">
+<DragDiagram :width="700" :height="210" :box-width="130" :legend="false" :nodes="[
+  { id: 'a', en: 'Component A', es: 'Componente A', x: 105, y: 30 },
+  { id: 'b', en: 'Component B', es: 'Componente B', x: 350, y: 30 },
+  { id: 'c', en: 'Component C', es: 'Componente C', x: 595, y: 30 },
+  { id: 'bus', en: 'Event bus', es: 'Bus de eventos', x: 350, y: 105, w: 640, kind: 'connector' },
+  { id: 'd', en: 'Component D', es: 'Componente D', x: 210, y: 180 },
+  { id: 'e', en: 'Component E', es: 'Componente E', x: 489, y: 180 },
+]" :links="[
+  { from: 'a', to: 'bus', en: 'publish', es: 'publica' },
+  { from: 'bus', to: 'b', en: 'notify', es: 'notifica' },
+  { from: 'bus', to: 'c' },
+  { from: 'd', to: 'bus', both: true },
+  { from: 'e', to: 'bus' },
+]" />
+</div>
 
 ---
 
@@ -1963,17 +2749,31 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/publish-subscribe-3-en.png" class="absolute mix-blend-multiply" style="left: 50.8%; top: 15.0%; width: 47.8%" /></En>
-<En><img src="/images/publish-subscribe-4-en.png" class="absolute mix-blend-multiply" style="left: 84.1%; top: 34.7%; width: 13.7%" /></En>
-<Es><img src="/images/publish-subscribe-3-es.png" class="absolute mix-blend-multiply" style="left: 37.3%; top: 78.7%; width: 47.8%" /></Es>
+<div class="absolute right-12 bottom-6 w-[560px]">
+<DragDiagram :width="700" :height="210" :box-width="130" :legend="false" :nodes="[
+  { id: 'a', en: 'Component A', es: 'Componente A', x: 105, y: 30 },
+  { id: 'b', en: 'Component B', es: 'Componente B', x: 350, y: 30 },
+  { id: 'c', en: 'Component C', es: 'Componente C', x: 595, y: 30 },
+  { id: 'bus', en: 'Event bus', es: 'Bus de eventos', x: 350, y: 105, w: 640, kind: 'connector' },
+  { id: 'd', en: 'Component D', es: 'Componente D', x: 210, y: 180 },
+  { id: 'e', en: 'Component E', es: 'Componente E', x: 489, y: 180 },
+]" :links="[
+  { from: 'a', to: 'bus', en: 'publish', es: 'publica' },
+  { from: 'bus', to: 'b', en: 'notify', es: 'notifica' },
+  { from: 'bus', to: 'c' },
+  { from: 'd', to: 'bus', both: true },
+  { from: 'e', to: 'bus' },
+]" />
+</div>
 
 ---
 
 # Publish-subscribe
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 49%">
+<En>
 
 - Advantages
   - Communication quality
@@ -1982,13 +2782,10 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
   - Low coupling between components
     - Consumers do not depend on publishers
     - ...nor vice versa...
-
-</div>
+  - Scalability
 
 </En>
 <Es>
-
-<div style="width: 50%">
 
 - Ventajas
   - Calidad de comunicación
@@ -1999,12 +2796,34 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
     - ...ni viceversa
   - Escalabilidad
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - It adds a new level of indirection
+    - Direct communication can be more efficient in some domains
+  - Complex implementation
+    - It may need COTS (commercial off-the-shelf) products
+
+</En>
+<Es>
+
+- Retos
+  - Añade un nuevo nivel de indirección
+    - La comunicación directa puede ser más eficiente en algunos dominios
+  - Implementación compleja
+    - Puede necesitar productos COTS (*commercial off-the-shelf*)
 
 </Es>
 
-<En><img src="/images/publish-subscribe-5-en.png" class="absolute mix-blend-multiply" style="left: 49.4%; top: 15.0%; width: 49.1%" /></En>
-<Es><img src="/images/publish-subscribe-5-es.png" class="absolute mix-blend-multiply" style="left: 37.3%; top: 19.9%; width: 53.9%" /></Es>
+</div>
+</div>
+
+
 
 ---
 
@@ -2017,6 +2836,7 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
   - There is no shared state between actors
   - Asynchronous message passing
 - Theoretical developments since 1973 (Carl Hewitt)
+  - Applications in telecommunications (Erlang)
 
 </En>
 <Es>
@@ -2118,44 +2938,60 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/actor-models.jpg" class="absolute mix-blend-multiply" style="left: 55.4%; top: 65.6%; width: 31.4%" /></En>
-<Es><img src="/images/actor-models-2-es.jpg" class="absolute mix-blend-multiply" style="left: 55.1%; top: 69.6%; width: 31.3%" /></Es>
+<img src="/images/actor-models.jpg" class="absolute mix-blend-multiply" style="left: 55.4%; top: 65.6%; width: 31.4%" />
 
 ---
 
 # <T en="Actor models" es="Modelos de actores" />
 
+<div class="grid grid-cols-2 gap-8">
+<div>
+
 <En>
 
-<div style="margin-left: 52%; width: 49%">
-
-- Challenges
-  - Message sending
-    - How to handle arriving messages
-  - Actor Coordination
-  - Non-consistent systems by definition
-
-</div>
+- Advantages
+  - High parallelism
+  - Transparency and scalability
+    - Internal and external addresses
+  - Non-local actor models
+    - Web services, multi-agent systems
 
 </En>
 <Es>
 
-<div style="width: 50%">
-
 - Ventajas
-  - Paralelismo
-  - Trasparencia y escalabilidad
-    - Direcciones internas vs externas
+  - Alto paralelismo
+  - Transparencia y escalabilidad
+    - Direcciones internas y externas
   - Modelos de actores no locales
-      - Servicios Web, sistemas multi-agentes
-
-</div>
+    - Servicios web, sistemas multiagente
 
 </Es>
 
-<En><img src="/images/actor-models-3-en.png" class="absolute mix-blend-multiply" style="left: 5.9%; top: 20.2%; width: 45.1%" /></En>
-<Es><img src="/images/actor-models-3-es.jpg" class="absolute mix-blend-multiply" style="left: 52.0%; top: 20.1%; width: 45.7%" /></Es>
+</div>
+<div>
 
+<En>
+
+- Challenges
+  - Message sending
+    - How to handle the messages that arrive
+  - Coordination of actors
+  - Systems are not consistent by definition
+
+</En>
+<Es>
+
+- Retos
+  - Envío de mensajes
+    - Cómo gestionar los mensajes que llegan
+  - Coordinación de actores
+  - Los sistemas no son consistentes por definición
+
+</Es>
+
+</div>
+</div>
 ---
 
 # <T en="Actor models" es="Modelos de actores" />
@@ -2197,15 +3033,25 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 </En>
 <Es>
 
-- *Command* *Query* *Responsability* *Seggregation*
+- *Command Query Responsibility Segregation*
   - Separar el modelo en 2 partes
-    - Command (*modificación*): Realiza cambios
-    - Query (*consulta*): Sólo realiza consultas, actualiza interfaz
+    - Command (*comando*): realiza cambios (actualiza la información)
+    - Query (*consulta*): solo consulta (obtiene la información)
 
 </Es>
 
-<En><img src="/images/cqrs-en.png" class="absolute mix-blend-multiply" style="left: 20.9%; top: 54.7%; width: 58.1%" /></En>
-<Es><img src="/images/cqrs-es.png" class="absolute mix-blend-multiply" style="left: 20.9%; top: 54.7%; width: 58.1%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[700px]">
+<DragDiagram :width="700" :height="170" :box-width="130" :nodes="[
+  { id: 'ui', en: 'User interface', es: 'Interfaz de usuario', x: 80, y: 85, kind: 'interface' },
+  { id: 'm', en: 'Model', es: 'Modelo', x: 340, y: 85 },
+  { id: 'db', en: 'Database', es: 'Base de datos', x: 620, y: 85, kind: 'data' },
+]" :links="[
+  { from: 'ui', to: 'm', both: true },
+  { from: 'm', to: 'db', both: true },
+]" :groups="[
+  { id: 'app', en: 'Application', es: 'Aplicación', nodes: ['m'] },
+]" />
+</div>
 
 ---
 
@@ -2219,18 +3065,39 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
     - Query: Only queries (get information)
 
 </En>
+<Es>
 
-<En><img src="/images/cqrs-2-en.png" class="absolute mix-blend-multiply" style="left: 20.9%; top: 54.6%; width: 58.1%" /></En>
-<Es><img src="/images/cqrs-2-es.png" class="absolute mix-blend-multiply" style="left: 5.4%; top: 27.5%; width: 69.5%" /></Es>
-<Es><img src="/images/cqrs-3-es.png" class="absolute mix-blend-multiply" style="left: 20.9%; top: 54.6%; width: 58.1%" /></Es>
+- *Command Query Responsibility Segregation*
+  - Separar el modelo en 2 partes
+    - Command (*comando*): realiza cambios (actualiza la información)
+    - Query (*consulta*): solo consulta (obtiene la información)
+
+</Es>
+
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[700px]">
+<DragDiagram :width="700" :height="200" :box-width="130" :nodes="[
+  { id: 'ui', en: 'User interface', es: 'Interfaz de usuario', x: 80, y: 100, kind: 'interface' },
+  { id: 'q', en: 'Query model', es: 'Modelo de consulta', x: 340, y: 50 },
+  { id: 'cm', en: 'Command model', es: 'Modelo de comandos', x: 340, y: 150 },
+  { id: 'db', en: 'Database', es: 'Base de datos', x: 620, y: 100, kind: 'data' },
+]" :links="[
+  { from: 'q', to: 'ui', en: 'results', es: 'resultados' },
+  { from: 'ui', to: 'cm', en: 'commands', es: 'comandos' },
+  { from: 'db', to: 'q', en: 'reads', es: 'lee' },
+  { from: 'cm', to: 'db', en: 'updates', es: 'actualiza' },
+]" :groups="[
+  { id: 'app', en: 'Application', es: 'Aplicación', nodes: ['q', 'cm'] },
+]" />
+</div>
 
 ---
 
 # CQRS
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 46%">
+<En>
 
 - Scalability
   - Optimize queries (read-only)
@@ -2239,12 +3106,8 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
   - One team for read access (queries)
   - Another team for write/update access (command)
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 45%">
 
 - Ventajas
   - Escalabilidad
@@ -2252,12 +3115,44 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
     - Comandos asíncronos
   - Facilita descomposición de equipos
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - Hybrid operations
+    - Both query and command
+    - Example: `pop()` in a stack
+  - Complexity
+    - It can be too complex for simple CRUD applications
+  - Synchronization
+    - Queries can read data that is not updated
+- Applications
+  - Axon Framework
+
+</En>
+<Es>
+
+- Retos
+  - Operaciones híbridas
+    - Consulta y comando a la vez
+    - Ejemplo: `pop()` en una pila
+  - Complejidad
+    - Puede ser demasiado complejo para aplicaciones CRUD sencillas
+  - Sincronización
+    - Las consultas pueden leer datos no actualizados
+- Aplicaciones
+  - Axon Framework
 
 </Es>
 
-<En><img src="/images/cqrs-4-en.png" class="absolute mix-blend-multiply" style="left: 8.7%; top: 19.0%; width: 88.6%" /></En>
-<Es><img src="/images/cqrs-4-es.png" class="absolute mix-blend-multiply" style="left: 20.7%; top: 18.3%; width: 78.2%" /></Es>
+</div>
+</div>
+
+
 
 ---
 
@@ -2279,8 +3174,25 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 
 </Es>
 
-<En><img src="/images/event-sourcing-en.png" class="absolute mix-blend-multiply" style="left: 21.2%; top: 48.8%; width: 48.9%" /></En>
-<Es><img src="/images/event-sourcing-es.png" class="absolute mix-blend-multiply" style="left: 20.7%; top: 58.2%; width: 48.9%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[720px]">
+<DragDiagram :width="760" :height="222" :box-width="130" :nodes="[
+  { id: 'cmd', en: 'Command', es: 'Comando', x: 62, y: 72, w: 100 },
+  { id: 'st', en: 'Event store', es: 'Almacén de eventos', x: 300, y: 72, kind: 'data' },
+  { id: 'drv', en: 'Event driver', es: 'Gestor de eventos', x: 480, y: 127 },
+  { id: 's1', en: 'Snapshot 1', es: 'Instantánea 1', x: 680, y: 62, kind: 'data' },
+  { id: 's2', en: 'Snapshot 2', es: 'Instantánea 2', x: 680, y: 127, kind: 'data' },
+  { id: 's3', en: 'Snapshot 3', es: 'Instantánea 3', x: 680, y: 192, kind: 'data' },
+]" :links="[
+  { from: 'cmd', to: 'st', en: 'appends event', es: 'añade evento' },
+  { from: 'st', to: 'drv' },
+  { from: 'drv', to: 's1' },
+  { from: 'drv', to: 's2' },
+  { from: 'drv', to: 's3' },
+]" :groups="[
+  { id: 'w', en: 'Write', es: 'Escritura', nodes: ['cmd', 'st'] },
+  { id: 'r', en: 'Read', es: 'Lectura', nodes: ['s1', 's2', 's3'] },
+]" />
+</div>
 
 ---
 
@@ -2298,55 +3210,101 @@ Call-return · Cliente-Servidor · Arquitecturas basadas en eventos · Publish-S
 <Es>
 
 - Elementos
-  - Almacén de eventos
-    - Almacena cambios en el estado
-  - Eventos
-    - No cambian, se enuncian en pasado
+  - Eventos: algo que ha ocurrido, en el pasado
+  - Almacén de eventos: siempre se añaden eventos (solo añadir)
+  - Gestor de eventos: gestiona los diferentes eventos
+  - Instantáneas del estado agregado (opcional)
 
 </Es>
 
-<En><img src="/images/event-sourcing-2-en.png" class="absolute mix-blend-multiply" style="left: 20.7%; top: 58.2%; width: 48.9%" /></En>
-<Es><img src="/images/event-sourcing-es.png" class="absolute mix-blend-multiply" style="left: 20.7%; top: 58.2%; width: 48.9%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[720px]">
+<DragDiagram :width="760" :height="222" :box-width="130" :legend="false" :nodes="[
+  { id: 'cmd', en: 'Command', es: 'Comando', x: 62, y: 72, w: 100 },
+  { id: 'st', en: 'Event store', es: 'Almacén de eventos', x: 300, y: 72, kind: 'data' },
+  { id: 'drv', en: 'Event driver', es: 'Gestor de eventos', x: 480, y: 127 },
+  { id: 's1', en: 'Snapshot 1', es: 'Instantánea 1', x: 680, y: 62, kind: 'data' },
+  { id: 's2', en: 'Snapshot 2', es: 'Instantánea 2', x: 680, y: 127, kind: 'data' },
+  { id: 's3', en: 'Snapshot 3', es: 'Instantánea 3', x: 680, y: 192, kind: 'data' },
+]" :links="[
+  { from: 'cmd', to: 'st', en: 'appends event', es: 'añade evento' },
+  { from: 'st', to: 'drv' },
+  { from: 'drv', to: 's1' },
+  { from: 'drv', to: 's2' },
+  { from: 'drv', to: 's3' },
+]" :groups="[
+  { id: 'w', en: 'Write', es: 'Escritura', nodes: ['cmd', 'st'] },
+  { id: 'r', en: 'Read', es: 'Lectura', nodes: ['s1', 's2', 's3'] },
+]" />
+</div>
 
 ---
 
 # Event Sourcing
 
+<div class="grid grid-cols-2 gap-8">
+<div>
+
 <En>
 
-<div style="width: 45%">
-
-- Fault tolerance
-- Traceability
-  - Determine the state of the application at any time
-- Rebuild and event-replay
-  - It is possible to discard an application state and re-run the events to rebuild a new state
-- Scalability
-  - Append-only DB can be optimized
-
-</div>
+- Advantages
+  - Fault tolerance
+  - Traceability
+    - Determine the state of the application at any time
+  - Rebuild and event replay
+    - Discard a state and replay the events to rebuild a new state
+  - Scalability
+    - An append-only database can be optimized
 
 </En>
 <Es>
 
-<div style="width: 50%">
-
-- Tolerancia a fallos
-- Trazabilidad
-  - Determinar estado de aplicación en cada momento
-- Reconstrucción
-  - Si aparecen eventos erróneos, se pueden deshacer sus acciones y reconstruir el resto
-- Escalabilidad
-  - BD de sólo append
-
-</div>
+- Ventajas
+  - Tolerancia a fallos
+  - Trazabilidad
+    - Determinar el estado de la aplicación en cada momento
+  - Reconstrucción y repetición de eventos
+    - Descartar un estado y repetir los eventos para reconstruir un estado nuevo
+  - Escalabilidad
+    - Una base de datos de solo añadir se puede optimizar
 
 </Es>
 
-<En><img src="/images/event-sourcing-3-en.png" class="absolute mix-blend-multiply" style="left: 15.6%; top: 20.2%; width: 14.6%" /></En>
-<Es><img src="/images/event-sourcing-3-es.png" class="absolute mix-blend-multiply" style="left: 14.9%; top: 17.4%; width: 10.6%" /></Es>
-<En><img src="/images/event-sourcing-4-en.png" class="absolute mix-blend-multiply" style="left: 47.9%; top: 19.0%; width: 43.6%" /></En>
-<Es><img src="/images/event-sourcing-4-es.png" class="absolute mix-blend-multiply" style="left: 52.0%; top: 17.4%; width: 46.4%" /></Es>
+</div>
+<div>
+
+<En>
+
+- Challenges
+  - Novelty of development
+    - Different from traditional systems
+  - Eventual consistency
+  - Software updates
+    - Different versions of events together?
+  - Resource management
+    - Granularity of events
+    - The event store grows with time
+    - Snapshots can be used for optimization
+
+</En>
+<Es>
+
+- Retos
+  - Novedad del desarrollo
+    - Diferente de los sistemas tradicionales
+  - Consistencia eventual
+  - Actualizaciones del software
+    - ¿Diferentes versiones de eventos a la vez?
+  - Gestión de recursos
+    - Granularidad de los eventos
+    - El almacén de eventos crece con el tiempo
+    - Se pueden usar instantáneas para optimizar
+
+</Es>
+
+</div>
+</div>
+
+
 
 ---
 
@@ -2404,8 +3362,19 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/plugins-en.png" class="absolute mix-blend-multiply" style="left: 53.7%; top: 33.7%; width: 34.7%" /></En>
-<Es><img src="/images/plugins-es.png" class="absolute mix-blend-multiply" style="left: 30.6%; top: 56.9%; width: 34.7%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[560px]">
+<DragDiagram :width="560" :height="200" :box-width="130" :nodes="[
+  { id: 'pa', en: 'Plugin A', es: 'Plugin A', x: 75, y: 40, kind: 'code' },
+  { id: 'pb', en: 'Plugin B', es: 'Plugin B', x: 345, y: 40, kind: 'code' },
+  { id: 're', en: 'Runtime engine', es: 'Motor de ejecución', x: 210, y: 160 },
+  { id: 'bs', en: 'Base system', es: 'Sistema base', x: 480, y: 160 },
+]" :links="[
+  { from: 're', to: 'pa', en: 'loads, runs', es: 'carga, ejecuta' },
+  { from: 're', to: 'pb' },
+  { from: 'pb', to: 'pa', en: 'depends on', es: 'depende de', dashed: true },
+  { from: 'bs', to: 're', both: true },
+]" />
+</div>
 
 ---
 
@@ -2428,12 +3397,23 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
     - Sistema que admite la incorporación de *plugins*
   - *Plugins**:* Componentes que pueden añadirse o eliminarse dinámicamente
   - Motor de ejecución:
-    - Arranca, localiza, inicializa y ejecuta *plugins*
+    - Arranca, localiza, inicializa, ejecuta y detiene *plugins*
 
 </Es>
 
-<En><img src="/images/plugins-2-en.png" class="absolute mix-blend-multiply" style="left: 50.7%; top: 68.4%; width: 34.8%" /></En>
-<Es><img src="/images/plugins-2-es.png" class="absolute mix-blend-multiply" style="left: 38.3%; top: 68.4%; width: 34.8%" /></Es>
+<div class="absolute right-12 bottom-6 w-[480px]">
+<DragDiagram :width="560" :height="200" :box-width="130" :legend="false" :nodes="[
+  { id: 'pa', en: 'Plugin A', es: 'Plugin A', x: 75, y: 40, kind: 'code' },
+  { id: 'pb', en: 'Plugin B', es: 'Plugin B', x: 345, y: 40, kind: 'code' },
+  { id: 're', en: 'Runtime engine', es: 'Motor de ejecución', x: 210, y: 160 },
+  { id: 'bs', en: 'Base system', es: 'Sistema base', x: 480, y: 160 },
+]" :links="[
+  { from: 're', to: 'pa', en: 'loads, runs', es: 'carga, ejecuta' },
+  { from: 're', to: 'pb' },
+  { from: 'pb', to: 'pa', en: 'depends on', es: 'depende de', dashed: true },
+  { from: 'bs', to: 're', both: true },
+]" />
+</div>
 
 ---
 
@@ -2458,16 +3438,28 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/plugins-3-en.png" class="absolute mix-blend-multiply" style="left: 51.9%; top: 67.1%; width: 34.7%" /></En>
-<Es><img src="/images/plugins-3-es.png" class="absolute mix-blend-multiply" style="left: 45.4%; top: 68.4%; width: 34.8%" /></Es>
+<div class="absolute right-12 bottom-6 w-[480px]">
+<DragDiagram :width="560" :height="200" :box-width="130" :legend="false" :nodes="[
+  { id: 'pa', en: 'Plugin A', es: 'Plugin A', x: 75, y: 40, kind: 'code' },
+  { id: 'pb', en: 'Plugin B', es: 'Plugin B', x: 345, y: 40, kind: 'code' },
+  { id: 're', en: 'Runtime engine', es: 'Motor de ejecución', x: 210, y: 160 },
+  { id: 'bs', en: 'Base system', es: 'Sistema base', x: 480, y: 160 },
+]" :links="[
+  { from: 're', to: 'pa', en: 'loads, runs', es: 'carga, ejecuta' },
+  { from: 're', to: 'pb' },
+  { from: 'pb', to: 'pa', en: 'depends on', es: 'depende de', dashed: true },
+  { from: 'bs', to: 're', both: true },
+]" />
+</div>
 
 ---
 
 # Plugins
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 46%">
+<En>
 
 - Advantages
   - Extensibility
@@ -2475,12 +3467,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
   - Customization
     - Application can have a small kernel that is extended on demand
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 46%">
 
 - Ventajas
   - Extensibilidad
@@ -2489,12 +3477,40 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
     - Aplicación puede crecer bajo demanda
     - Adaptarse a nuevos requisitos
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - Consistency
+    - Plugins must be added to the system in a sound way
+  - Performance
+    - Delay to search and configure plugins
+  - Security
+    - Plugins from third parties can compromise security
+  - Management of plugins and their dependencies
+
+</En>
+<Es>
+
+- Retos
+  - Consistencia
+    - Los *plugins* deben añadirse al sistema de forma correcta
+  - Rendimiento
+    - Retardo para buscar y configurar *plugins*
+  - Seguridad
+    - Los *plugins* de terceros pueden comprometer la seguridad
+  - Gestión de *plugins* y de sus dependencias
 
 </Es>
 
-<En><img src="/images/plugins-4-en.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 48.7%" /></En>
-<Es><img src="/images/plugins-4-es.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 49.4%" /></Es>
+</div>
+</div>
+
+
 
 ---
 
@@ -2538,8 +3554,24 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/microkernel-en.png" class="absolute mix-blend-multiply" style="left: 15.9%; top: 50.5%; width: 70.5%" /></En>
-<Es><img src="/images/microkernel-es.png" class="absolute mix-blend-multiply" style="left: 19.4%; top: 50.5%; width: 70.5%" /></Es>
+<div class="absolute left-14 right-14 bottom-6">
+<DragDiagram :width="900" :height="215" :box-width="120" :nodes="[
+  { id: 'c', en: 'Client', es: 'Cliente', x: 65, y: 120, w: 100, kind: 'device' },
+  { id: 'ad', en: 'Adapter', es: 'Adaptador', x: 200, y: 120, w: 110, kind: 'interface' },
+  { id: 'ex', en: 'External server', es: 'Servidor externo', x: 365, y: 120, w: 130, kind: 'server' },
+  { id: 'mk', en: 'Microkernel', es: 'Microkernel', x: 545, y: 120, w: 130 },
+  { id: 'i1', en: 'Internal server 1', es: 'Servidor interno 1', x: 775, y: 70, w: 160, kind: 'server' },
+  { id: 'i2', en: 'Internal server 2', es: 'Servidor interno 2', x: 775, y: 170, w: 160, kind: 'server' },
+]" :links="[
+  { from: 'c', to: 'ad' },
+  { from: 'ad', to: 'ex' },
+  { from: 'ex', to: 'mk', both: true },
+  { from: 'mk', to: 'i1', both: true },
+  { from: 'mk', to: 'i2', both: true },
+]" :groups="[
+  { id: 'sys', en: 'System', es: 'Sistema', nodes: ['ex', 'mk', 'i1', 'i2'] },
+]" />
+</div>
 
 ---
 
@@ -2566,8 +3598,24 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/microkernel-2-en.png" class="absolute mix-blend-multiply" style="left: 16.1%; top: 70.1%; width: 70.5%" /></En>
-<Es><img src="/images/microkernel-2-es.png" class="absolute mix-blend-multiply" style="left: 16.1%; top: 70.1%; width: 70.5%" /></Es>
+<div class="absolute left-14 right-14 bottom-6">
+<DragDiagram :width="900" :height="215" :box-width="120" :legend="false" :nodes="[
+  { id: 'c', en: 'Client', es: 'Cliente', x: 65, y: 120, w: 100, kind: 'device' },
+  { id: 'ad', en: 'Adapter', es: 'Adaptador', x: 200, y: 120, w: 110, kind: 'interface' },
+  { id: 'ex', en: 'External server', es: 'Servidor externo', x: 365, y: 120, w: 130, kind: 'server' },
+  { id: 'mk', en: 'Microkernel', es: 'Microkernel', x: 545, y: 120, w: 130 },
+  { id: 'i1', en: 'Internal server 1', es: 'Servidor interno 1', x: 775, y: 70, w: 160, kind: 'server' },
+  { id: 'i2', en: 'Internal server 2', es: 'Servidor interno 2', x: 775, y: 170, w: 160, kind: 'server' },
+]" :links="[
+  { from: 'c', to: 'ad' },
+  { from: 'ad', to: 'ex' },
+  { from: 'ex', to: 'mk', both: true },
+  { from: 'mk', to: 'i1', both: true },
+  { from: 'mk', to: 'i2', both: true },
+]" :groups="[
+  { id: 'sys', en: 'System', es: 'Sistema', nodes: ['ex', 'mk', 'i1', 'i2'] },
+]" />
+</div>
 
 ---
 
@@ -2590,15 +3638,33 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/microkernel-3-en.png" class="absolute mix-blend-multiply" style="left: 20.1%; top: 52.5%; width: 70.4%" /></En>
+<div class="absolute left-14 right-14 bottom-6">
+<DragDiagram :width="900" :height="215" :box-width="120" :legend="false" :nodes="[
+  { id: 'c', en: 'Client', es: 'Cliente', x: 65, y: 120, w: 100, kind: 'device' },
+  { id: 'ad', en: 'Adapter', es: 'Adaptador', x: 200, y: 120, w: 110, kind: 'interface' },
+  { id: 'ex', en: 'External server', es: 'Servidor externo', x: 365, y: 120, w: 130, kind: 'server' },
+  { id: 'mk', en: 'Microkernel', es: 'Microkernel', x: 545, y: 120, w: 130 },
+  { id: 'i1', en: 'Internal server 1', es: 'Servidor interno 1', x: 775, y: 70, w: 160, kind: 'server' },
+  { id: 'i2', en: 'Internal server 2', es: 'Servidor interno 2', x: 775, y: 170, w: 160, kind: 'server' },
+]" :links="[
+  { from: 'c', to: 'ad' },
+  { from: 'ad', to: 'ex' },
+  { from: 'ex', to: 'mk', both: true },
+  { from: 'mk', to: 'i1', both: true },
+  { from: 'mk', to: 'i2', both: true },
+]" :groups="[
+  { id: 'sys', en: 'System', es: 'Sistema', nodes: ['ex', 'mk', 'i1', 'i2'] },
+]" />
+</div>
 
 ---
 
 # Microkernel
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 46%">
+<En>
 
 - Advantages
   - Portability
@@ -2609,12 +3675,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
     - Critical parts of the system are encapsulated
     - Errors in external parts don't affect the microkernel
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 46%">
 
 - Ventajas
   - Portabilidad
@@ -2625,12 +3687,40 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
     - Encapsular partes críticas
     - Los errores en partes externas no afectan al microkernel
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - Performance
+    - A monolithic system can be more efficient
+  - Design complexity
+    - Identify the components of the microkernel
+    - It can be difficult to move parts to internal servers
+  - Single point of failure
+    - If the microkernel fails, the whole system can fail
+
+</En>
+<Es>
+
+- Retos
+  - Rendimiento
+    - Un sistema monolítico puede ser más eficiente
+  - Complejidad del diseño
+    - Identificar los componentes del *microkernel*
+    - Puede ser difícil separar partes en servidores internos
+  - Punto único de fallo
+    - Si el *microkernel* falla, todo el sistema puede fallar
 
 </Es>
 
-<En><img src="/images/microkernel-4-en.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 48.4%" /></En>
-<Es><img src="/images/microkernel-4-es.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 45.4%" /></Es>
+</div>
+</div>
+
+
 
 ---
 
@@ -2678,8 +3768,17 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/reflection-en.png" class="absolute mix-blend-multiply" style="left: 59.9%; top: 58.6%; width: 33.2%" /></En>
-<Es><img src="/images/reflection-es.png" class="absolute mix-blend-multiply" style="left: 64.9%; top: 65.9%; width: 33.2%" /></Es>
+<div class="absolute right-12 bottom-6 w-[440px]">
+<DragDiagram :width="480" :height="230" :box-width="170" :nodes="[
+  { id: 'meta', en: 'Metalevel', es: 'Metanivel', x: 330, y: 40 },
+  { id: 'mop', en: 'Metaobject protocol', es: 'Protocolo de metaobjetos', x: 115, y: 115, kind: 'interface' },
+  { id: 'base', en: 'Base level', es: 'Nivel base', x: 330, y: 190 },
+]" :links="[
+  { from: 'base', to: 'meta', en: 'uses', es: 'usa' },
+  { from: 'mop', to: 'meta', en: 'modifies', es: 'modifica' },
+  { from: 'base', to: 'mop', dashed: true },
+]" />
+</div>
 
 ---
 
@@ -2700,40 +3799,74 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/reflection-2-en.png" class="absolute mix-blend-multiply" style="left: 60.9%; top: 48.4%; width: 33.2%" /></En>
-<Es><img src="/images/reflection-2-es.png" class="absolute mix-blend-multiply" style="left: 51.5%; top: 65.3%; width: 33.2%" /></Es>
+<div class="absolute right-12 bottom-6 w-[440px]">
+<DragDiagram :width="480" :height="230" :box-width="170" :nodes="[
+  { id: 'meta', en: 'Metalevel', es: 'Metanivel', x: 330, y: 40 },
+  { id: 'mop', en: 'Metaobject protocol', es: 'Protocolo de metaobjetos', x: 115, y: 115, kind: 'interface' },
+  { id: 'base', en: 'Base level', es: 'Nivel base', x: 330, y: 190 },
+]" :links="[
+  { from: 'base', to: 'meta', en: 'uses', es: 'usa' },
+  { from: 'mop', to: 'meta', en: 'modifies', es: 'modifica' },
+  { from: 'base', to: 'mop', dashed: true },
+]" />
+</div>
 
 ---
 
 # Reflection
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 46%">
+<En>
 
 - Advantages
   - Flexibility
     - Adapt to changing conditions
     - Change behavior of running system without changing source code or stopping execution
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 42%">
 
 - Ventajas
   - Flexibilidad
     - El sistema puede adaptarse a condiciones cambiantes
     - No es necesario modificar código fuente ni detener ejecución para realizar cambios en sistema
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - Implementation
+    - Not all languages support metaprogramming
+    - It is more difficult to combine with static type systems
+  - Performance
+    - It can be necessary to limit reflection with some optimizations
+  - Security
+    - Maintenance of consistency
+
+</En>
+<Es>
+
+- Retos
+  - Implementación
+    - No todos los lenguajes permiten metaprogramación
+    - Más difícil de combinar con sistemas de tipos estáticos
+  - Rendimiento
+    - Puede ser necesario limitar la reflexión con optimizaciones
+  - Seguridad
+    - Mantenimiento de la consistencia
 
 </Es>
 
-<En><img src="/images/reflection-3-en.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 45.1%" /></En>
-<Es><img src="/images/reflection-3-es.png" class="absolute mix-blend-multiply" style="left: 45.0%; top: 21.4%; width: 53.7%" /></Es>
+</div>
+</div>
+
+
 
 ---
 
@@ -2758,8 +3891,17 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/reflection-4-en.png" class="absolute mix-blend-multiply" style="left: 59.9%; top: 30.4%; width: 33.2%" /></En>
-<Es><img src="/images/reflection-4-es.png" class="absolute mix-blend-multiply" style="left: 46.3%; top: 63.6%; width: 33.2%" /></Es>
+<div class="absolute right-12 bottom-6 w-[440px]">
+<DragDiagram :width="480" :height="230" :box-width="170" :legend="false" :nodes="[
+  { id: 'meta', en: 'Metalevel', es: 'Metanivel', x: 330, y: 40 },
+  { id: 'mop', en: 'Metaobject protocol', es: 'Protocolo de metaobjetos', x: 115, y: 115, kind: 'interface' },
+  { id: 'base', en: 'Base level', es: 'Nivel base', x: 330, y: 190 },
+]" :links="[
+  { from: 'base', to: 'meta', en: 'uses', es: 'usa' },
+  { from: 'mop', to: 'meta', en: 'modifies', es: 'modifica' },
+  { from: 'base', to: 'mop', dashed: true },
+]" />
+</div>
 
 ---
 
@@ -2776,8 +3918,20 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/interpreters-and-dsls-en.jpg" class="absolute mix-blend-multiply" style="left: 24.6%; top: 52.6%; width: 44.9%" /></En>
-<Es><img src="/images/interpreters-and-dsls-es.jpg" class="absolute mix-blend-multiply" style="left: 24.5%; top: 52.6%; width: 45.0%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[560px]">
+<DragDiagram :width="560" :height="215" :box-width="140" :nodes="[
+  { id: 'u', en: 'User', es: 'Usuario', x: 52, y: 100, w: 96, kind: 'human' },
+  { id: 'p', en: 'Program in the DSL', es: 'Programa en el DSL', x: 250, y: 100, w: 130, kind: 'code' },
+  { id: 'i', en: 'Interpreter', es: 'Intérprete', x: 470, y: 60, w: 150 },
+  { id: 'ctx', en: 'Context', es: 'Contexto', x: 470, y: 170, w: 150, kind: 'context' },
+]" :links="[
+  { from: 'u', to: 'p', en: 'writes', es: 'escribe' },
+  { from: 'p', to: 'i' },
+  { from: 'i', to: 'ctx', both: true },
+]" :groups="[
+  { id: 'app', en: 'Application', es: 'Aplicación', nodes: ['i', 'ctx'] },
+]" />
+</div>
 
 ---
 
@@ -2802,8 +3956,20 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/interpreters-and-dsls-2-en.png" class="absolute mix-blend-multiply" style="left: 43.0%; top: 67.0%; width: 37.7%" /></En>
-<Es><img src="/images/interpreters-and-dsls-2-es.png" class="absolute mix-blend-multiply" style="left: 41.7%; top: 67.0%; width: 39.0%" /></Es>
+<div class="absolute right-12 bottom-6 w-[500px]">
+<DragDiagram :width="560" :height="215" :box-width="140" :legend="false" :nodes="[
+  { id: 'u', en: 'User', es: 'Usuario', x: 52, y: 100, w: 96, kind: 'human' },
+  { id: 'p', en: 'Program in the DSL', es: 'Programa en el DSL', x: 250, y: 100, w: 130, kind: 'code' },
+  { id: 'i', en: 'Interpreter', es: 'Intérprete', x: 470, y: 60, w: 150 },
+  { id: 'ctx', en: 'Context', es: 'Contexto', x: 470, y: 170, w: 150, kind: 'context' },
+]" :links="[
+  { from: 'u', to: 'p', en: 'writes', es: 'escribe' },
+  { from: 'p', to: 'i' },
+  { from: 'i', to: 'ctx', both: true },
+]" :groups="[
+  { id: 'app', en: 'Application', es: 'Aplicación', nodes: ['i', 'ctx'] },
+]" />
+</div>
 
 ---
 
@@ -2828,16 +3994,29 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/interpreters-and-dsls-2-en.png" class="absolute mix-blend-multiply" style="left: 43.0%; top: 67.0%; width: 37.7%" /></En>
-<Es><img src="/images/interpreters-and-dsls-2-es.png" class="absolute mix-blend-multiply" style="left: 41.7%; top: 67.0%; width: 39.0%" /></Es>
+<div class="absolute right-12 bottom-6 w-[500px]">
+<DragDiagram :width="560" :height="215" :box-width="140" :legend="false" :nodes="[
+  { id: 'u', en: 'User', es: 'Usuario', x: 52, y: 100, w: 96, kind: 'human' },
+  { id: 'p', en: 'Program in the DSL', es: 'Programa en el DSL', x: 250, y: 100, w: 130, kind: 'code' },
+  { id: 'i', en: 'Interpreter', es: 'Intérprete', x: 470, y: 60, w: 150 },
+  { id: 'ctx', en: 'Context', es: 'Contexto', x: 470, y: 170, w: 150, kind: 'context' },
+]" :links="[
+  { from: 'u', to: 'p', en: 'writes', es: 'escribe' },
+  { from: 'p', to: 'i' },
+  { from: 'i', to: 'ctx', both: true },
+]" :groups="[
+  { id: 'app', en: 'Application', es: 'Aplicación', nodes: ['i', 'ctx'] },
+]" />
+</div>
 
 ---
 
 # <T en="Interpreters and DSLs" es="Intérpretes y DSLs" />
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 48%">
+<En>
 
 - Advantages
   - Flexibility
@@ -2847,28 +4026,54 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
   - Adaptability
     - Easy to adapt to unforeseen situations
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 48%">
 
 - Ventajas
   - Flexibilidad
     - Modificar comportamiento según necesidades del usuario
   - Usabilidad
     - Los usuarios finales pueden escribir sus programas
-    - Mayor satisfacción
+    - Mayor satisfacción del usuario
   - Adaptabilidad
     - Facilidad para adaptarse a nuevas situaciones
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - Design of the DSL
+  - Complexity of implementation
+    - Interpreter
+    - Separation of context and interpreter
+  - Performance
+    - Programs may not be optimal
+  - Security
+    - Handle wrong programs
+
+</En>
+<Es>
+
+- Retos
+  - Diseño del DSL
+  - Complejidad de implementación
+    - Intérprete
+    - Separación de contexto e intérprete
+  - Rendimiento
+    - Los programas pueden no ser óptimos
+  - Seguridad
+    - Gestionar programas erróneos
 
 </Es>
 
-<En><img src="/images/interpreters-and-dsls-3-en.jpg" class="absolute mix-blend-multiply" style="left: 52.4%; top: 15.0%; width: 46.1%" /></En>
-<Es><img src="/images/interpreters-and-dsls-3-es.jpg" class="absolute mix-blend-multiply" style="left: 54.5%; top: 15.0%; width: 45.5%" /></Es>
+</div>
+</div>
+
+
 
 ---
 
@@ -2901,7 +4106,7 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
   - Access to libraries and IDEs of host language
 - Challenges
   - Separation between DSL and host language
-  - End users may have too many expressivity
+  - End users may have too much expressivity
 
 </En>
 <Es>
@@ -2911,13 +4116,26 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 - Ventajas:
   - Se reutiliza la sintaxis del lenguaje *anfitrión*
   - Acceso a librerías y entornos del lenguaje anfitrión
-- Problemas
+- Retos
   - Separación entre DSL y lenguaje anfitrión
+  - Los usuarios finales pueden tener demasiada expresividad
 
 </Es>
 
-<En><img src="/images/embedded-dsls-en.png" class="absolute mix-blend-multiply" style="left: 63.2%; top: 67.6%; width: 33.6%" /></En>
-<Es><img src="/images/embedded-dsls-es.png" class="absolute mix-blend-multiply" style="left: 62.3%; top: 62.7%; width: 34.6%" /></Es>
+<div class="absolute right-12 bottom-6 w-[460px]">
+<DragDiagram :width="560" :height="215" :box-width="140" :legend="false" :nodes="[
+  { id: 'u', en: 'User', es: 'Usuario', x: 52, y: 100, w: 96, kind: 'human' },
+  { id: 'p', en: 'Program in L', es: 'Programa en L', x: 250, y: 100, w: 120, kind: 'code' },
+  { id: 'i', en: 'Interpreter of language L', es: 'Intérprete del lenguaje L', x: 465, y: 60, w: 170 },
+  { id: 'lib', en: 'DSL libraries', es: 'Bibliotecas del DSL', x: 465, y: 170, w: 170, kind: 'code' },
+]" :links="[
+  { from: 'u', to: 'p', en: 'writes', es: 'escribe' },
+  { from: 'p', to: 'i' },
+  { from: 'i', to: 'lib', both: true },
+]" :groups="[
+  { id: 'app', en: 'Application', es: 'Aplicación', nodes: ['i', 'lib'] },
+]" />
+</div>
 
 ---
 
@@ -2938,8 +4156,18 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/mobile-code-en.png" class="absolute mix-blend-multiply" style="left: 30.0%; top: 48.8%; width: 57.3%" /></En>
-<Es><img src="/images/mobile-code-es.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 60.0%; width: 57.3%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[640px]">
+<DragDiagram :width="680" :height="200" :box-width="120" :nodes="[
+  { id: 'a', en: 'System A', es: 'Sistema A', x: 75, y: 110, w: 110, kind: 'server' },
+  { id: 'net', en: 'Network', es: 'Red', x: 330, y: 110, w: 110, kind: 'network' },
+  { id: 'i', en: 'Interpreter', es: 'Intérprete', x: 600, y: 110, w: 120 },
+]" :links="[
+  { from: 'a', to: 'net', en: 'program', es: 'programa' },
+  { from: 'net', to: 'i', en: 'program', es: 'programa' },
+]" :groups="[
+  { id: 'b', en: 'System B', es: 'Sistema B', nodes: ['i'] },
+]" />
+</div>
 
 ---
 
@@ -2962,8 +4190,18 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/mobile-code-2-en.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 60.0%; width: 57.3%" /></En>
-<Es><img src="/images/mobile-code-es.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 60.0%; width: 57.3%" /></Es>
+<div class="absolute right-12 bottom-6 w-[540px]">
+<DragDiagram :width="680" :height="200" :box-width="120" :legend="false" :nodes="[
+  { id: 'a', en: 'System A', es: 'Sistema A', x: 75, y: 110, w: 110, kind: 'server' },
+  { id: 'net', en: 'Network', es: 'Red', x: 330, y: 110, w: 110, kind: 'network' },
+  { id: 'i', en: 'Interpreter', es: 'Intérprete', x: 600, y: 110, w: 120 },
+]" :links="[
+  { from: 'a', to: 'net', en: 'program', es: 'programa' },
+  { from: 'net', to: 'i', en: 'program', es: 'programa' },
+]" :groups="[
+  { id: 'b', en: 'System B', es: 'Sistema B', nodes: ['i'] },
+]" />
+</div>
 
 ---
 
@@ -2984,8 +4222,18 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/mobile-code-2-en.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 60.0%; width: 57.3%" /></En>
-<Es><img src="/images/mobile-code-es.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 60.0%; width: 57.3%" /></Es>
+<div class="absolute right-12 bottom-6 w-[540px]">
+<DragDiagram :width="680" :height="200" :box-width="120" :legend="false" :nodes="[
+  { id: 'a', en: 'System A', es: 'Sistema A', x: 75, y: 110, w: 110, kind: 'server' },
+  { id: 'net', en: 'Network', es: 'Red', x: 330, y: 110, w: 110, kind: 'network' },
+  { id: 'i', en: 'Interpreter', es: 'Intérprete', x: 600, y: 110, w: 120 },
+]" :links="[
+  { from: 'a', to: 'net', en: 'program', es: 'programa' },
+  { from: 'net', to: 'i', en: 'program', es: 'programa' },
+]" :groups="[
+  { id: 'b', en: 'System B', es: 'Sistema B', nodes: ['i'] },
+]" />
+</div>
 
 ---
 
@@ -3005,14 +4253,25 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 - Ventajas
   - Flexibilidad y adaptación a diferentes entornos
-- Problemas
+  - Paralelismo
+- Retos
   - Complejidad de la implementación
   - Seguridad
 
 </Es>
 
-<En><img src="/images/mobile-code-2-en.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 60.0%; width: 57.3%" /></En>
-<Es><img src="/images/mobile-code-es.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 60.0%; width: 57.3%" /></Es>
+<div class="absolute right-12 bottom-6 w-[540px]">
+<DragDiagram :width="680" :height="200" :box-width="120" :legend="false" :nodes="[
+  { id: 'a', en: 'System A', es: 'Sistema A', x: 75, y: 110, w: 110, kind: 'server' },
+  { id: 'net', en: 'Network', es: 'Red', x: 330, y: 110, w: 110, kind: 'network' },
+  { id: 'i', en: 'Interpreter', es: 'Intérprete', x: 600, y: 110, w: 120 },
+]" :links="[
+  { from: 'a', to: 'net', en: 'program', es: 'programa' },
+  { from: 'net', to: 'i', en: 'program', es: 'programa' },
+]" :groups="[
+  { id: 'b', en: 'System B', es: 'Sistema B', nodes: ['i'] },
+]" />
+</div>
 
 ---
 
@@ -3056,8 +4315,20 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/code-on-demand-en.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 65.9%; width: 57.3%" /></En>
-<Es><img src="/images/code-on-demand-es.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 65.9%; width: 57.3%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[640px]">
+<DragDiagram :width="680" :height="200" :box-width="120" :nodes="[
+  { id: 'i', en: 'Interpreter', es: 'Intérprete', x: 80, y: 110, w: 120 },
+  { id: 'net', en: 'Network', es: 'Red', x: 330, y: 110, w: 110, kind: 'network' },
+  { id: 's', en: 'Server', es: 'Servidor', x: 590, y: 110, w: 120, kind: 'server' },
+]" :links="[
+  { from: 'i', to: 'net', en: 'query', es: 'petición', curve: 20 },
+  { from: 'net', to: 's', curve: 20 },
+  { from: 's', to: 'net', curve: 20 },
+  { from: 'net', to: 'i', en: 'program', es: 'programa', curve: 20 },
+]" :groups="[
+  { id: 'c', en: 'Client', es: 'Cliente', nodes: ['i'] },
+]" />
+</div>
 
 ---
 
@@ -3094,9 +4365,10 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 # <T en="Code on demand" es="Código bajo demanda" />
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 46%">
+<En>
 
 - Advantages
   - Improves user experience
@@ -3105,12 +4377,8 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
     - Always *Beta*
   - Adaptability to client environment
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 46%">
 
 - Ventajas
   - Mejora experiencia de usuario
@@ -3119,12 +4387,36 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
     - Concepto de *Beta permanente*
   - Adaptación a entorno del cliente
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - Security
+  - Coherence
+    - It can be difficult to have the same behavior in different types of clients
+    - The client can decide not to run the program
+    - Reminder: responsive design
+
+</En>
+<Es>
+
+- Retos
+  - Seguridad
+  - Coherencia
+    - Puede ser difícil tener el mismo comportamiento en diferentes tipos de clientes
+    - El cliente puede decidir no ejecutar el programa
+    - Recordatorio: diseño adaptable (*responsive*)
 
 </Es>
 
-<En><img src="/images/code-on-demand-2-en.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 48.1%" /></En>
-<Es><img src="/images/code-on-demand-2-es.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 47.6%" /></Es>
+</div>
+</div>
+
+
 
 ---
 
@@ -3170,8 +4462,20 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/remote-evaluation-en.png" class="absolute mix-blend-multiply" style="left: 26.5%; top: 32.7%; width: 56.1%" /></En>
-<Es><img src="/images/remote-evaluation-es.png" class="absolute mix-blend-multiply" style="left: 23.5%; top: 51.2%; width: 56.1%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[640px]">
+<DragDiagram :width="680" :height="200" :box-width="120" :nodes="[
+  { id: 'a', en: 'System A', es: 'Sistema A', x: 75, y: 110, w: 110, kind: 'server' },
+  { id: 'net', en: 'Network', es: 'Red', x: 330, y: 110, w: 110, kind: 'network' },
+  { id: 'i', en: 'Interpreter', es: 'Intérprete', x: 600, y: 110, w: 120 },
+]" :links="[
+  { from: 'a', to: 'net', en: 'query + program', es: 'petición + programa', curve: 20 },
+  { from: 'net', to: 'i', curve: 20 },
+  { from: 'i', to: 'net', curve: 20 },
+  { from: 'net', to: 'a', en: 'answer (result)', es: 'respuesta (resultado)', curve: 20 },
+]" :groups="[
+  { id: 'b', en: 'System B', es: 'Sistema B', nodes: ['i'] },
+]" />
+</div>
 
 ---
 
@@ -3221,7 +4525,7 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 - Ventajas
   - Aprovechar capacidades de terceras partes
     - Capacidades computacionales, de memoria, etc.
-- Problemas
+- Retos
   - Seguridad
     - Código no confiable
     - Virus = variante de este estilo
@@ -3273,8 +4577,21 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/mobile-agents-en.png" class="absolute mix-blend-multiply" style="left: 49.8%; top: 37.1%; width: 42.4%" /></En>
-<Es><img src="/images/mobile-agents-es.png" class="absolute mix-blend-multiply" style="left: 35.8%; top: 54.7%; width: 42.4%" /></Es>
+<div class="absolute right-12 bottom-6 w-[560px]">
+<DragDiagram :width="600" :height="215" :box-width="130" :nodes="[
+  { id: 'pa', en: 'Program', es: 'Programa', x: 95, y: 95, kind: 'code' },
+  { id: 'ia', en: 'Interpreter', es: 'Intérprete', x: 95, y: 180 },
+  { id: 'pb', en: 'Program', es: 'Programa', x: 505, y: 95, kind: 'code' },
+  { id: 'ib', en: 'Interpreter', es: 'Intérprete', x: 505, y: 180 },
+]" :links="[
+  { from: 'ia', to: 'pa', en: 'runs', es: 'ejecuta' },
+  { from: 'ib', to: 'pb', en: 'runs', es: 'ejecuta' },
+  { from: 'pa', to: 'pb', en: 'moves with its state', es: 'se mueve con su estado', dashed: true },
+]" :groups="[
+  { id: 'a', en: 'System A', es: 'Sistema A', nodes: ['pa', 'ia'] },
+  { id: 'b', en: 'System B', es: 'Sistema B', nodes: ['pb', 'ib'] },
+]" />
+</div>
 
 ---
 
@@ -3297,10 +4614,21 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/mobile-agents-2-en.png" class="absolute mix-blend-multiply" style="left: 43.8%; top: 53.5%; width: 25.8%" /></En>
-<Es><img src="/images/mobile-agents-2-es.png" class="absolute mix-blend-multiply" style="left: 25.9%; top: 64.2%; width: 25.8%" /></Es>
-<En><img src="/images/mobile-agents-3-en.png" class="absolute mix-blend-multiply" style="left: 69.2%; top: 64.2%; width: 27.2%" /></En>
-<Es><img src="/images/mobile-agents-3-es.png" class="absolute mix-blend-multiply" style="left: 51.0%; top: 77.3%; width: 27.2%" /></Es>
+<div class="absolute right-12 bottom-6 w-[480px]">
+<DragDiagram :width="600" :height="215" :box-width="130" :legend="false" :nodes="[
+  { id: 'pa', en: 'Program', es: 'Programa', x: 95, y: 95, kind: 'code' },
+  { id: 'ia', en: 'Interpreter', es: 'Intérprete', x: 95, y: 180 },
+  { id: 'pb', en: 'Program', es: 'Programa', x: 505, y: 95, kind: 'code' },
+  { id: 'ib', en: 'Interpreter', es: 'Intérprete', x: 505, y: 180 },
+]" :links="[
+  { from: 'ia', to: 'pa', en: 'runs', es: 'ejecuta' },
+  { from: 'ib', to: 'pb', en: 'runs', es: 'ejecuta' },
+  { from: 'pa', to: 'pb', en: 'moves with its state', es: 'se mueve con su estado', dashed: true },
+]" :groups="[
+  { id: 'a', en: 'System A', es: 'Sistema A', nodes: ['pa', 'ia'] },
+  { id: 'b', en: 'System B', es: 'Sistema B', nodes: ['pb', 'ib'] },
+]" />
+</div>
 
 ---
 
@@ -3323,10 +4651,21 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/mobile-agents-4-en.png" class="absolute mix-blend-multiply" style="left: 43.8%; top: 54.8%; width: 25.8%" /></En>
-<Es><img src="/images/mobile-agents-2-es.png" class="absolute mix-blend-multiply" style="left: 25.9%; top: 64.2%; width: 25.8%" /></Es>
-<En><img src="/images/mobile-agents-5-en.png" class="absolute mix-blend-multiply" style="left: 69.2%; top: 65.5%; width: 27.2%" /></En>
-<Es><img src="/images/mobile-agents-3-es.png" class="absolute mix-blend-multiply" style="left: 51.0%; top: 77.3%; width: 27.2%" /></Es>
+<div class="absolute right-12 bottom-6 w-[480px]">
+<DragDiagram :width="600" :height="215" :box-width="130" :legend="false" :nodes="[
+  { id: 'pa', en: 'Program', es: 'Programa', x: 95, y: 95, kind: 'code' },
+  { id: 'ia', en: 'Interpreter', es: 'Intérprete', x: 95, y: 180 },
+  { id: 'pb', en: 'Program', es: 'Programa', x: 505, y: 95, kind: 'code' },
+  { id: 'ib', en: 'Interpreter', es: 'Intérprete', x: 505, y: 180 },
+]" :links="[
+  { from: 'ia', to: 'pa', en: 'runs', es: 'ejecuta' },
+  { from: 'ib', to: 'pb', en: 'runs', es: 'ejecuta' },
+  { from: 'pa', to: 'pb', en: 'moves with its state', es: 'se mueve con su estado', dashed: true },
+]" :groups="[
+  { id: 'a', en: 'System A', es: 'Sistema A', nodes: ['pa', 'ia'] },
+  { id: 'b', en: 'System B', es: 'Sistema B', nodes: ['pb', 'ib'] },
+]" />
+</div>
 
 ---
 
@@ -3370,8 +4709,7 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 
 </Es>
 
-<En><img src="/images/mobile-agents-6-en.png" class="absolute mix-blend-multiply" style="left: 53.2%; top: 19.0%; width: 37.6%" /></En>
-<Es><img src="/images/mobile-agents-6-es.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 40.7%" /></Es>
+
 
 ---
 
@@ -3387,15 +4725,28 @@ Plugins · Microkernel · Reflection · Intérpretes y DSL · Código móvil · 
 </En>
 <Es>
 
-- Problemas
+- Retos
   - Complejidad de configuración
   - Seguridad
     - Código malicioso o incorrecto
 
 </Es>
 
-<img src="/images/mobile-agents-7.png" class="absolute mix-blend-multiply" style="left: 44.4%; top: 20.4%; width: 25.8%" />
-<img src="/images/mobile-agents-8.png" class="absolute mix-blend-multiply" style="left: 69.8%; top: 31.1%; width: 27.2%" />
+<div class="absolute right-12 bottom-6 w-[480px]">
+<DragDiagram :width="600" :height="215" :box-width="130" :legend="false" :nodes="[
+  { id: 'pa', en: 'Program', es: 'Programa', x: 95, y: 95, kind: 'code' },
+  { id: 'ia', en: 'Interpreter', es: 'Intérprete', x: 95, y: 180 },
+  { id: 'pb', en: 'Program', es: 'Programa', x: 505, y: 95, kind: 'code' },
+  { id: 'ib', en: 'Interpreter', es: 'Intérprete', x: 505, y: 180 },
+]" :links="[
+  { from: 'ia', to: 'pa', en: 'runs', es: 'ejecuta' },
+  { from: 'ib', to: 'pb', en: 'runs', es: 'ejecuta' },
+  { from: 'pa', to: 'pb', en: 'moves with its state', es: 'se mueve con su estado', dashed: true },
+]" :groups="[
+  { id: 'a', en: 'System A', es: 'Sistema A', nodes: ['pa', 'ia'] },
+  { id: 'b', en: 'System B', es: 'Sistema B', nodes: ['pb', 'ib'] },
+]" />
+</div>
 
 ---
 
