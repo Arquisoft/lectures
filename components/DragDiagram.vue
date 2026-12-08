@@ -31,7 +31,6 @@
 //   around that group (nested groups, for example a system and its subsystems)
 // A legend shows the kinds in the diagram. Use :legend="false" to hide it.
 // Keep the markdown attribute without blank lines.
-import { useNav } from '@slidev/client'
 import { drag, select } from 'd3'
 import { computed, onMounted, ref, watch } from 'vue'
 import { lang, t } from '../composables/useLang'
@@ -98,8 +97,6 @@ const CHAR = 7.1 // average width of a character at 13px
 const GROUP_PAD = 12
 const GROUP_TITLE = 18
 
-// No drag hint in the PDF export.
-const { isPrintMode } = useNav()
 const svg = ref<SVGSVGElement>()
 const uid = Math.random().toString(36).slice(2, 8)
 const kindOf = (n: DiagramNode) => (n.kind && n.kind in KIND_NAMES ? n.kind : 'step')
@@ -313,16 +310,13 @@ watch(() => [props.nodes, props.links, props.groups], () => { resetPositions(); 
       ref="svg" class="drag-diagram" data-drag-diagram
       :viewBox="`0 0 ${width} ${height}`" :style="{ aspectRatio: `${width} / ${height}` }"
     />
-    <div class="dd-footer">
+    <div v-if="legend" class="dd-footer">
       <div v-if="legend" class="dd-legend">
         <span v-for="k in kinds" :key="k" :class="`dd-legend-item dd-${k}`">
           <svg v-if="ICONS[k]" viewBox="0 0 24 24" class="dd-icon" v-html="ICONS[k]" />
           <span v-else class="dd-swatch" />
           {{ t(KIND_NAMES[k][0], KIND_NAMES[k][1]) }}
         </span>
-      </div>
-      <div v-if="!isPrintMode" class="dd-hint">
-        {{ t('Drag the boxes to move them', 'Arrastra las cajas para moverlas') }}
       </div>
     </div>
   </div>
@@ -375,5 +369,4 @@ watch(() => [props.nodes, props.links, props.groups], () => { resetPositions(); 
 .dd-legend-item { display: inline-flex; align-items: center; gap: 0.25rem; }
 .dd-legend .dd-icon { width: 14px; height: 14px; stroke: var(--dd-stroke); }
 .dd-swatch { display: inline-block; width: 12px; height: 10px; border-radius: 2px; background: var(--dd-fill); border: 1.3px solid var(--dd-stroke); }
-.dd-hint { margin-left: auto; opacity: 0.7; white-space: nowrap; }
 </style>

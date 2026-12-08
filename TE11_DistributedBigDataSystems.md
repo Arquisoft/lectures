@@ -838,9 +838,6 @@ Hub & Spoke · Bus
 </div>
 </div>
 
-<En><img src="/images/broker-3-en.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 40.0%" /></En>
-<Es><img src="/images/broker-3-es.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 47.5%" /></Es>
-
 ---
 
 # <T en="Broker" es="Patrón Bróker" />

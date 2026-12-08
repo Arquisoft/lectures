@@ -779,20 +779,8 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 
 </Es>
 
-<div class="absolute right-10 bottom-6 w-[560px]">
-<DragDiagram :width="560" :height="290" :box-width="140" :nodes="[
-  { id: 'user', en: 'User', es: 'Usuario', x: 55, y: 130, w: 100, kind: 'human' },
-  { id: 'v1', en: 'View 1: icons', es: 'Vista 1: iconos', x: 265, y: 40, w: 140, kind: 'interface' },
-  { id: 'v2', en: 'View 2: 3D scene', es: 'Vista 2: escena 3D', x: 265, y: 130, w: 140, kind: 'interface' },
-  { id: 'c', en: 'Controller', es: 'Controlador', x: 265, y: 255, w: 140 },
-  { id: 'm', en: 'Model: cube, sphere, cone', es: 'Modelo: cubo, esfera, cono', x: 478, y: 130, w: 150, kind: 'data' },
-]" :links="[
-  { from: 'v1', to: 'user', en: 'mental model', es: 'modelo mental' }, { from: 'v2', to: 'user' },
-  { from: 'user', to: 'c', en: 'events', es: 'eventos' },
-  { from: 'c', to: 'v2', en: 'updates', es: 'actualiza' }, { from: 'c', to: 'm', en: 'updates', es: 'actualiza' },
-  { from: 'm', to: 'v1', en: 'state', es: 'estado', dashed: true }, { from: 'm', to: 'v2', dashed: true },
-]" />
-</div>
+<En><img src="/images/mvc-en.jpg" class="absolute mix-blend-multiply" style="left: 30.0%; top: 50.0%; width: 68.8%" /></En>
+<Es><img src="/images/mvc-es.jpg" class="absolute mix-blend-multiply" style="left: 41.1%; top: 59.3%; width: 57.2%" /></Es>
 
 ---
 
@@ -813,20 +801,8 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 
 </Es>
 
-<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[620px]">
-<DragDiagram :width="620" :height="290" :box-width="140" :nodes="[
-  { id: 'user', en: 'User', es: 'Usuario', x: 57, y: 130, w: 100, kind: 'human' },
-  { id: 'v1', en: 'View 1: icons', es: 'Vista 1: iconos', x: 293, y: 40, w: 140, kind: 'interface' },
-  { id: 'v2', en: 'View 2: 3D scene', es: 'Vista 2: escena 3D', x: 293, y: 130, w: 140, kind: 'interface' },
-  { id: 'c', en: 'Controller', es: 'Controlador', x: 293, y: 255, w: 140 },
-  { id: 'm', en: 'Model: cube, sphere, cone', es: 'Modelo: cubo, esfera, cono', x: 538, y: 130, w: 150, kind: 'data' },
-]" :links="[
-  { from: 'v1', to: 'user', en: 'mental model', es: 'modelo mental' }, { from: 'v2', to: 'user' },
-  { from: 'user', to: 'c', en: 'events', es: 'eventos' },
-  { from: 'c', to: 'v2', en: 'updates', es: 'actualiza' }, { from: 'c', to: 'm', en: 'updates', es: 'actualiza' },
-  { from: 'm', to: 'v1', en: 'state', es: 'estado', dashed: true }, { from: 'm', to: 'v2', dashed: true },
-]" />
-</div>
+<En><img src="/images/mvc-en.jpg" class="absolute left-1/2 -translate-x-1/2 bottom-6 h-64 mix-blend-multiply" /></En>
+<Es><img src="/images/mvc-2.jpg" class="absolute mix-blend-multiply" style="left: 12.9%; top: 49.5%; width: 73.1%" /></Es>
 
 ---
 
@@ -855,20 +831,8 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 
 </Es>
 
-<div class="absolute right-8 bottom-6 w-[470px]">
-<DragDiagram :width="470" :height="290" :box-width="140" :legend="false" :nodes="[
-  { id: 'user', en: 'User', es: 'Usuario', x: 55, y: 130, w: 100, kind: 'human' },
-  { id: 'v1', en: 'View 1: icons', es: 'Vista 1: iconos', x: 222, y: 40, w: 140, kind: 'interface' },
-  { id: 'v2', en: 'View 2: 3D scene', es: 'Vista 2: escena 3D', x: 222, y: 130, w: 140, kind: 'interface' },
-  { id: 'c', en: 'Controller', es: 'Controlador', x: 222, y: 255, w: 140 },
-  { id: 'm', en: 'Model: cube, sphere, cone', es: 'Modelo: cubo, esfera, cono', x: 388, y: 130, w: 150, kind: 'data' },
-]" :links="[
-  { from: 'v1', to: 'user', en: 'mental model', es: 'modelo mental' }, { from: 'v2', to: 'user' },
-  { from: 'user', to: 'c', en: 'events', es: 'eventos' },
-  { from: 'c', to: 'v2', en: 'updates', es: 'actualiza' }, { from: 'c', to: 'm', en: 'updates', es: 'actualiza' },
-  { from: 'm', to: 'v1', en: 'state', es: 'estado', dashed: true }, { from: 'm', to: 'v2', dashed: true },
-]" />
-</div>
+<En><img src="/images/mvc-3-en.jpg" class="absolute mix-blend-multiply" style="left: 42.3%; top: 59.0%; width: 56.1%" /></En>
+<Es><img src="/images/mvc-3-es.jpg" class="absolute mix-blend-multiply" style="left: 55.2%; top: 15.0%; width: 44.8%" /></Es>
 
 ---
 
@@ -893,20 +857,8 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 
 </Es>
 
-<div class="absolute right-8 bottom-6 w-[470px]">
-<DragDiagram :width="470" :height="290" :box-width="140" :legend="false" :nodes="[
-  { id: 'user', en: 'User', es: 'Usuario', x: 55, y: 130, w: 100, kind: 'human' },
-  { id: 'v1', en: 'View 1: icons', es: 'Vista 1: iconos', x: 222, y: 40, w: 140, kind: 'interface' },
-  { id: 'v2', en: 'View 2: 3D scene', es: 'Vista 2: escena 3D', x: 222, y: 130, w: 140, kind: 'interface' },
-  { id: 'c', en: 'Controller', es: 'Controlador', x: 222, y: 255, w: 140 },
-  { id: 'm', en: 'Model: cube, sphere, cone', es: 'Modelo: cubo, esfera, cono', x: 388, y: 130, w: 150, kind: 'data' },
-]" :links="[
-  { from: 'v1', to: 'user', en: 'mental model', es: 'modelo mental' }, { from: 'v2', to: 'user' },
-  { from: 'user', to: 'c', en: 'events', es: 'eventos' },
-  { from: 'c', to: 'v2', en: 'updates', es: 'actualiza' }, { from: 'c', to: 'm', en: 'updates', es: 'actualiza' },
-  { from: 'm', to: 'v1', en: 'state', es: 'estado', dashed: true }, { from: 'm', to: 'v2', dashed: true },
-]" />
-</div>
+<En><img src="/images/mvc-3-en.jpg" class="absolute mix-blend-multiply" style="left: 42.3%; top: 59.0%; width: 56.1%" /></En>
+<Es><img src="/images/mvc-4-es.jpg" class="absolute mix-blend-multiply" style="left: 54.7%; top: 54.9%; width: 43.3%" /></Es>
 
 ---
 
@@ -994,20 +946,8 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 
 </Es>
 
-<div class="absolute right-8 bottom-6 w-[420px]">
-<DragDiagram :width="470" :height="290" :box-width="140" :legend="false" :nodes="[
-  { id: 'user', en: 'User', es: 'Usuario', x: 55, y: 130, w: 100, kind: 'human' },
-  { id: 'v1', en: 'View 1: icons', es: 'Vista 1: iconos', x: 222, y: 40, w: 140, kind: 'interface' },
-  { id: 'v2', en: 'View 2: 3D scene', es: 'Vista 2: escena 3D', x: 222, y: 130, w: 140, kind: 'interface' },
-  { id: 'c', en: 'Controller', es: 'Controlador', x: 222, y: 255, w: 140 },
-  { id: 'm', en: 'Model: cube, sphere, cone', es: 'Modelo: cubo, esfera, cono', x: 388, y: 130, w: 150, kind: 'data' },
-]" :links="[
-  { from: 'v1', to: 'user', en: 'mental model', es: 'modelo mental' }, { from: 'v2', to: 'user' },
-  { from: 'user', to: 'c', en: 'events', es: 'eventos' },
-  { from: 'c', to: 'v2', en: 'updates', es: 'actualiza' }, { from: 'c', to: 'm', en: 'updates', es: 'actualiza' },
-  { from: 'm', to: 'v1', en: 'state', es: 'estado', dashed: true }, { from: 'm', to: 'v2', dashed: true },
-]" />
-</div>
+<En><img src="/images/mvc-6-en.jpg" class="absolute mix-blend-multiply" style="left: 54.0%; top: 67.4%; width: 44.4%" /></En>
+<Es><img src="/images/mvc-4-es.jpg" class="absolute mix-blend-multiply" style="left: 55.2%; top: 68.6%; width: 43.3%" /></Es>
 
 ---
 
@@ -1032,20 +972,8 @@ MVC: Modelo - vista - controlador · Variaciones de MVC · PAC: Presentación - 
 
 </Es>
 
-<div class="absolute right-8 bottom-6 w-[520px]">
-<DragDiagram :width="520" :height="290" :box-width="140" :nodes="[
-  { id: 'user', en: 'User', es: 'Usuario', x: 55, y: 130, w: 100, kind: 'human' },
-  { id: 'v1', en: 'View 1: icons', es: 'Vista 1: iconos', x: 246, y: 40, w: 140, kind: 'interface' },
-  { id: 'v2', en: 'View 2: 3D scene', es: 'Vista 2: escena 3D', x: 246, y: 130, w: 140, kind: 'interface' },
-  { id: 'c', en: 'Controller', es: 'Controlador', x: 246, y: 255, w: 140 },
-  { id: 'm', en: 'Model: cube, sphere, cone', es: 'Modelo: cubo, esfera, cono', x: 438, y: 130, w: 150, kind: 'data' },
-]" :links="[
-  { from: 'v1', to: 'user', en: 'mental model', es: 'modelo mental' }, { from: 'v2', to: 'user' },
-  { from: 'user', to: 'c', en: 'events', es: 'eventos' },
-  { from: 'c', to: 'v2', en: 'updates', es: 'actualiza' }, { from: 'c', to: 'm', en: 'updates', es: 'actualiza' },
-  { from: 'm', to: 'v1', en: 'state', es: 'estado', dashed: true }, { from: 'm', to: 'v2', dashed: true },
-]" />
-</div>
+<En><img src="/images/mvc-3-en.jpg" class="absolute mix-blend-multiply" style="left: 42.3%; top: 59.0%; width: 56.1%" /></En>
+<Es><img src="/images/mvc-3-es.jpg" class="absolute mix-blend-multiply" style="left: 55.2%; top: 15.0%; width: 44.8%" /></Es>
 
 ---
 
