@@ -1939,10 +1939,10 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 </Es>
 
 <div class="absolute right-12 bottom-8 w-[440px]">
-<DragDiagram :width="440" :height="255" :box-width="121" :nodes="[
-  { id: 'c1', en: 'Client requests', es: 'Peticiones de clientes', x: 70, y: 25, w: 130, kind: 'device' },
-  { id: 'c2', en: 'Client requests', es: 'Peticiones de clientes', x: 220, y: 25, w: 130, kind: 'device' },
-  { id: 'c3', en: 'Client requests', es: 'Peticiones de clientes', x: 370, y: 25, w: 130, kind: 'device' },
+<DragDiagram :width="440" :height="264" :box-width="121" :nodes="[
+  { id: 'c1', en: 'Client requests', es: 'Peticiones de clientes', x: 70, y: 32, w: 130, kind: 'device' },
+  { id: 'c2', en: 'Client requests', es: 'Peticiones de clientes', x: 220, y: 32, w: 130, kind: 'device' },
+  { id: 'c3', en: 'Client requests', es: 'Peticiones de clientes', x: 370, y: 32, w: 130, kind: 'device' },
   { id: 'api', en: 'API layer', es: 'Capa API', x: 220, y: 90, w: 410, kind: 'interface' },
   { id: 's0', en: 'Service', es: 'Servicio', x: 86, y: 160, w: 121 },
   { id: 's1', en: 'Service', es: 'Servicio', x: 219, y: 160, w: 121 },
@@ -1984,10 +1984,10 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 </Es>
 
 <div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[700px]">
-<DragDiagram :width="700" :height="255" :box-width="120" :nodes="[
-  { id: 'c1', en: 'Client requests', es: 'Peticiones de clientes', x: 180, y: 25, w: 130, kind: 'device' },
-  { id: 'c2', en: 'Client requests', es: 'Peticiones de clientes', x: 350, y: 25, w: 130, kind: 'device' },
-  { id: 'c3', en: 'Client requests', es: 'Peticiones de clientes', x: 520, y: 25, w: 130, kind: 'device' },
+<DragDiagram :width="700" :height="264" :box-width="120" :nodes="[
+  { id: 'c1', en: 'Client requests', es: 'Peticiones de clientes', x: 180, y: 32, w: 130, kind: 'device' },
+  { id: 'c2', en: 'Client requests', es: 'Peticiones de clientes', x: 350, y: 32, w: 130, kind: 'device' },
+  { id: 'c3', en: 'Client requests', es: 'Peticiones de clientes', x: 520, y: 32, w: 130, kind: 'device' },
   { id: 'api', en: 'API layer', es: 'Capa API', x: 350, y: 90, w: 670, kind: 'interface' },
   { id: 's0', en: 'Service', es: 'Servicio', x: 86, y: 160, w: 120 },
   { id: 's1', en: 'Service', es: 'Servicio', x: 218, y: 160, w: 120 },
@@ -2038,10 +2038,10 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 </Es>
 
 <div class="absolute right-12 bottom-6 w-[440px]">
-<DragDiagram :width="440" :height="255" :box-width="121" :legend="false" :nodes="[
-  { id: 'c1', en: 'Client requests', es: 'Peticiones de clientes', x: 70, y: 25, w: 130, kind: 'device' },
-  { id: 'c2', en: 'Client requests', es: 'Peticiones de clientes', x: 220, y: 25, w: 130, kind: 'device' },
-  { id: 'c3', en: 'Client requests', es: 'Peticiones de clientes', x: 370, y: 25, w: 130, kind: 'device' },
+<DragDiagram :width="440" :height="264" :box-width="121" :legend="false" :nodes="[
+  { id: 'c1', en: 'Client requests', es: 'Peticiones de clientes', x: 70, y: 32, w: 130, kind: 'device' },
+  { id: 'c2', en: 'Client requests', es: 'Peticiones de clientes', x: 220, y: 32, w: 130, kind: 'device' },
+  { id: 'c3', en: 'Client requests', es: 'Peticiones de clientes', x: 370, y: 32, w: 130, kind: 'device' },
   { id: 'api', en: 'API layer', es: 'Capa API', x: 220, y: 90, w: 410, kind: 'interface' },
   { id: 's0', en: 'Service', es: 'Servicio', x: 86, y: 160, w: 121 },
   { id: 's1', en: 'Service', es: 'Servicio', x: 219, y: 160, w: 121 },
@@ -2090,10 +2090,10 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 </Es>
 
 <div class="absolute right-12 bottom-6 w-[440px]">
-<DragDiagram :width="440" :height="255" :box-width="121" :legend="false" :nodes="[
-  { id: 'c1', en: 'Client requests', es: 'Peticiones de clientes', x: 70, y: 25, w: 130, kind: 'device' },
-  { id: 'c2', en: 'Client requests', es: 'Peticiones de clientes', x: 220, y: 25, w: 130, kind: 'device' },
-  { id: 'c3', en: 'Client requests', es: 'Peticiones de clientes', x: 370, y: 25, w: 130, kind: 'device' },
+<DragDiagram :width="440" :height="264" :box-width="121" :legend="false" :nodes="[
+  { id: 'c1', en: 'Client requests', es: 'Peticiones de clientes', x: 70, y: 32, w: 130, kind: 'device' },
+  { id: 'c2', en: 'Client requests', es: 'Peticiones de clientes', x: 220, y: 32, w: 130, kind: 'device' },
+  { id: 'c3', en: 'Client requests', es: 'Peticiones de clientes', x: 370, y: 32, w: 130, kind: 'device' },
   { id: 'api', en: 'API layer', es: 'Capa API', x: 220, y: 90, w: 410, kind: 'interface' },
   { id: 's0', en: 'Service', es: 'Servicio', x: 86, y: 160, w: 121 },
   { id: 's1', en: 'Service', es: 'Servicio', x: 219, y: 160, w: 121 },

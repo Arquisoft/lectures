@@ -231,22 +231,26 @@ for (const lecture of decks) {
       try {
         const { page } = deck
         const slideshow = '#slide-content #slideshow'
+        // The navigation bar shows at the bottom left on hover. It can cover a box of the zoomed slide.
+        await page.addStyleTag({ content: 'div:has(> nav.flex-col) { visibility: hidden !important; }' })
         for (const no of dragSlides) {
           await showSlide(page, no)
           const svg = `#slide-content .slidev-page-active[data-slidev-no="${no}"] svg[data-drag-diagram]`
           await page.waitForSelector(`${svg} g[data-node]`)
-          const id = await page.getAttribute(`${svg} g[data-node]`, 'data-node')
-          const box = `${svg} g[data-node="${id}"]`
-          const dragBy = async (dx, dy) => {
+          // A slide can show several diagrams: drag the first box of the first one.
+          await page.evaluate(([sel, no]) => document.querySelector(`${sel} g[data-node]`).setAttribute('data-test-drag', no), [svg, String(no)])
+          const box = `${svg} g[data-test-drag="${no}"]`
+          const dragBy = async (dx, dy, step) => {
             const before = await page.getAttribute(box, 'transform')
             const r = await page.locator(box).boundingBox()
             await page.mouse.move(r.x + r.width / 2, r.y + r.height / 2)
             await page.mouse.down()
             await page.mouse.move(r.x + r.width / 2 + dx, r.y + r.height / 2 + dy, { steps: 5 })
             await page.mouse.up()
-            await page.waitForFunction(([sel, t]) => document.querySelector(sel).getAttribute('transform') !== t, [box, before])
+            await page.waitForFunction(([sel, t]) => document.querySelector(sel).getAttribute('transform') !== t, [box, before], { timeout: 5000 })
+              .catch(() => assert.fail(`slide ${no}: the box did not move (${step})`))
           }
-          await dragBy(40, 30)
+          await dragBy(40, 30, 'not zoomed')
 
           // Zoomed in (around the box): dragging the box moves the box, not the slide.
           await page.evaluate(([sel, target]) => {
@@ -255,7 +259,7 @@ for (const lecture of decks) {
           }, [slideshow, box])
           await page.waitForFunction(sel => /scale\(2\)/.test(document.querySelector(sel).style.transform), slideshow)
           const zoomed = await page.evaluate(sel => document.querySelector(sel).style.transform, slideshow)
-          await dragBy(-20, -15)
+          await dragBy(-20, -15, 'zoomed')
           assert.equal(await page.evaluate(sel => document.querySelector(sel).style.transform, slideshow), zoomed, `slide ${no}: the slide did not pan`)
           await page.keyboard.press('Escape')
           await page.waitForFunction(sel => document.querySelector(sel).style.transform === '', slideshow)

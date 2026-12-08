@@ -529,7 +529,7 @@ layout: section
   { id: 'lat', en: 'Latency', es: 'Latencia', x: 495, y: 22 },
   { id: 'ac', en: 'Access control', es: 'Control de acceso', x: 495, y: 66 },
   { id: 'ds', en: 'Data security', es: 'Seguridad de los datos', x: 495, y: 110 },
-  { id: 's1', en: 'Stimulus: 20 users access the system at the same time. Response: the system handles the requests and responds in an acceptable time. Response measure: less than 1 second.', es: 'Estímulo: 20 usuarios acceden al sistema a la vez. Respuesta: el sistema gestiona las peticiones y responde en un tiempo aceptable. Medida de respuesta: menos de 1 segundo.', x: 805, y: 48, w: 330 },
+  { id: 's1', en: 'Stimulus: 20 users access the system at the same time. Response: the system handles the requests and responds in an acceptable time. Response measure: less than 1 second.', es: 'Estímulo: 20 usuarios acceden al sistema a la vez. Respuesta: el sistema gestiona las peticiones y responde en un tiempo aceptable. Medida de respuesta: menos de 1 segundo.', x: 805, y: 62, w: 330 },
 ]" :links="[
   { from: 'root', to: 'perf', arrow: false, tree: true }, { from: 'root', to: 'sec', arrow: false, tree: true }, { from: 'root', to: 'rel', arrow: false, tree: true },
   { from: 'root', to: 'ava', arrow: false, tree: true }, { from: 'root', to: 'sca', arrow: false, tree: true }, { from: 'root', to: 'usa', arrow: false, tree: true },

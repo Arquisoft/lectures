@@ -2200,7 +2200,7 @@ layout: section
 <div class="absolute right-12 bottom-6 w-[440px]">
 
 <DragDiagram :width="470" :height="200" :box-width="140" :nodes="[
-  { id: 'run', en: 'Run tests', es: 'Ejecutar pruebas', x: 235, y: 25, kind: 'result' },
+  { id: 'run', en: 'Run tests', es: 'Ejecutar pruebas', x: 235, y: 32, kind: 'result' },
   { id: 'td', en: 'Prepare test data', es: 'Preparar datos de prueba', x: 75, y: 100 },
   { id: 'tc', en: 'Compile test code', es: 'Compilar código de prueba', x: 235, y: 100 },
   { id: 'sc', en: 'Compile source code', es: 'Compilar código fuente', x: 395, y: 100 },
