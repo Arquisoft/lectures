@@ -70,36 +70,36 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
 
 <En>
 
-- An application generates a data file that is consumed by another
+- An application generates a data file that another application consumes
   - One of the most common solutions
-- Advantages
-  - Independence between A and B
-  - Low coupling
-  - Easier debugging
-    - By checking intermediate files
 
 </En>
 <Es>
 
-<div style="width: 68%">
-
-- Una aplicación genera un fichero de datos que es consumido por otra
+- Una aplicación genera un fichero de datos que otra aplicación consume
   - Una de las soluciones más comunes
-
-</div>
 
 </Es>
 
-<En><img src="/images/file-transfer-en.png" class="absolute mix-blend-multiply" style="left: 82.6%; top: 37.0%; width: 12.3%" /></En>
-<Es><img src="/images/file-transfer-es.png" class="absolute mix-blend-multiply" style="left: 69.6%; top: 45.4%; width: 12.3%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[600px]">
+<DragDiagram :width="600" :height="80" :box-width="130" :nodes="[
+  { id: 'a', en: 'Application A', es: 'Aplicación A', x: 75, y: 40 },
+  { id: 'f', en: 'File', es: 'Fichero', x: 300, y: 40, w: 110, kind: 'data' },
+  { id: 'b', en: 'Application B', es: 'Aplicación B', x: 525, y: 40 },
+]" :links="[
+  { from: 'a', to: 'f', en: 'exports', es: 'exporta' },
+  { from: 'f', to: 'b', en: 'imports', es: 'importa' },
+]" />
+</div>
 
 ---
 
 # <T en="File transfer" es="Transferencia de ficheros" />
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 43%">
+<En>
 
 - Advantages
   - Low coupling
@@ -107,12 +107,8 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
   - Debugging
     - Analyzing intermediate files
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 43%">
 
 - Ventajas
   - Bajo acoplamiento
@@ -120,12 +116,36 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
   - Facilita depuración
     - Se pueden analizar datos del fichero
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - Agree on a common file format
+    - It can increase coupling
+  - Coordination
+    - After A sends the file, B can change it: there are 2 files
+  - It usually requires manual adjustments
+
+</En>
+<Es>
+
+- Retos
+  - Acordar un formato de fichero común
+    - Puede aumentar el acoplamiento
+  - Coordinación
+    - Después de que A envía el fichero, B puede cambiarlo: hay 2 ficheros
+  - Normalmente requiere ajustes manuales
 
 </Es>
 
-<En><img src="/images/file-transfer-2-en.png" class="absolute mix-blend-multiply" style="left: 48.9%; top: 15.0%; width: 51.0%" /></En>
-<Es><img src="/images/file-transfer-2-es.png" class="absolute mix-blend-multiply" style="left: 48.9%; top: 15.0%; width: 51.0%" /></Es>
+</div>
+</div>
+
+
 
 ---
 
@@ -134,7 +154,7 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
 <En>
 
 - Applications store their data in a shared database
-- Advantage
+- Advantages
   - Data are always available
   - Everyone has access to the same information
   - Consistency
@@ -154,9 +174,18 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
 
 </Es>
 
-<En><img src="/images/shared-database-en.png" class="absolute mix-blend-multiply" style="left: 58.4%; top: 49.5%; width: 38.2%" /></En>
-<Es><img src="/images/shared-database-es.png" class="absolute mix-blend-multiply" style="left: 55.4%; top: 33.8%; width: 38.2%" /></Es>
-<img src="/images/shared-database-2.png" class="absolute mix-blend-multiply" style="left: 59.6%; top: 15.0%; width: 38.2%" />
+<div class="absolute right-10 top-30 w-[400px]">
+<DragDiagram :width="400" :height="190" :box-width="120" :nodes="[
+  { id: 'a', en: 'Application A', es: 'Aplicación A', x: 65, y: 30, w: 120 },
+  { id: 'b', en: 'Application B', es: 'Aplicación B', x: 200, y: 30, w: 120 },
+  { id: 'c', en: 'Application C', es: 'Aplicación C', x: 335, y: 30, w: 120 },
+  { id: 'db', en: 'Database', es: 'Base de datos', x: 200, y: 160, w: 130, kind: 'data' },
+]" :links="[
+  { from: 'a', to: 'db', both: true },
+  { from: 'b', to: 'db', both: true },
+  { from: 'c', to: 'db', both: true },
+]" />
+</div>
 
 ---
 
@@ -178,7 +207,7 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
 </En>
 <Es>
 
-- Problemas
+- Retos
   - El esquema de la base de datos puede variar
     - Requiere esquema común para todas las aplicaciones
       - Fuente de problemas y conflictos
@@ -192,8 +221,18 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
 
 </Es>
 
-<En><img src="/images/shared-database-en.png" class="absolute mix-blend-multiply" style="left: 58.4%; top: 49.5%; width: 38.2%" /></En>
-<Es><img src="/images/shared-database-2.png" class="absolute mix-blend-multiply" style="left: 59.6%; top: 15.0%; width: 38.2%" /></Es>
+<div class="absolute right-12 bottom-6 w-[360px]">
+<DragDiagram :width="400" :height="190" :box-width="120" :legend="false" :nodes="[
+  { id: 'a', en: 'Application A', es: 'Aplicación A', x: 65, y: 30, w: 120 },
+  { id: 'b', en: 'Application B', es: 'Aplicación B', x: 200, y: 30, w: 120 },
+  { id: 'c', en: 'Application C', es: 'Aplicación C', x: 335, y: 30, w: 120 },
+  { id: 'db', en: 'Database', es: 'Base de datos', x: 200, y: 160, w: 130, kind: 'data' },
+]" :links="[
+  { from: 'a', to: 'db', both: true },
+  { from: 'b', to: 'db', both: true },
+  { from: 'c', to: 'db', both: true },
+]" />
+</div>
 
 ---
 
@@ -229,6 +268,10 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
 - An application calls a function from another application that could be in another machine
   - Invocation can pass parameters
   - Obtains an answer
+- Stub: on the client side
+  - It simulates a local method call for the client
+- Skeleton: on the server side
+  - It is the gatekeeper of the service implementation
 
 </En>
 <Es>
@@ -236,16 +279,26 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
 - Una aplicación invoca una función de otra aplicación que puede estar en otra máquina
   - En la invocación puede pasar parámetros
   - Obtiene una respuesta
-- Gran variedad de aplicaciones
-  - RPC, RMI, CORBA, .Net Remoting, ...
-  - Servicios web, ...
+- *Stub*: en el lado del cliente
+  - Simula para el cliente la llamada a un método local
+- *Skeleton*: en el lado del servidor
+  - Controla el acceso a la implementación del servicio
 
 </Es>
 
-<En><img src="/images/remote-procedure-call-rpc-en.png" class="absolute mix-blend-multiply" style="left: 56.9%; top: 35.7%; width: 41.5%" /></En>
-<Es><img src="/images/remote-procedure-call-rpc-es.png" class="absolute mix-blend-multiply" style="left: 57.6%; top: 42.0%; width: 41.5%" /></Es>
-<En><img src="/images/remote-procedure-call-rpc-2-en.png" class="absolute mix-blend-multiply" style="left: 48.7%; top: 62.6%; width: 46.8%" /></En>
-<Es><img src="/images/remote-procedure-call-rpc-2-es.png" class="absolute mix-blend-multiply" style="left: 49.8%; top: 65.2%; width: 47.0%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[760px]">
+<DragDiagram :width="760" :height="110" :box-width="120" :nodes="[
+  { id: 'a', en: 'Application A (client)', es: 'Aplicación A (cliente)', x: 95, y: 55, w: 170, kind: 'device' },
+  { id: 'st', en: 'Stub', es: 'Stub', x: 270, y: 55, w: 90, kind: 'interface' },
+  { id: 'sk', en: 'Skeleton', es: 'Skeleton', x: 490, y: 55, w: 100, kind: 'interface' },
+  { id: 'b', en: 'Application B (server)', es: 'Aplicación B (servidor)', x: 665, y: 55, w: 170, kind: 'server' },
+]" :links="[
+  { from: 'a', to: 'st', both: true },
+  { from: 'st', to: 'sk', en: 'call procedure', es: 'llamada al procedimiento', curve: 18 },
+  { from: 'sk', to: 'st', en: 'answer', es: 'respuesta', curve: 18 },
+  { from: 'sk', to: 'b', both: true },
+]" />
+</div>
 
 ---
 
@@ -272,37 +325,82 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
 
 </Es>
 
-<En><img src="/images/remote-procedure-call-rpc-3-en.png" class="absolute mix-blend-multiply" style="left: 56.3%; top: 42.0%; width: 41.4%" /></En>
-<Es><img src="/images/remote-procedure-call-rpc-3-es.png" class="absolute mix-blend-multiply" style="left: 54.4%; top: 50.5%; width: 41.5%" /></Es>
+<div class="absolute right-12 bottom-6 w-[590px]">
+<DragDiagram :width="590" :height="80" :box-width="100" :legend="false" :nodes="[
+  { id: 'a', en: 'Application A', es: 'Aplicación A', x: 65, y: 40, w: 120, kind: 'device' },
+  { id: 'st', en: 'Stub', es: 'Stub', x: 175, y: 40, w: 70, kind: 'interface' },
+  { id: 'sk', en: 'Skeleton', es: 'Skeleton', x: 400, y: 40, w: 90, kind: 'interface' },
+  { id: 'b', en: 'Application B', es: 'Aplicación B', x: 525, y: 40, w: 120, kind: 'server' },
+]" :links="[
+  { from: 'a', to: 'st', both: true },
+  { from: 'st', to: 'sk', en: 'call', es: 'llamada', curve: 16 },
+  { from: 'sk', to: 'st', en: 'answer', es: 'respuesta', curve: 16 },
+  { from: 'sk', to: 'b', both: true },
+]" />
+</div>
 
 ---
 
 # <T en="Remote Procedure Call (RPC)" es="Invocación procedimiento remoto" />
 
+<div class="grid grid-cols-2 gap-8">
+<div>
+
 <En>
 
 - Challenges
   - False sense of simplicity
-    - Remote procedure  procedure
+    - Remote procedure ≠ local procedure
       - 8 fallacies of distributed computing
   - Synchronous procedure calls
-    - Increase application coupling
+    - They increase the coupling between applications
 
 </En>
 <Es>
 
-- Problemas
+- Retos
   - Falsa sensación de sencillez
-    - Procedimiento remoto  Procedimiento
-      - 8 falacias de computación distribuida
-  - Invocaciones mediante sincronización
-    - Aumenta acoplamiento entre aplicaciones
+    - Procedimiento remoto ≠ procedimiento local
+      - 8 falacias de la computación distribuida
+  - Invocaciones síncronas
+    - Aumentan el acoplamiento entre aplicaciones
 
 </Es>
 
-<En><img src="/images/remote-procedure-call-rpc-4-en.png" class="absolute mix-blend-multiply" style="left: 10.5%; top: 28.4%; width: 84.6%" /></En>
-<Es><img src="/images/remote-procedure-call-rpc-4-es.png" class="absolute mix-blend-multiply" style="left: 57.6%; top: 26.2%; width: 41.5%" /></Es>
-<Es><img src="/images/remote-procedure-call-rpc-5-es.png" class="absolute mix-blend-multiply" style="left: 17.1%; top: 47.4%; width: 26.6%" /></Es>
+</div>
+<div>
+
+<En>
+
+- 8 fallacies of distributed computing
+  - The network is reliable
+  - Latency is zero
+  - Bandwidth is infinite
+  - The network is secure
+  - Topology does not change
+  - There is one administrator
+  - Transport cost is zero
+  - The network is homogeneous
+
+</En>
+<Es>
+
+- 8 falacias de la computación distribuida
+  - La red es fiable
+  - La latencia es cero
+  - El ancho de banda es infinito
+  - La red es segura
+  - La topología no cambia
+  - Hay un único administrador
+  - El coste de transporte es cero
+  - La red es homogénea
+
+</Es>
+
+</div>
+</div>
+
+
 
 ---
 
@@ -329,7 +427,7 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
 
 ---
 
-# <T en="Remote procedure call - gRPC" es="Invocación procedimiento remote - gRPC" />
+# <T en="Remote procedure call - gRPC" es="Invocación procedimiento remoto - gRPC" />
 
 <En>
 
@@ -360,7 +458,7 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
 
 - Multiple independent applications communicate sending messages through a channel
 - Asynchronous communication
-  - Applications send messages a continue their execution
+  - Applications send messages and continue their execution
 
 </En>
 <Es>
@@ -371,16 +469,27 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
 
 </Es>
 
-<En><img src="/images/messaging-en.png" class="absolute mix-blend-multiply" style="left: 57.9%; top: 50.6%; width: 39.1%" /></En>
-<Es><img src="/images/messaging-es.png" class="absolute mix-blend-multiply" style="left: 55.6%; top: 48.5%; width: 39.1%" /></Es>
+<div class="absolute right-12 bottom-6 w-[440px]">
+<DragDiagram :width="440" :height="140" :box-width="120" :nodes="[
+  { id: 'a', en: 'Application A', es: 'Aplicación A', x: 70, y: 30 },
+  { id: 'b', en: 'Application B', es: 'Aplicación B', x: 220, y: 30 },
+  { id: 'c', en: 'Application C', es: 'Aplicación C', x: 370, y: 30 },
+  { id: 'ch', en: 'Message channel', es: 'Canal de mensajes', x: 220, y: 115, w: 420, kind: 'connector' },
+]" :links="[
+  { from: 'a', to: 'ch', en: 'send', es: 'envía' },
+  { from: 'ch', to: 'b', en: 'receive', es: 'recibe' },
+  { from: 'ch', to: 'c' },
+]" />
+</div>
 
 ---
 
 # <T en="Messaging" es="Mensajería" />
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 43%">
+<En>
 
 - Advantages
   - Low coupling
@@ -390,12 +499,8 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
   - Implementation encapsulation
     - The only thing exposed is the type of messages
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 48%">
 
 - Ventajas
   - Bajo acoplamiento
@@ -405,13 +510,36 @@ Transferencia de ficheros · Base de datos compartida · Invocación procedimien
   - Encapsulación
     - Sólo se expone el tipo de mensajes
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - Implementation complexity
+    - Asynchronous communication
+  - Data transfer
+    - Adapt message formats
+  - Different topologies
+
+</En>
+<Es>
+
+- Retos
+  - Complejidad de implementación
+    - Comunicación asíncrona
+  - Transferencia de datos
+    - Adaptar formatos de mensajes
+  - Distintas topologías
 
 </Es>
 
-<En><img src="/images/messaging-2-en.png" class="absolute mix-blend-multiply" style="left: 57.9%; top: 15.0%; width: 39.1%" /></En>
-<En><img src="/images/messaging-3-en.png" class="absolute mix-blend-multiply" style="left: 50.1%; top: 37.8%; width: 38.5%" /></En>
-<Es><img src="/images/messaging-2-es.png" class="absolute mix-blend-multiply" style="left: 46.1%; top: 22.3%; width: 39.1%" /></Es>
+</div>
+</div>
+
+
 
 ---
 layout: section
@@ -440,9 +568,9 @@ Hub & Spoke · Bus
 
 <En>
 
-- Hub = Centralized message Broker
+- Hub = centralized message broker
   - It is in charge of integration
-- Every spoke ( Application) connects directly with the Hub
+- Every spoke (≈ Application) connects directly with the Hub
 - Hub handles the integration logic = single point of failure
 
 </En>
@@ -455,8 +583,20 @@ Hub & Spoke · Bus
 
 </Es>
 
-<En><img src="/images/hub-spoke-centralized-en.png" class="absolute mix-blend-multiply" style="left: 30.0%; top: 55.1%; width: 66.6%" /></En>
-<Es><img src="/images/hub-spoke-centralized-es.png" class="absolute mix-blend-multiply" style="left: 28.9%; top: 52.8%; width: 66.6%" /></Es>
+<div class="absolute right-12 bottom-6 w-[640px]">
+<DragDiagram :width="640" :height="190" :box-width="120" :nodes="[
+  { id: 'h', en: 'Hub or broker: central integration engine', es: 'Hub o bróker: motor central de integración', x: 320, y: 95, w: 200, kind: 'connector' },
+  { id: 'a1', en: 'Application 1', es: 'Aplicación 1', x: 70, y: 25 },
+  { id: 'a2', en: 'Application 2', es: 'Aplicación 2', x: 570, y: 25 },
+  { id: 'a3', en: 'Application 3', es: 'Aplicación 3', x: 70, y: 165 },
+  { id: 'a4', en: 'Application 4', es: 'Aplicación 4', x: 570, y: 165 },
+]" :links="[
+  { from: 'a1', to: 'h', en: 'adapter', es: 'adaptador', both: true },
+  { from: 'a2', to: 'h', en: 'adapter', es: 'adaptador', both: true },
+  { from: 'a3', to: 'h', en: 'adapter', es: 'adaptador', both: true },
+  { from: 'a4', to: 'h', en: 'adapter', es: 'adaptador', both: true },
+]" />
+</div>
 
 ---
 
@@ -466,7 +606,7 @@ Hub & Spoke · Bus
 
 - Each application contains its own integration machine
   - The logic (intelligence) is moved to the endpoints
-  - Bus  dumb pipe that carries "smart" messages
+  - Bus ≈ dumb pipe that carries "smart" messages
 - Publish/Subscribe style
 
 </En>
@@ -474,13 +614,30 @@ Hub & Spoke · Bus
 
 - Cada aplicación contiene su propia máquina de integración
   - La lógica (inteligencia) se mueve a los terminales
-  - Bus  canal *tonto* que lleva mensajes *listos*
+  - Bus ≈ canal *tonto* que lleva mensajes *listos*
 - Estilo Publish/Subscribe
 
 </Es>
 
-<En><img src="/images/bus-2-en.png" class="absolute mix-blend-multiply" style="left: 39.5%; top: 36.9%; width: 57.2%" /></En>
-<Es><img src="/images/bus-2-es.png" class="absolute mix-blend-multiply" style="left: 39.5%; top: 46.7%; width: 57.2%" /></Es>
+<div class="absolute right-12 bottom-6 w-[560px]">
+<DragDiagram :width="560" :height="245" :box-width="150" :nodes="[
+  { id: 'e1', en: 'Integration engine', es: 'Motor de integración', x: 95, y: 50, w: 150, kind: 'interface' },
+  { id: 'e2', en: 'Integration engine', es: 'Motor de integración', x: 465, y: 50, w: 150, kind: 'interface' },
+  { id: 'e3', en: 'Integration engine', es: 'Motor de integración', x: 95, y: 215, w: 150, kind: 'interface' },
+  { id: 'e4', en: 'Integration engine', es: 'Motor de integración', x: 465, y: 215, w: 150, kind: 'interface' },
+  { id: 'bus', en: 'Message bus', es: 'Bus de mensajes', x: 280, y: 128, w: 540, kind: 'connector' },
+]" :links="[
+  { from: 'e1', to: 'bus', both: true },
+  { from: 'e2', to: 'bus', both: true },
+  { from: 'e3', to: 'bus', both: true },
+  { from: 'e4', to: 'bus', both: true },
+]" :groups="[
+  { id: 'g1', en: 'Application 1', es: 'Aplicación 1', nodes: ['e1'] },
+  { id: 'g2', en: 'Application 2', es: 'Aplicación 2', nodes: ['e2'] },
+  { id: 'g3', en: 'Application 3', es: 'Aplicación 3', nodes: ['e3'] },
+  { id: 'g4', en: 'Application 4', es: 'Aplicación 4', nodes: ['e4'] },
+]" />
+</div>
 
 ---
 
@@ -551,8 +708,30 @@ Hub & Spoke · Bus
 
 </Es>
 
-<En><img src="/images/broker-en.png" class="absolute mix-blend-multiply" style="left: 34.5%; top: 37.4%; width: 58.9%" /></En>
-<Es><img src="/images/broker-es.png" class="absolute mix-blend-multiply" style="left: 18.9%; top: 36.3%; width: 59.0%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[700px]">
+<DragDiagram :width="700" :height="170" :box-width="100" :nodes="[
+  { id: 'c1', en: 'Client', es: 'Cliente', x: 55, y: 30, w: 90, kind: 'device' },
+  { id: 'st1', en: 'Stub', es: 'Stub', x: 165, y: 30, w: 80, kind: 'interface' },
+  { id: 'b1', en: 'Broker', es: 'Bróker', x: 350, y: 30, w: 110, kind: 'connector' },
+  { id: 'sk1', en: 'Skeleton', es: 'Skeleton', x: 535, y: 30, w: 90, kind: 'interface' },
+  { id: 's1', en: 'Server', es: 'Servidor', x: 645, y: 30, w: 90, kind: 'server' },
+  { id: 'c2', en: 'Client', es: 'Cliente', x: 55, y: 140, w: 90, kind: 'device' },
+  { id: 'st2', en: 'Stub', es: 'Stub', x: 165, y: 140, w: 80, kind: 'interface' },
+  { id: 'b2', en: 'Broker', es: 'Bróker', x: 350, y: 140, w: 110, kind: 'connector' },
+  { id: 'sk2', en: 'Skeleton', es: 'Skeleton', x: 535, y: 140, w: 90, kind: 'interface' },
+  { id: 's2', en: 'Server', es: 'Servidor', x: 645, y: 140, w: 90, kind: 'server' },
+]" :links="[
+  { from: 'c1', to: 'st1', both: true },
+  { from: 'st1', to: 'b1', both: true },
+  { from: 'b1', to: 'sk1', both: true },
+  { from: 'sk1', to: 's1', both: true },
+  { from: 'c2', to: 'st2', both: true },
+  { from: 'st2', to: 'b2', both: true },
+  { from: 'b2', to: 'sk2', both: true },
+  { from: 'sk2', to: 's2', both: true },
+  { from: 'b1', to: 'b2', en: 'bridge', es: 'bridge', both: true },
+]" />
+</div>
 
 ---
 
@@ -583,16 +762,29 @@ Hub & Spoke · Bus
 
 </Es>
 
-<En><img src="/images/broker-2-en.png" class="absolute mix-blend-multiply" style="left: 22.4%; top: 77.3%; width: 53.0%" /></En>
-<Es><img src="/images/broker-2-es.png" class="absolute mix-blend-multiply" style="left: 22.4%; top: 77.3%; width: 53.0%" /></Es>
+<div class="absolute right-12 bottom-6 w-[600px]">
+<DragDiagram :width="600" :height="60" :box-width="100" :legend="false" :nodes="[
+  { id: 'c1', en: 'Client', es: 'Cliente', x: 50, y: 30, w: 90, kind: 'device' },
+  { id: 'st1', en: 'Stub', es: 'Stub', x: 150, y: 30, w: 70, kind: 'interface' },
+  { id: 'b1', en: 'Broker', es: 'Bróker', x: 300, y: 30, w: 100, kind: 'connector' },
+  { id: 'sk1', en: 'Skeleton', es: 'Skeleton', x: 450, y: 30, w: 90, kind: 'interface' },
+  { id: 's1', en: 'Server', es: 'Servidor', x: 550, y: 30, w: 90, kind: 'server' },
+]" :links="[
+  { from: 'c1', to: 'st1', both: true },
+  { from: 'st1', to: 'b1', both: true },
+  { from: 'b1', to: 'sk1', both: true },
+  { from: 'sk1', to: 's1', both: true },
+]" />
+</div>
 
 ---
 
 # <T en="Broker" es="Patrón Bróker" />
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 47%">
+<En>
 
 - Advantages
   - Separation of concerns
@@ -605,12 +797,8 @@ Hub & Spoke · Bus
   - Interoperability
     - Using *bridges*
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 46%">
 
 - Ventajas
   - Separación de responsabilidades
@@ -623,9 +811,32 @@ Hub & Spoke · Bus
   - Interoperabilidad
     - Mediante *bridges*
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - Performance
+    - The broker adds an indirection layer
+  - It can increase the coupling between components
+  - Broker = single point of failure
+
+</En>
+<Es>
+
+- Retos
+  - Rendimiento
+    - El bróker añade un nivel de indirección
+  - Puede aumentar el acoplamiento entre componentes
+  - Bróker = punto único de fallo
 
 </Es>
+
+</div>
+</div>
 
 <En><img src="/images/broker-3-en.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 40.0%" /></En>
 <Es><img src="/images/broker-3-es.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 47.5%" /></Es>
@@ -655,7 +866,7 @@ Hub & Spoke · Bus
 
 <En>
 
-- Equal and autonomous nodes (*peers*) that communicate between them.
+- Equal and autonomous nodes (*peers*) that communicate between them
 
 </En>
 <Es>
@@ -664,8 +875,24 @@ Hub & Spoke · Bus
 
 </Es>
 
-<En><img src="/images/peer-to-peer-en.png" class="absolute mix-blend-multiply" style="left: 31.8%; top: 32.5%; width: 40.1%" /></En>
-<Es><img src="/images/peer-to-peer-es.png" class="absolute mix-blend-multiply" style="left: 29.5%; top: 41.9%; width: 40.1%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[500px]">
+<DragDiagram :width="500" :height="210" :box-width="80" :nodes="[
+  { id: 'p0', en: 'Peer', es: 'Peer', x: 70, y: 40, w: 80, kind: 'server' },
+  { id: 'p1', en: 'Peer', es: 'Peer', x: 250, y: 22, w: 80, kind: 'server' },
+  { id: 'p2', en: 'Peer', es: 'Peer', x: 430, y: 40, w: 80, kind: 'server' },
+  { id: 'p3', en: 'Peer', es: 'Peer', x: 70, y: 170, w: 80, kind: 'server' },
+  { id: 'p4', en: 'Peer', es: 'Peer', x: 250, y: 188, w: 80, kind: 'server' },
+  { id: 'p5', en: 'Peer', es: 'Peer', x: 430, y: 170, w: 80, kind: 'server' },
+  { id: 'net', en: 'Network', es: 'Red', x: 250, y: 105, w: 120, kind: 'network' },
+]" :links="[
+  { from: 'p0', to: 'net', arrow: false },
+  { from: 'p1', to: 'net', arrow: false },
+  { from: 'p2', to: 'net', arrow: false },
+  { from: 'p3', to: 'net', arrow: false },
+  { from: 'p4', to: 'net', arrow: false },
+  { from: 'p5', to: 'net', arrow: false },
+]" />
+</div>
 
 ---
 
@@ -688,8 +915,9 @@ Hub & Spoke · Bus
   - Nodos computacionales: *peers*
     - Tienen su propio estado e hilo de control
   - Protocolo de red
-- Restricción
+- Restricciones
   - No existe un nodo principal
+  - Todos los *peers* son iguales
 
 </Es>
 
@@ -697,9 +925,10 @@ Hub & Spoke · Bus
 
 # Peer-to-Peer
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 46%">
+<En>
 
 - Advantages
   - Decentralized information and control
@@ -707,12 +936,8 @@ Hub & Spoke · Bus
     - There is no single point of failure
     - A failure in one peer does not compromise the whole system
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 46%">
 
 - Ventajas
   - Información y control descentralizados
@@ -720,12 +945,38 @@ Hub & Spoke · Bus
     - No hay un punto único de fallo
     - Fallo de un nodo único no es determinante
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - Keep the state of the system
+    - Complexity of the protocol
+  - Bandwidth limitations
+    - Network and protocol latency
+  - Security
+    - Detect malicious peers
+
+</En>
+<Es>
+
+- Retos
+  - Mantener el estado del sistema
+    - Complejidad del protocolo
+  - Limitaciones de ancho de banda
+    - Latencia de la red y del protocolo
+  - Seguridad
+    - Detectar *peers* maliciosos
 
 </Es>
 
-<En><img src="/images/peer-to-peer-2-en.png" class="absolute mix-blend-multiply" style="left: 50.2%; top: 20.1%; width: 48.7%" /></En>
-<Es><img src="/images/peer-to-peer-2-es.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 20.1%; width: 50.2%" /></Es>
+</div>
+</div>
+
+
 
 ---
 
@@ -798,8 +1049,22 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/soa-en.png" class="absolute mix-blend-multiply" style="left: 21.8%; top: 46.3%; width: 53.0%" /></En>
-<Es><img src="/images/soa-es.png" class="absolute mix-blend-multiply" style="left: 21.9%; top: 46.3%; width: 52.9%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[600px]">
+<DragDiagram :width="600" :height="215" :box-width="120" :nodes="[
+  { id: 'net', en: 'Internet', es: 'Internet', x: 300, y: 115, w: 120, kind: 'network' },
+  { id: 'i1', en: 'Interface', es: 'Interfaz', x: 90, y: 100, w: 120, kind: 'interface' },
+  { id: 'i2', en: 'Interface', es: 'Interfaz', x: 500, y: 50, w: 120, kind: 'interface' },
+  { id: 'i3', en: 'Interface', es: 'Interfaz', x: 500, y: 180, w: 120, kind: 'interface' },
+]" :links="[
+  { from: 'i1', to: 'net', both: true },
+  { from: 'i2', to: 'net', both: true },
+  { from: 'i3', to: 'net', both: true },
+]" :groups="[
+  { id: 'g1', en: 'Service 1', es: 'Servicio 1', nodes: ['i1'] },
+  { id: 'g2', en: 'Service 2', es: 'Servicio 2', nodes: ['i2'] },
+  { id: 'g3', en: 'Service 3', es: 'Servicio 3', nodes: ['i3'] },
+]" />
+</div>
 
 ---
 
@@ -823,7 +1088,7 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
   - Proveedor : Proporciona el servicio
   - Consumidor: Realiza peticiones al servicio
   - Mensajes: Información intercambiada
-  - Contrato o interfaz: Descripción de la funcioanlidad ofrecida por el servicio
+  - Contrato o interfaz: Descripción de la funcionalidad ofrecida por el servicio
   - Terminal: Ubicación del servicio
   - Política: Acuerdos de gobierno del servicio
     - Seguridad, rendimiento, etc.
@@ -836,34 +1101,45 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 <En>
 
-<div style="width: 68%">
-
-- Constraints
-
-</div>
+- Constraints (source: *SOA Patterns*, A. Rotem-Gal-Oz)
 
 </En>
 <Es>
 
-<div style="width: 68%">
-
-- Restriccciones
-
-</div>
+- Restricciones (fuente: *SOA Patterns*, A. Rotem-Gal-Oz)
 
 </Es>
 
-<En><img src="/images/soa-2-en.png" class="absolute mix-blend-multiply" style="left: 17.0%; top: 14.2%; width: 69.2%" /></En>
-<Es><img src="/images/soa-2-es.png" class="absolute mix-blend-multiply" style="left: 16.8%; top: 15.3%; width: 69.2%" /></Es>
-<img src="/images/soa-3.png" class="absolute mix-blend-multiply" style="left: 66.6%; top: 97.0%; width: 21.7%" />
+<div class="absolute left-14 right-14 bottom-6">
+<DragDiagram :width="800" :height="270" :box-width="140" :nodes="[
+  { id: 'cons', en: 'Service consumer', es: 'Consumidor del servicio', x: 85, y: 135, w: 150 },
+  { id: 'serv', en: 'Service', es: 'Servicio', x: 715, y: 135, w: 130 },
+  { id: 'pol', en: 'Policy', es: 'Política', x: 400, y: 30, w: 150, kind: 'step' },
+  { id: 'ep', en: 'Endpoint', es: 'Terminal (endpoint)', x: 400, y: 100, w: 150, kind: 'interface' },
+  { id: 'ct', en: 'Contracts', es: 'Contratos', x: 400, y: 170, w: 150, kind: 'interface' },
+  { id: 'ms', en: 'Messages', es: 'Mensajes', x: 400, y: 240, w: 150, kind: 'data' },
+]" :links="[
+  { from: 'cons', to: 'pol', en: 'adheres to', es: 'se adhiere a' },
+  { from: 'cons', to: 'ep', en: 'binds to', es: 'se enlaza a' },
+  { from: 'cons', to: 'ct', en: 'understands', es: 'entiende' },
+  { from: 'cons', to: 'ms', en: 'sends, receives', es: 'envía, recibe', both: true },
+  { from: 'serv', to: 'pol', en: 'governed by', es: 'gobernado por' },
+  { from: 'serv', to: 'ep', en: 'exposes', es: 'expone' },
+  { from: 'serv', to: 'ct', en: 'implements', es: 'implementa' },
+  { from: 'serv', to: 'ms', en: 'sends, receives', es: 'envía, recibe', both: true },
+  { from: 'ep', to: 'ct', en: 'serves', es: 'sirve', dashed: true },
+  { from: 'ct', to: 'ms', en: 'describes', es: 'describe', dashed: true },
+]" />
+</div>
 
 ---
 
 # SOA
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 48%">
+<En>
 
 - Advantages
   - Independent of language and platform
@@ -877,12 +1153,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
   - Partial solution for legacy systems
     - Adding a web services layer
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 46%">
 
 - Ventajas
   - Independencia de lenguaje y plataforma
@@ -896,12 +1168,40 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
   - Mantenimiento sistemas *legacy*
     - Añadir una capa de servicios web
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - Performance
+    - For example, real-time systems
+  - Overkill in very homogeneous environments
+  - Security
+    - Risk of a public API for external parties
+    - Denial of service (DoS) attacks
+  - Service composition and coordination
+
+</En>
+<Es>
+
+- Retos
+  - Rendimiento
+    - Por ejemplo, sistemas de tiempo real
+  - Excesivo en entornos muy homogéneos
+  - Seguridad
+    - Riesgo de exponer el API a terceros
+    - Ataques de denegación de servicio (DoS)
+  - Composición y coordinación de servicios
 
 </Es>
 
-<En><img src="/images/soa-4-en.png" class="absolute mix-blend-multiply" style="left: 49.8%; top: 22.2%; width: 43.5%" /></En>
-<Es><img src="/images/soa-4-es.png" class="absolute mix-blend-multiply" style="left: 48.5%; top: 16.3%; width: 46.0%" /></Es>
+</div>
+</div>
+
+
 
 ---
 
@@ -958,8 +1258,25 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/ws-en.png" class="absolute mix-blend-multiply" style="left: 25.9%; top: 35.0%; width: 53.2%" /></En>
-<Es><img src="/images/ws-es.png" class="absolute mix-blend-multiply" style="left: 25.9%; top: 35.0%; width: 53.2%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[700px]">
+<DragDiagram :width="700" :height="360" :box-width="140" :nodes="[
+  { id: 'sec', en: 'Security', es: 'Seguridad', x: 60, y: 190, w: 100 },
+  { id: 'mg', en: 'Management', es: 'Gestión', x: 640, y: 190, w: 100 },
+  { id: 'pr', en: 'Processes: discovery, aggregation, choreography', es: 'Procesos: descubrimiento, agregación, coreografía', x: 350, y: 62, w: 420 },
+  { id: 'de', en: 'Descriptions: Web Services Description Language (WSDL)', es: 'Descripciones: Web Services Description Language (WSDL)', x: 350, y: 118, w: 420, kind: 'interface' },
+  { id: 'sx', en: 'SOAP extensions: reliability, correlation, transactions', es: 'Extensiones SOAP: fiabilidad, correlación, transacciones', x: 350, y: 205, w: 380, kind: 'connector' },
+  { id: 'so', en: 'SOAP', es: 'SOAP', x: 350, y: 255, w: 380, kind: 'connector' },
+  { id: 'co', en: 'Communications: HTTP, SMTP, FTP, JMS, IIOP, …', es: 'Comunicaciones: HTTP, SMTP, FTP, JMS, IIOP, …', x: 350, y: 335, w: 420, kind: 'network' },
+]" :links="[
+  { from: 'co', to: 'so' },
+  { from: 'so', to: 'sx', arrow: false },
+  { from: 'sx', to: 'de' },
+  { from: 'de', to: 'pr' },
+]" :groups="[
+  { id: 'msg', en: 'Messages', es: 'Mensajes', nodes: ['sx', 'so'] },
+  { id: 'base', en: 'Base technologies: XML, DTD, Schema', es: 'Tecnologías base: XML, DTD, Schema', nodes: ['pr', 'de', 'msg'] },
+]" />
+</div>
 
 ---
 
@@ -972,8 +1289,18 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 # WS-*
 
-<En><img src="/images/ws-2-en.png" class="absolute mix-blend-multiply" style="left: 20.0%; top: 24.4%; width: 58.8%" /></En>
-<Es><img src="/images/ws-2-es.png" class="absolute mix-blend-multiply" style="left: 20.4%; top: 15.0%; width: 59.0%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[700px]">
+<DragDiagram :width="700" :height="215" :box-width="150" :nodes="[
+  { id: 'u', en: 'UDDI registry', es: 'Registro UDDI', x: 350, y: 30, w: 150, kind: 'data' },
+  { id: 'im', en: 'Web service implementation', es: 'Implementación del servicio web', x: 115, y: 180, w: 210, kind: 'server' },
+  { id: 'cs', en: 'Web service consumer', es: 'Consumidor del servicio web', x: 585, y: 180, w: 210, kind: 'device' },
+]" :links="[
+  { from: 'im', to: 'u', en: 'publishes WSDL', es: 'publica WSDL' },
+  { from: 'cs', to: 'u', en: 'searches, obtains WSDL', es: 'busca, obtiene WSDL', both: true },
+  { from: 'cs', to: 'im', en: 'SOAP request (XML over HTTP)', es: 'petición SOAP (XML sobre HTTP)', curve: 22 },
+  { from: 'im', to: 'cs', en: 'SOAP answer (XML over HTTP)', es: 'respuesta SOAP (XML sobre HTTP)', curve: 22 },
+]" />
+</div>
 
 ---
 
@@ -1069,41 +1396,66 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 # WS-*
 
+<div class="grid grid-cols-2 gap-8">
+<div>
+
 <En>
 
-<div style="margin-left: 50%; width: 50%">
+- Advantages
+  - Specifications developed by the community
+    - W3C, OASIS, etc.
+  - Industrial adoption
+    - Implementations
+  - Integral view of web services
+  - Numerous extensions
+    - Security, orchestration, choreography, etc.
+
+</En>
+<Es>
+
+- Ventajas
+  - Especificaciones realizadas por la comunidad
+    - W3C, OASIS, etc.
+  - Adopción industrial
+    - Implementaciones
+  - Visión integral de servicios web
+  - Numerosas extensiones
+    - Seguridad, orquestación, coreografía, etc.
+
+</Es>
+
+</div>
+<div>
+
+<En>
 
 - Challenges
   - Not all specifications were mature
     - Over-specification
     - Lack of implementations
-  - RPC style abuse
+  - Abuse of the RPC style
     - Uniform interface
-    - Sometimes, bad use of HTTP architecture
+    - Sometimes, bad use of the HTTP architecture
       - Overload of GET/POST methods
-
-</div>
 
 </En>
 <Es>
 
-<div style="width: 45%">
-
-- Ventajas
-  - Especificaciones realizadas por comunidad
-    - W3c, OASIS, etc.
-  - Adopción industrial
-    - Implementaciones
-  - Visión integral de servicios web
-  - Numerosas extensiones:
-    - Seguridad, orquestación, coreografía, etc.
-
-</div>
+- Retos
+  - No todas las especificaciones eran maduras
+    - Exceso de especificaciones
+    - Falta de implementaciones
+  - Abuso del estilo RPC
+    - Interfaz uniforme
+    - A veces, mal uso de la arquitectura HTTP
+      - Sobrecarga de los métodos GET/POST
 
 </Es>
 
-<En><img src="/images/ws-7-en.png" class="absolute mix-blend-multiply" style="left: 4.1%; top: 21.8%; width: 45.8%" /></En>
-<Es><img src="/images/ws-7-es.png" class="absolute mix-blend-multiply" style="left: 48.8%; top: 21.8%; width: 47.6%" /></Es>
+</div>
+</div>
+
+
 
 ---
 
@@ -1157,19 +1509,30 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 <En>
 
-- REST - Representational State Transfer
-- Diagram
+- REST: Representational State Transfer
 
 </En>
 <Es>
 
-- REST - Representational State Transfer
-- Transferencia de representación de estado
+- REST: Representational State Transfer (transferencia de representación de estado)
 
 </Es>
 
-<En><img src="/images/rest-2-en.png" class="absolute mix-blend-multiply" style="left: 18.9%; top: 32.9%; width: 53.0%" /></En>
-<Es><img src="/images/rest-2-es.png" class="absolute mix-blend-multiply" style="left: 22.4%; top: 46.3%; width: 53.0%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[620px]">
+<DragDiagram :width="620" :height="235" :box-width="140" :nodes="[
+  { id: 'app', en: 'Application', es: 'Aplicación', x: 70, y: 130, w: 120, kind: 'device' },
+  { id: 'net', en: 'Internet (HTTP)', es: 'Internet (HTTP)', x: 290, y: 130, w: 140, kind: 'network' },
+  { id: 'r1', en: 'GET, PUT, POST, DELETE', es: 'GET, PUT, POST, DELETE', x: 510, y: 60, w: 190, kind: 'interface' },
+  { id: 'r2', en: 'GET, PUT, POST, DELETE', es: 'GET, PUT, POST, DELETE', x: 510, y: 205, w: 190, kind: 'interface' },
+]" :links="[
+  { from: 'app', to: 'net', both: true },
+  { from: 'net', to: 'r1', en: 'URI', es: 'URI' },
+  { from: 'net', to: 'r2', en: 'URI', es: 'URI' },
+]" :groups="[
+  { id: 'g1', en: 'Resource 1', es: 'Recurso 1', nodes: ['r1'] },
+  { id: 'g2', en: 'Resource 2', es: 'Recurso 2', nodes: ['r2'] },
+]" />
+</div>
 
 ---
 
@@ -1244,9 +1607,10 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 # REST
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 47%">
+<En>
 
 - Advantages
   - Client/Server
@@ -1260,12 +1624,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
   - Less network load (cached)
     - Less bandwidth
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 46%">
 
 - Ventajas
   - Cliente/Servidor
@@ -1279,12 +1639,38 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
   - Menor carga en red (caché)
     - Ahorro de ancho de banda
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - REST is only partially adopted
+    - Only JSON or XML is used
+      - Web services without contract or description
+    - RPC style REST
+  - It is difficult to add other requirements
+    - Security, transactions, composition, etc.
+
+</En>
+<Es>
+
+- Retos
+  - Adopción parcial de REST
+    - Sólo se usa JSON o XML
+      - Servicios web sin contrato ni descripción
+    - REST con estilo RPC
+  - Es difícil añadir otros requisitos
+    - Seguridad, transacciones, composición, etc.
 
 </Es>
 
-<En><img src="/images/rest-4-en.png" class="absolute mix-blend-multiply" style="left: 50.5%; top: 23.5%; width: 44.6%" /></En>
-<Es><img src="/images/rest-4-es.png" class="absolute mix-blend-multiply" style="left: 48.8%; top: 21.8%; width: 44.5%" /></Es>
+</div>
+</div>
+
+
 
 ---
 
@@ -1324,8 +1710,28 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 # <T en="REST as a composed style" es="REST como estilo compuesto" />
 
-<En><img src="/images/rest-as-a-composed-style-en.png" class="absolute mix-blend-multiply" style="left: 21.9%; top: 33.0%; width: 56.8%" /></En>
-<Es><img src="/images/rest-as-a-composed-style-es.png" class="absolute mix-blend-multiply" style="left: 21.9%; top: 33.0%; width: 56.8%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[660px]">
+<DragDiagram :width="660" :height="245" :box-width="120" :nodes="[
+  { id: 'ly', en: 'Layers', es: 'Capas', x: 90, y: 35, w: 120 },
+  { id: 'cs', en: 'Client-server', es: 'Cliente-servidor', x: 330, y: 35, w: 140 },
+  { id: 'sl', en: 'Stateless', es: 'Sin estado', x: 80, y: 120, w: 120 },
+  { id: 'ca', en: 'Cache', es: 'Caché', x: 210, y: 120, w: 120 },
+  { id: 're', en: 'Replicated', es: 'Replicado', x: 340, y: 120, w: 120 },
+  { id: 'ui', en: 'Uniform interface', es: 'Interfaz uniforme', x: 470, y: 120, w: 120 },
+  { id: 'cd', en: 'Code on demand', es: 'Código bajo demanda', x: 600, y: 120, w: 120 },
+  { id: 'rest', en: 'REST', es: 'REST', x: 330, y: 215, w: 120, kind: 'result' },
+]" :links="[
+  { from: 'cs', to: 'sl' },
+  { from: 'cs', to: 'ca' },
+  { from: 'cs', to: 're' },
+  { from: 'sl', to: 'rest' },
+  { from: 'ca', to: 'rest' },
+  { from: 're', to: 'rest' },
+  { from: 'ui', to: 'rest' },
+  { from: 'ly', to: 'rest', curve: -60 },
+  { from: 'cd', to: 'rest', en: 'optional', es: 'opcional', dashed: true },
+]" />
+</div>
 
 ---
 
@@ -1334,6 +1740,7 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 <En>
 
 - Pragmatic architectural style based on SOA
+  - One of the most common implementations
 
 </En>
 <Es>
@@ -1343,8 +1750,22 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/service-based-architecture-en.png" class="absolute mix-blend-multiply" style="left: 25.9%; top: 33.4%; width: 62.6%" /></En>
-<Es><img src="/images/service-based-architecture-es.png" class="absolute mix-blend-multiply" style="left: 20.5%; top: 46.8%; width: 62.7%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[620px]">
+<DragDiagram :width="620" :height="220" :box-width="140" :nodes="[
+  { id: 'ui', en: 'User interface', es: 'Interfaz de usuario', x: 310, y: 30, w: 580, kind: 'interface' },
+  { id: 's1', en: 'Service 1', es: 'Servicio 1', x: 104, y: 110, w: 160 },
+  { id: 's2', en: 'Service 2', es: 'Servicio 2', x: 310, y: 110, w: 160 },
+  { id: 's3', en: 'Service 3', es: 'Servicio 3', x: 516, y: 110, w: 160 },
+  { id: 'db', en: 'Database', es: 'Base de datos', x: 310, y: 195, w: 140, kind: 'data' },
+]" :links="[
+  { from: 'ui', to: 's1' },
+  { from: 'ui', to: 's2' },
+  { from: 'ui', to: 's3' },
+  { from: 's1', to: 'db', both: true },
+  { from: 's2', to: 'db', both: true },
+  { from: 's3', to: 'db', both: true },
+]" />
+</div>
 
 ---
 
@@ -1365,12 +1786,26 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
   - Servicios = Unidades desplegadas independientemente
     - Normalmente formados por varios componentes
   - El interfaz de usuario accede a servicios de forma remota (Internet)
-  - Base de datos
+  - Base de datos compartida por los servicios
 
 </Es>
 
-<En><img src="/images/service-based-architecture-2-en.jpg" class="absolute mix-blend-multiply" style="left: 55.7%; top: 50.6%; width: 41.2%" /></En>
-<Es><img src="/images/service-based-architecture-2-es.jpg" class="absolute mix-blend-multiply" style="left: 48.8%; top: 47.5%; width: 44.4%" /></Es>
+<div class="absolute right-12 bottom-6 w-[440px]">
+<DragDiagram :width="440" :height="220" :box-width="140" :legend="false" :nodes="[
+  { id: 'ui', en: 'User interface', es: 'Interfaz de usuario', x: 220, y: 30, w: 400, kind: 'interface' },
+  { id: 's1', en: 'Service 1', es: 'Servicio 1', x: 74, y: 110, w: 125 },
+  { id: 's2', en: 'Service 2', es: 'Servicio 2', x: 220, y: 110, w: 125 },
+  { id: 's3', en: 'Service 3', es: 'Servicio 3', x: 366, y: 110, w: 125 },
+  { id: 'db', en: 'Database', es: 'Base de datos', x: 220, y: 195, w: 140, kind: 'data' },
+]" :links="[
+  { from: 'ui', to: 's1' },
+  { from: 'ui', to: 's2' },
+  { from: 'ui', to: 's3' },
+  { from: 's1', to: 'db', both: true },
+  { from: 's2', to: 'db', both: true },
+  { from: 's3', to: 'db', both: true },
+]" />
+</div>
 
 ---
 
@@ -1395,16 +1830,31 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/service-based-architecture-3-en.jpg" class="absolute mix-blend-multiply" style="left: 55.2%; top: 55.8%; width: 41.1%" /></En>
-<Es><img src="/images/service-based-architecture-3-es.jpg" class="absolute mix-blend-multiply" style="left: 54.0%; top: 55.8%; width: 44.4%" /></Es>
+<div class="absolute right-12 bottom-6 w-[440px]">
+<DragDiagram :width="440" :height="220" :box-width="140" :legend="false" :nodes="[
+  { id: 'ui', en: 'User interface', es: 'Interfaz de usuario', x: 220, y: 30, w: 400, kind: 'interface' },
+  { id: 's1', en: 'Service 1', es: 'Servicio 1', x: 74, y: 110, w: 125 },
+  { id: 's2', en: 'Service 2', es: 'Servicio 2', x: 220, y: 110, w: 125 },
+  { id: 's3', en: 'Service 3', es: 'Servicio 3', x: 366, y: 110, w: 125 },
+  { id: 'db', en: 'Database', es: 'Base de datos', x: 220, y: 195, w: 140, kind: 'data' },
+]" :links="[
+  { from: 'ui', to: 's1' },
+  { from: 'ui', to: 's2' },
+  { from: 'ui', to: 's3' },
+  { from: 's1', to: 'db', both: true },
+  { from: 's2', to: 'db', both: true },
+  { from: 's3', to: 'db', both: true },
+]" />
+</div>
 
 ---
 
 # <T en="Service based architecture" es="Arquitectura basada en servicios" />
 
-<En>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 44%">
+<En>
 
 - Advantages
   - Modularity of development
@@ -1416,12 +1866,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
   - Availability
   - Reliability
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 44%">
 
 - Ventajas
   - Modularidad de desarrollo
@@ -1433,12 +1879,40 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
   - Disponibilidad
   - Fiabilidad
 
+</Es>
+
 </div>
+<div>
+
+<En>
+
+- Challenges
+  - Scalability
+    - Database partitioning
+  - Evolution of services
+    - Adaptation to change is usually difficult
+    - Services can be monoliths
+  - Conway's law
+    - Database team, user interface team, programmers
+
+</En>
+<Es>
+
+- Retos
+  - Escalabilidad
+    - Particionado de la base de datos
+  - Evolución de los servicios
+    - Normalmente es difícil adaptarse al cambio
+    - Los servicios pueden ser monolitos
+  - Ley de Conway
+    - Equipo de base de datos, equipo de interfaz de usuario, programadores
 
 </Es>
 
-<En><img src="/images/service-based-architecture-4-en.jpg" class="absolute mix-blend-multiply" style="left: 46.1%; top: 17.2%; width: 50.8%" /></En>
-<Es><img src="/images/service-based-architecture-4-es.jpg" class="absolute mix-blend-multiply" style="left: 46.1%; top: 17.2%; width: 45.6%" /></Es>
+</div>
+</div>
+
+
 
 ---
 
@@ -1464,10 +1938,35 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/microservices-en.png" class="absolute mix-blend-multiply" style="left: 55.8%; top: 45.8%; width: 34.2%" /></En>
-<Es><img src="/images/microservices-es.jpg" class="absolute mix-blend-multiply" style="left: 69.4%; top: 26.7%; width: 27.3%" /></Es>
-<En><img src="/images/microservices-2-en.png" class="absolute mix-blend-multiply" style="left: 48.2%; top: 89.8%; width: 49.3%" /></En>
-<Es><img src="/images/microservices-2-es.png" class="absolute mix-blend-multiply" style="left: 39.1%; top: 95.1%; width: 49.3%" /></Es>
+<div class="absolute right-12 bottom-8 w-[440px]">
+<DragDiagram :width="440" :height="255" :box-width="121" :nodes="[
+  { id: 'c1', en: 'Client requests', es: 'Peticiones de clientes', x: 70, y: 25, w: 130, kind: 'device' },
+  { id: 'c2', en: 'Client requests', es: 'Peticiones de clientes', x: 220, y: 25, w: 130, kind: 'device' },
+  { id: 'c3', en: 'Client requests', es: 'Peticiones de clientes', x: 370, y: 25, w: 130, kind: 'device' },
+  { id: 'api', en: 'API layer', es: 'Capa API', x: 220, y: 90, w: 410, kind: 'interface' },
+  { id: 's0', en: 'Service', es: 'Servicio', x: 86, y: 160, w: 121 },
+  { id: 's1', en: 'Service', es: 'Servicio', x: 219, y: 160, w: 121 },
+  { id: 's2', en: 'Service', es: 'Servicio', x: 352, y: 160, w: 121 },
+  { id: 'd0', en: 'Database', es: 'Base de datos', x: 86, y: 230, w: 121, kind: 'data' },
+  { id: 'd1', en: 'Database', es: 'Base de datos', x: 219, y: 230, w: 121, kind: 'data' },
+  { id: 'd2', en: 'Database', es: 'Base de datos', x: 352, y: 230, w: 121, kind: 'data' },
+]" :links="[
+  { from: 'c1', to: 'api', both: true },
+  { from: 'c2', to: 'api', both: true },
+  { from: 'c3', to: 'api', both: true },
+  { from: 'api', to: 's0', both: true },
+  { from: 'api', to: 's1', both: true },
+  { from: 'api', to: 's2', both: true },
+  { from: 's0', to: 'd0', both: true },
+  { from: 's1', to: 'd1', both: true },
+  { from: 's2', to: 'd2', both: true },
+]" />
+</div>
+<div class="absolute left-14 bottom-2 text-xs opacity-70">
+
+[martinfowler.com/articles/microservices.html](http://martinfowler.com/articles/microservices.html)
+
+</div>
 
 ---
 
@@ -1475,17 +1974,47 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 <En>
 
-- Diagram
+- Structure of a microservices architecture
 
 </En>
 <Es>
 
-- Diagrama
+- Estructura de una arquitectura de microservicios
 
 </Es>
 
-<En><img src="/images/microservices-3-en.png" class="absolute mix-blend-multiply" style="left: 28.6%; top: 15.0%; width: 60.7%" /></En>
-<Es><img src="/images/microservices-3-es.png" class="absolute mix-blend-multiply" style="left: 20.9%; top: 27.5%; width: 60.7%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[700px]">
+<DragDiagram :width="700" :height="255" :box-width="120" :nodes="[
+  { id: 'c1', en: 'Client requests', es: 'Peticiones de clientes', x: 180, y: 25, w: 130, kind: 'device' },
+  { id: 'c2', en: 'Client requests', es: 'Peticiones de clientes', x: 350, y: 25, w: 130, kind: 'device' },
+  { id: 'c3', en: 'Client requests', es: 'Peticiones de clientes', x: 520, y: 25, w: 130, kind: 'device' },
+  { id: 'api', en: 'API layer', es: 'Capa API', x: 350, y: 90, w: 670, kind: 'interface' },
+  { id: 's0', en: 'Service', es: 'Servicio', x: 86, y: 160, w: 120 },
+  { id: 's1', en: 'Service', es: 'Servicio', x: 218, y: 160, w: 120 },
+  { id: 's2', en: 'Service', es: 'Servicio', x: 350, y: 160, w: 120 },
+  { id: 's3', en: 'Service', es: 'Servicio', x: 482, y: 160, w: 120 },
+  { id: 's4', en: 'Service', es: 'Servicio', x: 614, y: 160, w: 120 },
+  { id: 'd0', en: 'Database', es: 'Base de datos', x: 86, y: 230, w: 120, kind: 'data' },
+  { id: 'd1', en: 'Database', es: 'Base de datos', x: 218, y: 230, w: 120, kind: 'data' },
+  { id: 'd2', en: 'Database', es: 'Base de datos', x: 350, y: 230, w: 120, kind: 'data' },
+  { id: 'd3', en: 'Database', es: 'Base de datos', x: 482, y: 230, w: 120, kind: 'data' },
+  { id: 'd4', en: 'Database', es: 'Base de datos', x: 614, y: 230, w: 120, kind: 'data' },
+]" :links="[
+  { from: 'c1', to: 'api', both: true },
+  { from: 'c2', to: 'api', both: true },
+  { from: 'c3', to: 'api', both: true },
+  { from: 'api', to: 's0', both: true },
+  { from: 'api', to: 's1', both: true },
+  { from: 'api', to: 's2', both: true },
+  { from: 'api', to: 's3', both: true },
+  { from: 'api', to: 's4', both: true },
+  { from: 's0', to: 'd0', both: true },
+  { from: 's1', to: 'd1', both: true },
+  { from: 's2', to: 'd2', both: true },
+  { from: 's3', to: 'd3', both: true },
+  { from: 's4', to: 'd4', both: true },
+]" />
+</div>
 
 ---
 
@@ -1503,13 +2032,35 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 - Elementos
   - Componente desplegado = Servicio + base datos
-  - Servicio puede contener varios módulos
+  - Un servicio contiene varios módulos y su propia base de datos
   - Capa API (opcional) es un proxy o servicio de nombrado
 
 </Es>
 
-<En><img src="/images/microservices-4-en.png" class="absolute mix-blend-multiply" style="left: 62.3%; top: 48.0%; width: 34.1%" /></En>
-<Es><img src="/images/microservices-4-es.png" class="absolute mix-blend-multiply" style="left: 58.8%; top: 48.9%; width: 38.1%" /></Es>
+<div class="absolute right-12 bottom-6 w-[440px]">
+<DragDiagram :width="440" :height="255" :box-width="121" :legend="false" :nodes="[
+  { id: 'c1', en: 'Client requests', es: 'Peticiones de clientes', x: 70, y: 25, w: 130, kind: 'device' },
+  { id: 'c2', en: 'Client requests', es: 'Peticiones de clientes', x: 220, y: 25, w: 130, kind: 'device' },
+  { id: 'c3', en: 'Client requests', es: 'Peticiones de clientes', x: 370, y: 25, w: 130, kind: 'device' },
+  { id: 'api', en: 'API layer', es: 'Capa API', x: 220, y: 90, w: 410, kind: 'interface' },
+  { id: 's0', en: 'Service', es: 'Servicio', x: 86, y: 160, w: 121 },
+  { id: 's1', en: 'Service', es: 'Servicio', x: 219, y: 160, w: 121 },
+  { id: 's2', en: 'Service', es: 'Servicio', x: 352, y: 160, w: 121 },
+  { id: 'd0', en: 'Database', es: 'Base de datos', x: 86, y: 230, w: 121, kind: 'data' },
+  { id: 'd1', en: 'Database', es: 'Base de datos', x: 219, y: 230, w: 121, kind: 'data' },
+  { id: 'd2', en: 'Database', es: 'Base de datos', x: 352, y: 230, w: 121, kind: 'data' },
+]" :links="[
+  { from: 'c1', to: 'api', both: true },
+  { from: 'c2', to: 'api', both: true },
+  { from: 'c3', to: 'api', both: true },
+  { from: 'api', to: 's0', both: true },
+  { from: 'api', to: 's1', both: true },
+  { from: 'api', to: 's2', both: true },
+  { from: 's0', to: 'd0', both: true },
+  { from: 's1', to: 'd1', both: true },
+  { from: 's2', to: 'd2', both: true },
+]" />
+</div>
 
 ---
 
@@ -1538,8 +2089,30 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/microservices-5-en.png" class="absolute mix-blend-multiply" style="left: 62.3%; top: 13.0%; width: 34.1%" /></En>
-<Es><img src="/images/microservices-5-es.png" class="absolute mix-blend-multiply" style="left: 60.6%; top: 48.0%; width: 38.1%" /></Es>
+<div class="absolute right-12 bottom-6 w-[440px]">
+<DragDiagram :width="440" :height="255" :box-width="121" :legend="false" :nodes="[
+  { id: 'c1', en: 'Client requests', es: 'Peticiones de clientes', x: 70, y: 25, w: 130, kind: 'device' },
+  { id: 'c2', en: 'Client requests', es: 'Peticiones de clientes', x: 220, y: 25, w: 130, kind: 'device' },
+  { id: 'c3', en: 'Client requests', es: 'Peticiones de clientes', x: 370, y: 25, w: 130, kind: 'device' },
+  { id: 'api', en: 'API layer', es: 'Capa API', x: 220, y: 90, w: 410, kind: 'interface' },
+  { id: 's0', en: 'Service', es: 'Servicio', x: 86, y: 160, w: 121 },
+  { id: 's1', en: 'Service', es: 'Servicio', x: 219, y: 160, w: 121 },
+  { id: 's2', en: 'Service', es: 'Servicio', x: 352, y: 160, w: 121 },
+  { id: 'd0', en: 'Database', es: 'Base de datos', x: 86, y: 230, w: 121, kind: 'data' },
+  { id: 'd1', en: 'Database', es: 'Base de datos', x: 219, y: 230, w: 121, kind: 'data' },
+  { id: 'd2', en: 'Database', es: 'Base de datos', x: 352, y: 230, w: 121, kind: 'data' },
+]" :links="[
+  { from: 'c1', to: 'api', both: true },
+  { from: 'c2', to: 'api', both: true },
+  { from: 'c3', to: 'api', both: true },
+  { from: 'api', to: 's0', both: true },
+  { from: 'api', to: 's1', both: true },
+  { from: 'api', to: 's2', both: true },
+  { from: 's0', to: 'd0', both: true },
+  { from: 's1', to: 'd1', both: true },
+  { from: 's2', to: 'd2', both: true },
+]" />
+</div>
 
 ---
 
@@ -1587,8 +2160,22 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/technology-heterogeneity-en.png" class="absolute mix-blend-multiply" style="left: 43.5%; top: 42.1%; width: 49.9%" /></En>
-<Es><img src="/images/technology-heterogeneity-es.png" class="absolute mix-blend-multiply" style="left: 44.6%; top: 45.0%; width: 50.6%" /></Es>
+<div class="absolute right-12 bottom-6 w-[540px]">
+<DragDiagram :width="540" :height="150" :box-width="140" :nodes="[
+  { id: 's0', en: 'Posts (Scala)', es: 'Publicaciones (Scala)', x: 80, y: 35, w: 150, kind: 'code' },
+  { id: 'd0', en: 'GraphDB', es: 'GraphDB', x: 80, y: 125, w: 120, kind: 'data' },
+  { id: 's1', en: 'Friends (Node.js)', es: 'Amigos (Node.js)', x: 270, y: 35, w: 150, kind: 'code' },
+  { id: 'd1', en: 'MongoDB', es: 'MongoDB', x: 270, y: 125, w: 120, kind: 'data' },
+  { id: 's2', en: 'Pictures (Java)', es: 'Imágenes (Java)', x: 460, y: 35, w: 150, kind: 'code' },
+  { id: 'd2', en: 'MySQL', es: 'MySQL', x: 460, y: 125, w: 120, kind: 'data' },
+]" :links="[
+  { from: 's0', to: 'd0', both: true },
+  { from: 's1', to: 'd1', both: true },
+  { from: 's2', to: 'd2', both: true },
+  { from: 's0', to: 's1', both: true },
+  { from: 's1', to: 's2', both: true },
+]" />
+</div>
 
 ---
 
@@ -1725,14 +2312,30 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/decentralized-data-management-en.png" class="absolute mix-blend-multiply" style="left: 17.5%; top: 30.8%; width: 25.6%" /></En>
-<Es><img src="/images/decentralized-data-management-es.png" class="absolute mix-blend-multiply" style="left: 20.2%; top: 31.7%; width: 29.9%" /></Es>
-<En><img src="/images/decentralized-data-management-2-en.png" class="absolute mix-blend-multiply" style="left: 47.6%; top: 30.8%; width: 35.8%" /></En>
-<Es><img src="/images/decentralized-data-management-2-es.png" class="absolute mix-blend-multiply" style="left: 50.5%; top: 31.8%; width: 37.4%" /></Es>
-<En><img src="/images/decentralized-data-management-3-en.png" class="absolute mix-blend-multiply" style="left: 18.5%; top: 37.9%; width: 23.2%" /></En>
-<Es><img src="/images/decentralized-data-management-3-es.png" class="absolute mix-blend-multiply" style="left: 21.4%; top: 39.1%; width: 23.2%" /></Es>
-<En><img src="/images/decentralized-data-management-4-en.png" class="absolute mix-blend-multiply" style="left: 47.7%; top: 37.9%; width: 38.0%" /></En>
-<Es><img src="/images/decentralized-data-management-4-es.png" class="absolute mix-blend-multiply" style="left: 47.8%; top: 39.2%; width: 38.0%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[620px]">
+<DragDiagram :width="620" :height="225" :box-width="110" :nodes="[
+  { id: 'm1', en: 'Module', es: 'Módulo', x: 60, y: 60, w: 90 },
+  { id: 'm2', en: 'Module', es: 'Módulo', x: 170, y: 60, w: 90 },
+  { id: 'm3', en: 'Module', es: 'Módulo', x: 115, y: 115, w: 90 },
+  { id: 'db', en: 'Database', es: 'Base de datos', x: 115, y: 195, w: 150, kind: 'data' },
+  { id: 's0', en: 'Microservice 1', es: 'Microservicio 1', x: 320, y: 80, w: 110 },
+  { id: 'd0', en: 'Database', es: 'Base de datos', x: 320, y: 195, w: 110, kind: 'data' },
+  { id: 's1', en: 'Microservice 2', es: 'Microservicio 2', x: 440, y: 80, w: 110 },
+  { id: 'd1', en: 'Database', es: 'Base de datos', x: 440, y: 195, w: 110, kind: 'data' },
+  { id: 's2', en: 'Microservice 3', es: 'Microservicio 3', x: 560, y: 80, w: 110 },
+  { id: 'd2', en: 'Database', es: 'Base de datos', x: 560, y: 195, w: 110, kind: 'data' },
+]" :links="[
+  { from: 'm1', to: 'db', both: true },
+  { from: 'm2', to: 'db', both: true },
+  { from: 'm3', to: 'db', both: true },
+  { from: 's0', to: 'd0', both: true },
+  { from: 's1', to: 'd1', both: true },
+  { from: 's2', to: 'd2', both: true },
+]" :groups="[
+  { id: 'mono', en: 'Monolith: single database', es: 'Monolito: una base de datos', nodes: ['m1', 'm2', 'm3'] },
+  { id: 'ms', en: 'Microservices: application databases', es: 'Microservicios: bases de datos de la aplicación', nodes: ['s0', 's1', 's2', 'd0', 'd1', 'd2'] },
+]" />
+</div>
 
 ---
 
@@ -1759,10 +2362,40 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 # <T en="Challenges of microservices" es="Retos de los microservicios" />
 
-<En><img src="/images/challenges-of-microservices-en.png" class="absolute mix-blend-multiply" style="left: 5.3%; top: 20.8%; width: 86.2%" /></En>
-<Es><img src="/images/challenges-of-microservices-es.png" class="absolute mix-blend-multiply" style="left: 5.3%; top: 20.6%; width: 90.0%" /></Es>
-<En><img src="/images/challenges-of-microservices-2-en.png" class="absolute mix-blend-multiply" style="left: 29.2%; top: 88.8%; width: 56.0%" /></En>
-<Es><img src="/images/challenges-of-microservices-2-es.png" class="absolute mix-blend-multiply" style="left: 24.3%; top: 88.4%; width: 57.3%" /></Es>
+<En>
+
+- Management of many microservices
+  - Too many microservices = antipattern (nanoservices)
+  - Ensure the consistency of the application
+- Complexity of the management of a distributed system
+  - New challenges: latency, message format, load balance, fault tolerance, etc.
+- Testing and deployment
+  - Operational complexity
+- Antipattern: distributed monolith
+  - Microservices that are tangled and that you cannot deploy independently
+- Structural decay (see the next slide)
+
+</En>
+<Es>
+
+- Gestión de muchos microservicios
+  - Demasiados microservicios = antipatrón (nanoservicios)
+  - Asegurar la consistencia de la aplicación
+- Complejidad de la gestión de un sistema distribuido
+  - Nuevos retos: latencia, formato de mensajes, balanceo de carga, tolerancia a fallos, etc.
+- Pruebas y despliegue
+  - Complejidad operacional
+- Antipatrón: monolito distribuido
+  - Microservicios enredados que no se pueden desplegar de forma independiente
+- Deterioro estructural (ver la siguiente diapositiva)
+
+</Es>
+
+<div class="absolute left-14 bottom-2 text-xs opacity-70">
+
+[martinfowler.com/articles/microservice-trade-offs.html](https://martinfowler.com/articles/microservice-trade-offs.html) · [ufried.com/blog/microservices_fallacy_1](https://www.ufried.com/blog/microservices_fallacy_1/)
+
+</div>
 
 ---
 
@@ -1846,8 +2479,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
   - Punto de entrada centralizado
     - Mapear una URL pública simple a microservicios internos
   - Traducción de protocolos
-    - Puede traducer peticiones REST/GraphQL a llamadas gRPC
-  - Securidad
+    - Puede traducir peticiones REST/GraphQL a llamadas gRPC
+  - Seguridad
     - Gestionar autorización para liberar a microservicios internos
   - Agregación de peticiones
     - Una llamada al API externo se traduce a varias llamadas a microservicios
@@ -1856,8 +2489,28 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<img src="/images/api-gateway.png" class="absolute mix-blend-multiply" style="left: 73.6%; top: 21.6%; width: 22.7%" />
-<img src="/images/api-gateway-2.png" class="absolute mix-blend-multiply" style="left: 74.0%; top: 46.6%; width: 22.3%" />
+<div class="absolute right-8 top-20 w-[290px]">
+<DragDiagram :width="290" :height="275" :box-width="80" :nodes="[
+  { id: 'c1', en: 'External client 1', es: 'Cliente externo 1', x: 75, y: 30, w: 130, kind: 'device' },
+  { id: 'c2', en: 'External client 2', es: 'Cliente externo 2', x: 215, y: 30, w: 130, kind: 'device' },
+  { id: 'gw', en: 'API gateway', es: 'API gateway', x: 145, y: 105, w: 270, kind: 'interface' },
+  { id: 's0', en: 'Service 1', es: 'Servicio 1', x: 55, y: 180, w: 80 },
+  { id: 's1', en: 'Service 2', es: 'Servicio 2', x: 145, y: 180, w: 80 },
+  { id: 's2', en: 'Service 3', es: 'Servicio 3', x: 235, y: 180, w: 80 },
+  { id: 'd0', en: 'DB', es: 'BD', x: 55, y: 250, w: 80, kind: 'data' },
+  { id: 'd1', en: 'DB', es: 'BD', x: 145, y: 250, w: 80, kind: 'data' },
+  { id: 'd2', en: 'DB', es: 'BD', x: 235, y: 250, w: 80, kind: 'data' },
+]" :links="[
+  { from: 'c1', to: 'gw' },
+  { from: 'c2', to: 'gw' },
+  { from: 'gw', to: 's0' },
+  { from: 'gw', to: 's1' },
+  { from: 'gw', to: 's2' },
+  { from: 's0', to: 'd0', both: true },
+  { from: 's1', to: 'd1', both: true },
+  { from: 's2', to: 'd2', both: true },
+]" />
+</div>
 
 ---
 
@@ -2036,7 +2689,7 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 ---
 
-# <T en="Serverless" es="Arquitectura *Serverless*" />
+# <T en="Serverless" es="Arquitectura serverless" />
 
 <En>
 
@@ -2067,10 +2720,21 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/serverless-en.jpg" class="absolute mix-blend-multiply" style="left: 70.0%; top: 11.9%; width: 27.3%" /></En>
-<Es><img src="/images/serverless-es.jpg" class="absolute mix-blend-multiply" style="left: 58.7%; top: 16.4%; width: 28.1%" /></Es>
-<En><img src="/images/serverless-2-en.png" class="absolute mix-blend-multiply" style="left: 23.2%; top: 83.5%; width: 49.2%" /></En>
-<Es><img src="/images/serverless-2-es.png" class="absolute mix-blend-multiply" style="left: 21.9%; top: 87.3%; width: 49.1%" /></Es>
+<div class="absolute right-10 top-8 w-[390px]">
+<DragDiagram :width="390" :height="60" :box-width="100" :nodes="[
+  { id: 'u', en: 'User', es: 'Usuario', x: 55, y: 30, w: 100, kind: 'human' },
+  { id: 'w', en: 'WWW', es: 'WWW', x: 190, y: 30, w: 90, kind: 'network' },
+  { id: 'cs', en: 'Cloud server', es: 'Servidor en la nube', x: 325, y: 30, w: 130, kind: 'server' },
+]" :links="[
+  { from: 'u', to: 'w', both: true },
+  { from: 'w', to: 'cs', both: true },
+]" />
+</div>
+<div class="absolute left-14 bottom-2 text-xs opacity-70">
+
+[en.wikipedia.org/wiki/Serverless_computing](https://en.wikipedia.org/wiki/Serverless_computing) · [martinfowler.com/articles/serverless.html](https://martinfowler.com/articles/serverless.html)
+
+</div>
 
 ---
 
@@ -2079,11 +2743,11 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 <En>
 
 - Elements
-  - Client that runs functions as a services
+  - Client that runs functions as a service
   - Cloud server which provides backend as a service
 - Constraints
   - No management of server hosts
-  - Ephimeral lifecycle: stateless and short-lived functions
+  - Ephemeral lifecycle: stateless and short-lived functions
   - Automatic scalability and provisioning based on load
   - Costs based on usage
   - Operational abstraction
@@ -2099,6 +2763,7 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
   - Servidor en la nube proporciona *backend* *as a* *service*
 - Restricciones
   - No se gestionan los servidores directamente
+  - Ciclo de vida efímero: funciones sin estado y de corta duración
   - Escalabilidad automática y suministro basado en carga
   - Costes basados en uso preciso
   - Abstracción operacional
@@ -2108,16 +2773,25 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
 
 </Es>
 
-<En><img src="/images/serverless-3-en.jpg" class="absolute mix-blend-multiply" style="left: 57.5%; top: 15.0%; width: 39.0%" /></En>
-<Es><img src="/images/serverless-3-es.jpg" class="absolute mix-blend-multiply" style="left: 58.6%; top: 15.0%; width: 39.9%" /></Es>
+<div class="absolute right-10 top-8 w-[390px]">
+<DragDiagram :width="390" :height="60" :box-width="100" :legend="false" :nodes="[
+  { id: 'u', en: 'User', es: 'Usuario', x: 55, y: 30, w: 100, kind: 'human' },
+  { id: 'w', en: 'WWW', es: 'WWW', x: 190, y: 30, w: 90, kind: 'network' },
+  { id: 'cs', en: 'Cloud server', es: 'Servidor en la nube', x: 325, y: 30, w: 130, kind: 'server' },
+]" :links="[
+  { from: 'u', to: 'w', both: true },
+  { from: 'w', to: 'cs', both: true },
+]" />
+</div>
 
 ---
 
-# <T en="Serverless" es="Arquitectura *Serverless*" />
+# <T en="Serverless" es="Arquitectura serverless" />
+
+<div class="grid grid-cols-2 gap-8">
+<div>
 
 <En>
-
-<div style="width: 51%">
 
 - Advantages
   - Automatic scalability
@@ -2128,12 +2802,8 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
     - Ideal for unpredictable/spiky workloads
   - Time to market
 
-</div>
-
 </En>
 <Es>
-
-<div style="width: 47%">
 
 - Ventajas
   - Escalabilidad automática
@@ -2141,14 +2811,43 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
   - Rendimiento no se mide en términos de tamaño o coste de servidor
   - Costes basados en uso
     - Sólo se paga por los recursos requeridos
+    - Ideal para cargas impredecibles o con picos
   - *Time to* *market* reducido
-
-</div>
 
 </Es>
 
-<En><img src="/images/serverless-4-en.jpg" class="absolute mix-blend-multiply" style="left: 51.8%; top: 15.0%; width: 44.8%" /></En>
-<Es><img src="/images/serverless-4-es.jpg" class="absolute mix-blend-multiply" style="left: 48.3%; top: 15.0%; width: 51.7%" /></Es>
+</div>
+<div>
+
+<En>
+
+- Challenges
+  - Vendor lock-in
+    - Incompatibility between vendors
+  - Resource constraints
+    - Limits on execution time and available memory
+  - Startup latency (cold start)
+  - Integration testing
+  - Monitoring and debugging
+
+</En>
+<Es>
+
+- Retos
+  - Dependencia del proveedor (*vendor lock-in*)
+    - Incompatibilidad entre proveedores
+  - Restricciones de recursos
+    - Límites de tiempo de ejecución y de memoria disponible
+  - Latencia de arranque (arranque en frío)
+  - Pruebas de integración
+  - Monitorización y depuración
+
+</Es>
+
+</div>
+</div>
+
+
 
 ---
 layout: section
@@ -2197,14 +2896,49 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 - Objetivo: grandes cantidades de datos
   - Muchos nodos computacionales
   - Tolerancia a fallos
+  - Escritura única, lectura múltiple (*write-once, read-many*)
 - Estilo compuesto de
   - Master-slave
   - Secuencial (*batch*)
 
 </Es>
 
-<En><img src="/images/mapreduce-en.png" class="absolute mix-blend-multiply" style="left: 52.6%; top: 25.7%; width: 43.2%" /></En>
-<Es><img src="/images/mapreduce-es.png" class="absolute mix-blend-multiply" style="left: 53.9%; top: 33.8%; width: 43.1%" /></Es>
+<div class="absolute right-10 top-24 w-[430px]">
+<DragDiagram :width="475" :height="265" :box-width="90" :nodes="[
+  { id: 'bd', en: 'Big data', es: 'Big data', x: 55, y: 145, w: 90, kind: 'data' },
+  { id: 'm0', en: 'Mapper', es: 'Mapper', x: 185, y: 50, w: 90, kind: 'server' },
+  { id: 'm1', en: 'Mapper', es: 'Mapper', x: 185, y: 113, w: 90, kind: 'server' },
+  { id: 'm2', en: 'Mapper', es: 'Mapper', x: 185, y: 176, w: 90, kind: 'server' },
+  { id: 'm3', en: 'Mapper', es: 'Mapper', x: 185, y: 239, w: 90, kind: 'server' },
+  { id: 'r0', en: 'Reducer', es: 'Reducer', x: 320, y: 75, w: 90, kind: 'server' },
+  { id: 'r1', en: 'Reducer', es: 'Reducer', x: 320, y: 145, w: 90, kind: 'server' },
+  { id: 'r2', en: 'Reducer', es: 'Reducer', x: 320, y: 215, w: 90, kind: 'server' },
+  { id: 'res', en: 'Result', es: 'Resultado', x: 430, y: 145, w: 80, kind: 'result' },
+]" :links="[
+  { from: 'bd', to: 'm0' },
+  { from: 'bd', to: 'm1' },
+  { from: 'bd', to: 'm2' },
+  { from: 'bd', to: 'm3' },
+  { from: 'm0', to: 'r0' },
+  { from: 'm0', to: 'r1' },
+  { from: 'm0', to: 'r2' },
+  { from: 'm1', to: 'r0' },
+  { from: 'm1', to: 'r1' },
+  { from: 'm1', to: 'r2' },
+  { from: 'm2', to: 'r0' },
+  { from: 'm2', to: 'r1' },
+  { from: 'm2', to: 'r2' },
+  { from: 'm3', to: 'r0' },
+  { from: 'm3', to: 'r1' },
+  { from: 'm3', to: 'r2' },
+  { from: 'r0', to: 'res' },
+  { from: 'r1', to: 'res' },
+  { from: 'r2', to: 'res' },
+]" :groups="[
+  { id: 'gm', en: 'Map', es: 'Map', nodes: ['m0', 'm1', 'm2', 'm3'] },
+  { id: 'gr', en: 'Reduce', es: 'Reduce', nodes: ['r0', 'r1', 'r2'] },
+]" />
+</div>
 
 ---
 
@@ -2216,8 +2950,8 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
   - *Master* node: Controls execution
     - Node table
     - It manages replicated file system
-  - S*lave nodes*
-    - Execute mappers, reducers
+  - *Slave* nodes
+    - Execute mappers and reducers
     - Contain replicated data blocks
 
 </En>
@@ -2233,8 +2967,42 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 
 </Es>
 
-<En><img src="/images/mapreduce-2-en.png" class="absolute mix-blend-multiply" style="left: 53.2%; top: 19.5%; width: 43.1%" /></En>
-<Es><img src="/images/mapreduce-2-es.png" class="absolute mix-blend-multiply" style="left: 55.1%; top: 32.0%; width: 43.2%" /></Es>
+<div class="absolute right-10 top-24 w-[430px]">
+<DragDiagram :width="475" :height="265" :box-width="90" :legend="false" :nodes="[
+  { id: 'bd', en: 'Big data', es: 'Big data', x: 55, y: 145, w: 90, kind: 'data' },
+  { id: 'm0', en: 'Mapper', es: 'Mapper', x: 185, y: 50, w: 90, kind: 'server' },
+  { id: 'm1', en: 'Mapper', es: 'Mapper', x: 185, y: 113, w: 90, kind: 'server' },
+  { id: 'm2', en: 'Mapper', es: 'Mapper', x: 185, y: 176, w: 90, kind: 'server' },
+  { id: 'm3', en: 'Mapper', es: 'Mapper', x: 185, y: 239, w: 90, kind: 'server' },
+  { id: 'r0', en: 'Reducer', es: 'Reducer', x: 320, y: 75, w: 90, kind: 'server' },
+  { id: 'r1', en: 'Reducer', es: 'Reducer', x: 320, y: 145, w: 90, kind: 'server' },
+  { id: 'r2', en: 'Reducer', es: 'Reducer', x: 320, y: 215, w: 90, kind: 'server' },
+  { id: 'res', en: 'Result', es: 'Resultado', x: 430, y: 145, w: 80, kind: 'result' },
+]" :links="[
+  { from: 'bd', to: 'm0' },
+  { from: 'bd', to: 'm1' },
+  { from: 'bd', to: 'm2' },
+  { from: 'bd', to: 'm3' },
+  { from: 'm0', to: 'r0' },
+  { from: 'm0', to: 'r1' },
+  { from: 'm0', to: 'r2' },
+  { from: 'm1', to: 'r0' },
+  { from: 'm1', to: 'r1' },
+  { from: 'm1', to: 'r2' },
+  { from: 'm2', to: 'r0' },
+  { from: 'm2', to: 'r1' },
+  { from: 'm2', to: 'r2' },
+  { from: 'm3', to: 'r0' },
+  { from: 'm3', to: 'r1' },
+  { from: 'm3', to: 'r2' },
+  { from: 'r0', to: 'res' },
+  { from: 'r1', to: 'res' },
+  { from: 'r2', to: 'res' },
+]" :groups="[
+  { id: 'gm', en: 'Map', es: 'Map', nodes: ['m0', 'm1', 'm2', 'm3'] },
+  { id: 'gr', en: 'Reduce', es: 'Reduce', nodes: ['r0', 'r1', 'r2'] },
+]" />
+</div>
 
 ---
 
@@ -2259,8 +3027,16 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 
 </Es>
 
-<En><img src="/images/mapreduce-scheme-en.png" class="absolute mix-blend-multiply" style="left: 13.9%; top: 64.2%; width: 70.1%" /></En>
-<Es><img src="/images/mapreduce-scheme-es.png" class="absolute mix-blend-multiply" style="left: 26.0%; top: 55.6%; width: 71.0%" /></Es>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[660px]">
+<DragDiagram :width="660" :height="70" :box-width="130" :nodes="[
+  { id: 'in', en: 'Input: [(key1, value1)]', es: 'Entrada: [(clave1, valor1)]', x: 110, y: 35, w: 200, kind: 'data' },
+  { id: 'mr', en: 'MapReduce', es: 'MapReduce', x: 330, y: 35, w: 130 },
+  { id: 'out', en: 'Output: [(key2, value2)]', es: 'Salida: [(clave2, valor2)]', x: 550, y: 35, w: 200, kind: 'result' },
+]" :links="[
+  { from: 'in', to: 'mr' },
+  { from: 'mr', to: 'out' },
+]" />
+</div>
 
 ---
 
@@ -2270,7 +3046,7 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 
 <div style="width: 70%">
 
-- mapper: (Key1, Value1)  [(Key2,Value2)]
+- mapper: (Key1, Value1) → [(Key2,Value2)]
 
 </div>
 
@@ -2278,7 +3054,7 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 <Es>
 
 - Para cada (clave1,valor1) devuelve una lista de (clave2,valor2)
-- Tipo: (clave1, valor1)  [(clave2,valor2)]
+- Tipo: (clave1, valor1) → [(clave2,valor2)]
 
 </Es>
 
@@ -2311,7 +3087,7 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 
 <div style="width: 70%">
 
-- reducer: (Key2, [Value2])  (Key2,Value2)
+- reducer: (Key2, [Value2]) → (Key2,Value2)
 
 </div>
 
@@ -2319,7 +3095,7 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 <Es>
 
 - Para cada clave2, toma la lista de valores asociada y los combina en uno solo
-- Tipo: (clave2, [valor2])  (clave2,valor2)
+- Tipo: (clave2, [valor2]) → (clave2,valor2)
 
 </Es>
 
@@ -2427,25 +3203,60 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 
 # MapReduce
 
-<Es>
+<div class="grid grid-cols-2 gap-8">
+<div>
 
-<div style="width: 46%">
+<En>
+
+- Advantages
+  - Distributed computations
+    - Split of the input data
+      - Replicated repository
+  - Fault tolerance
+    - Heterogeneous hardware and software
+  - Large amounts of data
+    - Write-once, read-many
+
+</En>
+<Es>
 
 - Ventajas
   - Computaciones distribuidas
-    - Troceado de datos de entrada
-      - Replicated repository
-    - Tolerancia a fallos de nodos
-      - Hardware/software heterogéneo
-  - Procesamiento grandes cantidades de datos
-    - Write-once. Read-many
-
-</div>
+    - Troceado de los datos de entrada
+      - Repositorio replicado
+  - Tolerancia a fallos
+    - Hardware y software heterogéneos
+  - Grandes cantidades de datos
+    - Escritura única, lectura múltiple
 
 </Es>
 
-<En><img src="/images/mapreduce-3-en.png" class="absolute mix-blend-multiply" style="left: 6.5%; top: 20.1%; width: 85.8%" /></En>
-<Es><img src="/images/mapreduce-3-es.png" class="absolute mix-blend-multiply" style="left: 48.8%; top: 20.6%; width: 38.4%" /></Es>
+</div>
+<div>
+
+<En>
+
+- Challenges
+  - Dependency on the master node
+  - No interactivity
+  - Conversion of the data to MapReduce
+    - Adapt the input data
+    - Convert the output data
+
+</En>
+<Es>
+
+- Retos
+  - Dependencia del nodo maestro
+  - Sin interactividad
+  - Conversión de los datos a MapReduce
+    - Adaptar los datos de entrada
+    - Convertir los datos de salida
+
+</Es>
+
+</div>
+</div>
 
 ---
 
@@ -2578,9 +3389,31 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 
 </Es>
 
-<img src="/images/lambda-architecture-3.png" class="absolute mix-blend-multiply" style="left: 80.7%; top: 10.2%; width: 4.5%" />
-<En><img src="/images/lambda-architecture-4-en.png" class="absolute mix-blend-multiply" style="left: 15.2%; top: 34.1%; width: 72.7%" /></En>
-<Es><img src="/images/lambda-architecture-4-es.png" class="absolute mix-blend-multiply" style="left: 14.5%; top: 34.5%; width: 72.9%" /></Es>
+<div class="absolute left-12 right-12 bottom-6">
+<DragDiagram :width="940" :height="280" :box-width="150" :nodes="[
+  { id: 'ns', en: 'New data stream', es: 'Stream de nuevos datos', x: 62, y: 153, w: 114, kind: 'data' },
+  { id: 'all', en: 'All data (HDFS), append only', es: 'Todos los datos (HDFS), sólo añadir', x: 215, y: 62, w: 140, kind: 'data' },
+  { id: 'pv', en: 'Precompute views (MapReduce)', es: 'Vistas precalculadas (MapReduce)', x: 510, y: 62, w: 160 },
+  { id: 'ps', en: 'Process stream', es: 'Procesar el stream', x: 215, y: 244, w: 120 },
+  { id: 'iv', en: 'Increment views', es: 'Vistas incrementales', x: 510, y: 244, w: 150 },
+  { id: 'ba', en: 'Batch views (partial aggregates)', es: 'Vistas batch (agregados parciales)', x: 740, y: 74, w: 160, kind: 'data' },
+  { id: 'rv', en: 'Realtime view', es: 'Vista en tiempo real', x: 740, y: 232, w: 160, kind: 'data' },
+  { id: 'q', en: 'Query', es: 'Consulta', x: 895, y: 153, w: 70, kind: 'result' },
+]" :links="[
+  { from: 'ns', to: 'all' },
+  { from: 'ns', to: 'ps' },
+  { from: 'all', to: 'pv', en: 'batch recompute', es: 'recálculo batch' },
+  { from: 'pv', to: 'ba' },
+  { from: 'ps', to: 'iv', en: 'realtime increment', es: 'incremento en tiempo real' },
+  { from: 'iv', to: 'rv' },
+  { from: 'ba', to: 'q', en: 'merge', es: 'mezcla' },
+  { from: 'rv', to: 'q' },
+]" :groups="[
+  { id: 'bl', en: 'Batch layer', es: 'Capa batch', nodes: ['all', 'pv'] },
+  { id: 'sl', en: 'Speed layer', es: 'Capa de velocidad', nodes: ['ps', 'iv'] },
+  { id: 'svl', en: 'Serving layer', es: 'Capa de servicio', nodes: ['ba', 'rv', 'q'] },
+]" />
+</div>
 
 ---
 
@@ -2598,29 +3431,96 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 </En>
 <Es>
 
-<div style="width: 49%">
-
 - Restricciones
-  - Todos los datos se almacenan en la batch layer
-  - La *batch* *layer* precomputa las vistas
-  - Los resultados de la speed layer podrían no ser exactos
-  - La Serving layer combina vistas pre-computadas
+  - Todos los datos se almacenan en la capa *batch*
+  - La capa *batch* precalcula las vistas
+  - Los resultados de la capa de velocidad podrían no ser exactos
+  - La capa de servicio combina las vistas precalculadas
   - Las vistas pueden ser simples bases de datos para consultas
-
-</div>
 
 </Es>
 
-<En><img src="/images/lambda-architecture-5-en.png" class="absolute mix-blend-multiply" style="left: 44.2%; top: 15.0%; width: 53.0%" /></En>
-<Es><img src="/images/lambda-architecture.png" class="absolute mix-blend-multiply" style="left: 80.7%; top: 10.1%; width: 4.5%" /></Es>
-<Es><img src="/images/lambda-architecture-6-es.png" class="absolute mix-blend-multiply" style="left: 50.3%; top: 27.3%; width: 47.1%" /></Es>
+<img src="/images/lambda-architecture.png" class="absolute mix-blend-multiply" style="left: 80.7%; top: 10.1%; width: 4.5%" />
+<div class="absolute left-12 right-12 bottom-6">
+<DragDiagram :width="940" :height="240" :box-width="150" :legend="false" :nodes="[
+  { id: 'ns', en: 'New data stream', es: 'Stream de nuevos datos', x: 62, y: 133, w: 114, kind: 'data' },
+  { id: 'all', en: 'All data (HDFS), append only', es: 'Todos los datos (HDFS), sólo añadir', x: 215, y: 62, w: 140, kind: 'data' },
+  { id: 'pv', en: 'Precompute views (MapReduce)', es: 'Vistas precalculadas (MapReduce)', x: 510, y: 62, w: 160 },
+  { id: 'ps', en: 'Process stream', es: 'Procesar el stream', x: 215, y: 204, w: 120 },
+  { id: 'iv', en: 'Increment views', es: 'Vistas incrementales', x: 510, y: 204, w: 150 },
+  { id: 'ba', en: 'Batch views (partial aggregates)', es: 'Vistas batch (agregados parciales)', x: 740, y: 74, w: 160, kind: 'data' },
+  { id: 'rv', en: 'Realtime view', es: 'Vista en tiempo real', x: 740, y: 192, w: 160, kind: 'data' },
+  { id: 'q', en: 'Query', es: 'Consulta', x: 895, y: 133, w: 70, kind: 'result' },
+]" :links="[
+  { from: 'ns', to: 'all' },
+  { from: 'ns', to: 'ps' },
+  { from: 'all', to: 'pv', en: 'batch recompute', es: 'recálculo batch' },
+  { from: 'pv', to: 'ba' },
+  { from: 'ps', to: 'iv', en: 'realtime increment', es: 'incremento en tiempo real' },
+  { from: 'iv', to: 'rv' },
+  { from: 'ba', to: 'q', en: 'merge', es: 'mezcla' },
+  { from: 'rv', to: 'q' },
+]" :groups="[
+  { id: 'bl', en: 'Batch layer', es: 'Capa batch', nodes: ['all', 'pv'] },
+  { id: 'sl', en: 'Speed layer', es: 'Capa de velocidad', nodes: ['ps', 'iv'] },
+  { id: 'svl', en: 'Serving layer', es: 'Capa de servicio', nodes: ['ba', 'rv', 'q'] },
+]" />
+</div>
 
 ---
 
 # <T en="Lambda architecture" es="Arquitectura Lambda" />
 
-<En><img src="/images/lambda-architecture-7-en.jpg" class="absolute mix-blend-multiply" style="left: 11.5%; top: 15.0%; width: 86.6%" /></En>
-<Es><img src="/images/lambda-architecture-7-es.png" class="absolute mix-blend-multiply" style="left: 14.0%; top: 15.0%; width: 85.4%" /></Es>
+<img src="/images/lambda-architecture.png" class="absolute mix-blend-multiply" style="left: 80.7%; top: 10.1%; width: 4.5%" />
+<div class="grid grid-cols-2 gap-8">
+<div>
+
+<En>
+
+- Advantages
+  - Scalability (big data)
+  - Real time
+  - Decoupling
+  - Fault tolerance
+  - It keeps all the input data
+    - Reprocessing is possible
+
+</En>
+<Es>
+
+- Ventajas
+  - Escalabilidad (*big data*)
+  - Tiempo real
+  - Desacoplamiento
+  - Tolerancia a fallos
+  - Mantiene todos los datos de entrada
+    - Se pueden reprocesar
+
+</Es>
+
+</div>
+<div>
+
+<En>
+
+- Challenges
+  - Inherent complexity
+  - The merged views can be inaccurate
+    - Events can be lost
+
+</En>
+<Es>
+
+- Retos
+  - Complejidad inherente
+  - Las vistas mezcladas podrían no ser exactas
+    - Se podrían perder eventos
+
+</Es>
+
+</div>
+</div>
+
 
 ---
 
@@ -2687,18 +3587,40 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 
 <En>
 
-- Diagram
+- Streaming layer and serving layer: there is no batch layer
 
 </En>
 <Es>
 
-- Diagrama
+- Capa de *streaming* y capa de servicio: no hay capa *batch*
 
 </Es>
 
-<En><img src="/images/kappa-architecture-3-en.png" class="absolute mix-blend-multiply" style="left: 21.9%; top: 15.0%; width: 69.3%" /></En>
-<Es><img src="/images/kappa-architecture.png" class="absolute mix-blend-multiply" style="left: 80.6%; top: 12.7%; width: 4.4%" /></Es>
-<Es><img src="/images/kappa-architecture-4-es.png" class="absolute mix-blend-multiply" style="left: 15.5%; top: 35.8%; width: 69.5%" /></Es>
+<img src="/images/kappa-architecture.png" class="absolute mix-blend-multiply" style="left: 80.6%; top: 12.7%; width: 4.4%" />
+<div class="absolute left-12 right-12 bottom-6">
+<DragDiagram :width="860" :height="260" :box-width="140" :nodes="[
+  { id: 'ds0', en: 'Data source 1', es: 'Fuente de datos 1', x: 65, y: 40, w: 120, kind: 'data' },
+  { id: 'ds1', en: 'Data source 2', es: 'Fuente de datos 2', x: 65, y: 135, w: 120, kind: 'data' },
+  { id: 'ds2', en: 'Data source N', es: 'Fuente de datos N', x: 65, y: 230, w: 120, kind: 'data' },
+  { id: 'log', en: 'Append-only immutable log (topics)', es: 'Log inmutable de sólo añadir (topics)', x: 250, y: 155, w: 160, kind: 'data' },
+  { id: 'sp', en: 'Stream processing', es: 'Procesamiento de streams', x: 440, y: 90, w: 140 },
+  { id: 'db', en: 'Service database, data lakes', es: 'Base de datos de servicio, data lakes', x: 650, y: 90, w: 170, kind: 'data' },
+  { id: 'sa', en: 'Streaming analytics', es: 'Analítica de streams', x: 650, y: 180, w: 170 },
+  { id: 'app', en: 'App', es: 'App', x: 815, y: 135, w: 70, kind: 'device' },
+]" :links="[
+  { from: 'ds0', to: 'log' },
+  { from: 'ds1', to: 'log' },
+  { from: 'ds2', to: 'log' },
+  { from: 'log', to: 'sp', both: true },
+  { from: 'sp', to: 'db' },
+  { from: 'log', to: 'sa' },
+  { from: 'app', to: 'db', en: 'queries', es: 'consultas' },
+  { from: 'app', to: 'sa' },
+]" :groups="[
+  { id: 'st', en: 'Streaming layer', es: 'Capa de streaming', nodes: ['log', 'sp'] },
+  { id: 'sv', en: 'Serving layer', es: 'Capa de servicio', nodes: ['db', 'sa'] },
+]" />
+</div>
 
 ---
 
@@ -2723,16 +3645,91 @@ MapReduce · Arquitectura Lambda · Arquitectura Kappa
 
 </Es>
 
-<img src="/images/kappa-architecture.png" class="absolute mix-blend-multiply" style="left: 80.6%; top: 12.7%; width: 4.4%" />
-<En><img src="/images/kappa-architecture-5-en.jpg" class="absolute mix-blend-multiply" style="left: 49.3%; top: 55.5%; width: 47.2%" /></En>
-<Es><img src="/images/kappa-architecture-5-es.jpg" class="absolute mix-blend-multiply" style="left: 34.6%; top: 63.5%; width: 51.9%" /></Es>
+<div class="absolute left-12 right-12 bottom-6">
+<DragDiagram :width="860" :height="225" :box-width="140" :legend="false" :nodes="[
+  { id: 'ds0', en: 'Data source 1', es: 'Fuente de datos 1', x: 65, y: 40, w: 120, kind: 'data' },
+  { id: 'ds1', en: 'Data source 2', es: 'Fuente de datos 2', x: 65, y: 117, w: 120, kind: 'data' },
+  { id: 'ds2', en: 'Data source N', es: 'Fuente de datos N', x: 65, y: 194, w: 120, kind: 'data' },
+  { id: 'log', en: 'Append-only immutable log (topics)', es: 'Log inmutable de sólo añadir (topics)', x: 250, y: 137, w: 160, kind: 'data' },
+  { id: 'sp', en: 'Stream processing', es: 'Procesamiento de streams', x: 440, y: 72, w: 140 },
+  { id: 'db', en: 'Service database, data lakes', es: 'Base de datos de servicio, data lakes', x: 650, y: 72, w: 170, kind: 'data' },
+  { id: 'sa', en: 'Streaming analytics', es: 'Analítica de streams', x: 650, y: 162, w: 170 },
+  { id: 'app', en: 'App', es: 'App', x: 815, y: 117, w: 70, kind: 'device' },
+]" :links="[
+  { from: 'ds0', to: 'log' },
+  { from: 'ds1', to: 'log' },
+  { from: 'ds2', to: 'log' },
+  { from: 'log', to: 'sp', both: true },
+  { from: 'sp', to: 'db' },
+  { from: 'log', to: 'sa' },
+  { from: 'app', to: 'db', en: 'queries', es: 'consultas' },
+  { from: 'app', to: 'sa' },
+]" :groups="[
+  { id: 'st', en: 'Streaming layer', es: 'Capa de streaming', nodes: ['log', 'sp'] },
+  { id: 'sv', en: 'Serving layer', es: 'Capa de servicio', nodes: ['db', 'sa'] },
+]" />
+</div>
 
 ---
 
 # <T en="Kappa architecture" es="Arquitectura Kappa" />
 
-<En><img src="/images/kappa-architecture-6-en.jpg" class="absolute mix-blend-multiply" style="left: 6.5%; top: 15.0%; width: 85.3%" /></En>
-<Es><img src="/images/kappa-architecture-6-es.jpg" class="absolute mix-blend-multiply" style="left: 18.6%; top: 15.0%; width: 81.5%" /></Es>
+<img src="/images/kappa-architecture.png" class="absolute mix-blend-multiply" style="left: 80.6%; top: 12.7%; width: 4.4%" />
+<div class="grid grid-cols-2 gap-8">
+<div>
+
+<En>
+
+- Advantages
+  - Scalable (big data)
+  - Real-time processing
+  - Simpler than lambda
+    - No batch layer
+
+</En>
+<Es>
+
+- Ventajas
+  - Escalable (*big data*)
+  - Procesamiento en tiempo real
+  - Más simple que lambda
+    - Sin capa *batch*
+
+</Es>
+
+</div>
+<div>
+
+<En>
+
+- Challenges
+  - Space requirements
+    - Duplication of the log and the database
+    - Log compaction
+  - Order of the events
+  - Delivery paradigms
+    - At least once
+    - At most once (an event can be lost)
+    - Exactly once
+
+</En>
+<Es>
+
+- Retos
+  - Requisitos de espacio
+    - Duplicación del log y de la base de datos
+    - Compactación del log
+  - Orden de los eventos
+  - Paradigmas de entrega
+    - Al menos una vez
+    - Como mucho una vez (se puede perder un evento)
+    - Exactamente una vez
+
+</Es>
+
+</div>
+</div>
+
 
 ---
 
