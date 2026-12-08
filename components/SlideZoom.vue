@@ -118,6 +118,9 @@ function onDown(e: MouseEvent) {
   dragged = false
   if (!active.value || scale.value === 1 || e.altKey || drawingEnabled.value || !inSlide(e))
     return
+  // Elements with their own drag (e.g. <DragDiagram>) do not pan the slide.
+  if ((e.target as Element | null)?.closest?.('[data-no-zoom-pan]'))
+    return
   const p = slidePoint(e)
   drag = { x: p.x, y: p.y, tx: tx.value, ty: ty.value }
   e.preventDefault()

@@ -93,6 +93,8 @@ slides doesn't require changing them. New decks are picked up from
   - The cover, running header and page number are in place.
   - Deep links and the `L` key keep or switch the language.
   - The zoom controls respond.
+  - The boxes of draggable diagrams (`<DragDiagram>`) move with the mouse, also
+    when the slide is zoomed.
 
 The browser tests wait for conditions, never for fixed times, and stub every
 external request, so they don't depend on the network or on machine speed.
@@ -105,6 +107,7 @@ external request, so they don't depend on the network or on machine speed.
 | Blocks of markdown (lists, paragraphs, tables) | `<En>` … `</En>` and `<Es>` … `</Es>` |
 | Shared content (code, diagrams, images, math, layout) | write it once, outside `<En>`/`<Es>` |
 | Text in Mermaid diagrams | `A[<T en="Question" es="Pregunta" />]`, see below |
+| Diagram with boxes that the audience can drag | `<DragDiagram :nodes="[…]" :links="[…]" />`, see `components/DragDiagram.vue` |
 | Strings inside Vue components | `t('Lecture', 'Tema')` from `composables/useLang.ts` |
 
 Leave **blank lines** inside `<En>`/`<Es>` so Slidev parses the markdown:
@@ -167,6 +170,7 @@ components/LangToggle.vue   EN/ES button (custom-nav-controls.vue puts it in the
 layouts/lecture-cover.vue   common cover (logos, lecture number, authors, year)
 global-top.vue / global-bottom.vue  running header and slide number
 components/SlideZoom.vue    image lightbox and zoom while presenting
+components/DragDiagram.vue  bilingual box-and-arrow diagram drawn with D3; boxes can be dragged
 setup/shortcuts.ts          `L` key toggles the language
 setup/main.ts               keeps ?lang= in the URL in sync with the router
 setup/preparser.ts          bilingual Mermaid diagrams (logic in setup/mermaid-lang.mjs)

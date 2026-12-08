@@ -51,6 +51,11 @@ Architecture course. See `README.md` for details.
     Labels that are the same in both languages (`LLM`, code, names) need no
     `<T>`. `setup/preparser.ts` makes an English and a Spanish copy of each
     diagram that contains `<T>`. Do not write two copies of a diagram.
+  - For a diagram that the audience can change by dragging the boxes, use
+    `<DragDiagram>` (`components/DragDiagram.vue`, drawn with D3). Each box
+    and arrow label has `en` and `es` texts. The comment at the top of the
+    component shows the syntax. Keep the markdown attribute without blank
+    lines.
   - In Vue components, use `t('English', 'Español')` from
     `composables/useLang.ts`.
 - When adding or changing text, always update **both** languages.

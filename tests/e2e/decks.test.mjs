@@ -4,7 +4,8 @@
 // The tests only check structure and behaviour, never the text of the slides:
 // every slide of every deck renders in both languages without errors, all its
 // images load, the cover, header and page number are in place, deep links and
-// the language switch work, and the zoom controls respond. New slides and new
+// the language switch work, the zoom controls respond, and the boxes of
+// draggable diagrams (<DragDiagram>) move with the mouse, also when zoomed. New slides and new
 // decks are picked up automatically from lectures.json.
 //
 // To avoid flakiness, nothing waits for a fixed time: every step waits for a
@@ -14,7 +15,7 @@ import { existsSync } from 'node:fs'
 import { join } from 'node:path'
 import { after, before, describe, test } from 'node:test'
 import { chromium } from 'playwright-chromium'
-import { lectures, LANGS, root } from '../lib/decks.mjs'
+import { lectures, LANGS, readDeck, root, slides } from '../lib/decks.mjs'
 import { serve } from '../lib/server.mjs'
 
 const BASE = (process.env.BASE ?? '/').replace(/\/?$/, '/')
@@ -215,6 +216,49 @@ for (const lecture of decks) {
           await page.waitForSelector('.asw-lightbox', { state: 'detached' })
         }
         assert.equal(await transform(), '')
+        assert.deepEqual(deck.errors, [])
+      }
+      finally {
+        await deck.close()
+      }
+    })
+    // Slides that contain a draggable diagram (found from the markdown).
+    const dragSlides = slides(readDeck(lecture).text).filter(s => /<DragDiagram[\s/>]/.test(s.body)).map(s => s.index)
+
+    test('draggable diagrams: a box moves with the mouse, also when zoomed', { skip: !dragSlides.length && 'no draggable diagram' }, async () => {
+      const deck = await openDeck(lecture, '?lang=en')
+      try {
+        const { page } = deck
+        const slideshow = '#slide-content #slideshow'
+        for (const no of dragSlides) {
+          await showSlide(page, no)
+          const svg = `#slide-content .slidev-page-active[data-slidev-no="${no}"] svg[data-drag-diagram]`
+          await page.waitForSelector(`${svg} g[data-node]`)
+          const id = await page.getAttribute(`${svg} g[data-node]`, 'data-node')
+          const box = `${svg} g[data-node="${id}"]`
+          const dragBy = async (dx, dy) => {
+            const before = await page.getAttribute(box, 'transform')
+            const r = await page.locator(box).boundingBox()
+            await page.mouse.move(r.x + r.width / 2, r.y + r.height / 2)
+            await page.mouse.down()
+            await page.mouse.move(r.x + r.width / 2 + dx, r.y + r.height / 2 + dy, { steps: 5 })
+            await page.mouse.up()
+            await page.waitForFunction(([sel, t]) => document.querySelector(sel).getAttribute('transform') !== t, [box, before])
+          }
+          await dragBy(40, 30)
+
+          // Zoomed in (around the box): dragging the box moves the box, not the slide.
+          await page.evaluate(([sel, target]) => {
+            const r = document.querySelector(target).getBoundingClientRect()
+            document.querySelector(sel).dispatchEvent(new MouseEvent('click', { bubbles: true, altKey: true, clientX: r.left + r.width / 2, clientY: r.top + r.height / 2 }))
+          }, [slideshow, box])
+          await page.waitForFunction(sel => /scale\(2\)/.test(document.querySelector(sel).style.transform), slideshow)
+          const zoomed = await page.evaluate(sel => document.querySelector(sel).style.transform, slideshow)
+          await dragBy(-20, -15)
+          assert.equal(await page.evaluate(sel => document.querySelector(sel).style.transform, slideshow), zoomed, `slide ${no}: the slide did not pan`)
+          await page.keyboard.press('Escape')
+          await page.waitForFunction(sel => document.querySelector(sel).style.transform === '', slideshow)
+        }
         assert.deepEqual(deck.errors, [])
       }
       finally {
