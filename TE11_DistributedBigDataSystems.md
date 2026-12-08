@@ -2407,7 +2407,9 @@ SOA - Service Oriented Architectures · WS-* · REST · Arquitecturas basadas en
   - Too much shared libraries
 - Too much inter-service communication
 - Too many orchestration requests
+- Microservice aggregation
 - Database coupling
+- Antipattern: distributed monolith
 
 </En>
 <Es>
