@@ -162,9 +162,10 @@ for (const lecture of lectures) {
             assert.ok(ids.has(l.from) && ids.has(l.to), `${at}: link ${l.from} → ${l.to} refers to an unknown node`)
             assert.ok(!l.en === !l.es, `${at}: link ${l.from} → ${l.to} needs both en and es`)
           }
+          const groupIds = new Set(groups.map(g => g.id))
           for (const g of groups) {
             assert.ok(g.en?.trim() && g.es?.trim(), `${at}: group "${g.id}" needs en and es`)
-            assert.ok(g.nodes.length && g.nodes.every(id => ids.has(id)), `${at}: group "${g.id}" refers to an unknown node`)
+            assert.ok(g.nodes.length && g.nodes.every(id => ids.has(id) || (groupIds.has(id) && id !== g.id)), `${at}: group "${g.id}" refers to an unknown node or group`)
           }
         }
       }

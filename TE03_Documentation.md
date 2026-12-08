@@ -424,10 +424,14 @@ Un punto de vista es desde dónde estás mirando
 
 <div class="w-2/3 ml-auto">
 
-```mermaid {scale: 0.9}
-flowchart LR
-  U((User)) --> F[Front End] <--> B[Backend] <--> D[(DB)]
-```
+<DragDiagram :width="620" :height="70" :box-width="120" :nodes="[
+  { id: 'u', en: 'User', es: 'Usuario', x: 65, y: 35, kind: 'human' },
+  { id: 'f', en: 'Front end', es: 'Front end', x: 225, y: 35, kind: 'device' },
+  { id: 'b', en: 'Back end', es: 'Back end', x: 395, y: 35, kind: 'server' },
+  { id: 'd', en: 'Database', es: 'Base de datos', x: 555, y: 35, kind: 'data' },
+]" :links="[
+  { from: 'u', to: 'f' }, { from: 'f', to: 'b', both: true }, { from: 'b', to: 'd', both: true },
+]" />
 
 </div>
 

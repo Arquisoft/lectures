@@ -251,15 +251,37 @@ authors:
 </En>
 <Es>
 
+- Relación: *es-parte-de*
 - Restricciones
   - No puede haber ciclos
-  - Un módulo sólo puede tener un padre
+  - Normalmente, un módulo solo puede tener un padre
 - Varias representaciones
 
 </Es>
 
-<En><img src="/images/decomposition-en.png" class="absolute left-10 right-10 bottom-8 mx-auto w-[52rem]" /></En>
-<Es><img src="/images/decomposition-es.png" class="absolute left-10 right-10 bottom-8 mx-auto w-[52rem]" /></Es>
+<div class="absolute left-14 right-14 bottom-6">
+<DragDiagram :width="900" :height="225" :box-width="96" :legend="false" :nodes="[
+  { id: 's', en: 'System', es: 'Sistema', x: 205, y: 30 },
+  { id: 'a', en: 'Subsystem A', es: 'Subsistema A', x: 100, y: 110 },
+  { id: 'b', en: 'Subsystem B', es: 'Subsistema B', x: 310, y: 110 },
+  { id: 'a1', en: 'Subsystem A1', es: 'Subsistema A1', x: 50, y: 190, w: 92 },
+  { id: 'a2', en: 'Subsystem A2', es: 'Subsistema A2', x: 150, y: 190, w: 92 },
+  { id: 'b1', en: 'Subsystem B1', es: 'Subsistema B1', x: 260, y: 190, w: 92 },
+  { id: 'b2', en: 'Subsystem B2', es: 'Subsistema B2', x: 360, y: 190, w: 92 },
+  { id: 'na1', en: 'Subsystem A1', es: 'Subsistema A1', x: 580, y: 125, w: 120 },
+  { id: 'na2', en: 'Subsystem A2', es: 'Subsistema A2', x: 580, y: 180, w: 120 },
+  { id: 'nb1', en: 'Subsystem B1', es: 'Subsistema B1', x: 770, y: 125, w: 120 },
+  { id: 'nb2', en: 'Subsystem B2', es: 'Subsistema B2', x: 770, y: 180, w: 120 },
+]" :links="[
+  { from: 's', to: 'a', arrow: false }, { from: 's', to: 'b', arrow: false },
+  { from: 'a', to: 'a1', arrow: false }, { from: 'a', to: 'a2', arrow: false },
+  { from: 'b', to: 'b1', arrow: false }, { from: 'b', to: 'b2', arrow: false },
+]" :groups="[
+  { id: 'ga', en: 'Subsystem A', es: 'Subsistema A', nodes: ['na1', 'na2'] },
+  { id: 'gb', en: 'Subsystem B', es: 'Subsistema B', nodes: ['nb1', 'nb2'] },
+  { id: 'gs', en: 'System', es: 'Sistema', nodes: ['ga', 'gb'] },
+]" />
+</div>
 
 ---
 
@@ -498,8 +520,20 @@ authors:
 
 </Es>
 
-<En><img src="/images/isp-en.png" class="absolute left-12 bottom-6 h-44" /></En>
-<Es><img src="/images/isp-es.png" class="absolute left-12 bottom-6 h-44" /></Es>
+<div class="absolute left-12 bottom-6 w-[640px]">
+<DragDiagram :width="700" :height="185" :box-width="130" :nodes="[
+  { id: 'ca', en: 'ClientA', es: 'ClienteA', x: 75, y: 40 },
+  { id: 'cb', en: 'ClientB', es: 'ClienteB', x: 75, y: 145 },
+  { id: 'ia', en: 'InterfaceA: methodA1(), methodA2()', es: 'InterfazA: metodoA1(), metodoA2()', x: 300, y: 40, w: 170, kind: 'interface' },
+  { id: 'ib', en: 'InterfaceB: methodB1(), methodB2()', es: 'InterfazB: metodoB1(), metodoB2()', x: 300, y: 145, w: 170, kind: 'interface' },
+  { id: 'sv', en: 'Service: methodA1(), methodA2(), methodB1(), methodB2()', es: 'Servicio: metodoA1(), metodoA2(), metodoB1(), metodoB2()', x: 610, y: 92, w: 170 },
+]" :links="[
+  { from: 'ca', to: 'ia', en: 'uses', es: 'usa', dashed: true },
+  { from: 'cb', to: 'ib', en: 'uses', es: 'usa', dashed: true },
+  { from: 'sv', to: 'ia', en: 'implements', es: 'implementa' },
+  { from: 'sv', to: 'ib', en: 'implements', es: 'implementa' },
+]" />
+</div>
 <img src="/images/cables.png" class="absolute right-16 bottom-8 h-40" />
 
 ---
@@ -675,10 +709,21 @@ authors:
 
 </Es>
 
-<div class="flex gap-10 justify-center mt-4">
-  <En><img src="/images/crp-1-en.png" class="h-24" /><img src="/images/crp-2-en.png" class="h-28" /></En>
-  <Es><img src="/images/crp-1-es.png" class="h-24" /><img src="/images/crp-2-es.png" class="h-28" /></Es>
-</div>
+<DragDiagram class="mt-2" :width="900" :height="175" :box-width="110" :legend="false" :nodes="[
+  { id: 'c1', en: 'Client', es: 'Cliente', x: 60, y: 94 },
+  { id: 'e1', en: 'Entity 1', es: 'Entidad 1', x: 300, y: 69 },
+  { id: 'e2', en: 'Entity 2', es: 'Entidad 2', x: 300, y: 124 },
+  { id: 'c2', en: 'Client', es: 'Cliente', x: 520, y: 69 },
+  { id: 'f1', en: 'Entity 1', es: 'Entidad 1', x: 790, y: 56 },
+  { id: 'f2', en: 'Entity 2', es: 'Entidad 2', x: 790, y: 139 },
+]" :links="[
+  { from: 'c1', to: 'e1', en: 'uses entity 1', es: 'usa entidad 1' },
+  { from: 'c2', to: 'f1', en: 'uses entity 1', es: 'usa entidad 1' },
+]" :groups="[
+  { id: 'ma', en: 'Module A', es: 'Módulo A', nodes: ['e1', 'e2'] },
+  { id: 'ma2', en: 'Module A', es: 'Módulo A', nodes: ['f1'] },
+  { id: 'mb2', en: 'Module B', es: 'Módulo B', nodes: ['f2'] },
+]" />
 
 <div class="absolute left-14 bottom-8 border border-black px-2 text-sm font-serif">
 <T en="Note: This principle is related with the ISP (Interface Segregation Principle)" es="Nota: este principio se relaciona con ISP (Interface Segregation Principle)" />
@@ -796,17 +841,86 @@ authors:
 
 </Es>
 
-<div class="flex justify-around items-end mt-6 text-xs font-serif text-center">
-  <div><En><img src="/images/sdp-x-en.png" class="h-28" /></En><Es><img src="/images/sdp-x-es.png" class="h-28" /></Es><T en="Component X is stable" es="Componente X es estable" /><br><T en="Only depends on itself" es="Solo depende de sí mismo" /></div>
-  <div><En><img src="/images/sdp-y-en.png" class="h-28" /></En><Es><img src="/images/sdp-y-es.png" class="h-28" /></Es><T en="Component Y is less stable" es="Componente Y es menos estable" /><br><T en="It has at least 3 reasons to change" es="Tiene al menos 3 razones para cambiar" /></div>
+<div class="grid grid-cols-2 gap-8 mt-2 text-sm text-center">
+<div>
+<DragDiagram :width="420" :height="140" :box-width="120" :legend="false" :nodes="[
+  { id: 'a', en: 'Component A', es: 'Componente A', x: 70, y: 25 },
+  { id: 'b', en: 'Component B', es: 'Componente B', x: 210, y: 25 },
+  { id: 'c', en: 'Component C', es: 'Componente C', x: 350, y: 25 },
+  { id: 'x', en: 'Component X', es: 'Componente X', x: 210, y: 115 },
+]" :links="[{ from: 'a', to: 'x' }, { from: 'b', to: 'x' }, { from: 'c', to: 'x' }]" />
+<T en="X is stable: 3 components depend on it, and it depends on no component" es="X es estable: 3 componentes dependen de él, y él no depende de ninguno" />
+</div>
+<div>
+<DragDiagram :width="420" :height="140" :box-width="120" :legend="false" :nodes="[
+  { id: 'y', en: 'Component Y', es: 'Componente Y', x: 210, y: 25 },
+  { id: 'a', en: 'Component A', es: 'Componente A', x: 70, y: 115 },
+  { id: 'b', en: 'Component B', es: 'Componente B', x: 210, y: 115 },
+  { id: 'c', en: 'Component C', es: 'Componente C', x: 350, y: 115 },
+]" :links="[{ from: 'y', to: 'a' }, { from: 'y', to: 'b' }, { from: 'y', to: 'c' }]" />
+<T en="Y is unstable: it depends on 3 components, so it has 3 reasons to change" es="Y es inestable: depende de 3 componentes, por eso tiene 3 razones para cambiar" />
+</div>
 </div>
 
 ---
 
 # <T en="Stability metrics" es="Midiendo la estabilidad" />
 
-<En><img src="/images/stability-en.png" class="mx-auto h-[25rem] -mt-4" /></En>
-<Es><img src="/images/stability-es.png" class="mx-auto h-[25rem] -mt-4" /></Es>
+<div class="grid grid-cols-[5fr_4fr] gap-6">
+<div>
+
+<En>
+
+- *Fan-in*: incoming dependencies
+- *Fan-out*: outgoing dependencies
+- Instability: $I = \dfrac{\mathit{Fan_{out}}}{\mathit{Fan_{in}} + \mathit{Fan_{out}}}$
+  - From 0 (stable) to 1 (unstable)
+- **SDP: dependencies go from higher instability to lower instability.**
+
+</En>
+<Es>
+
+- *Fan-in*: dependencias de entrada
+- *Fan-out*: dependencias de salida
+- Inestabilidad: $I = \dfrac{\mathit{Fan_{out}}}{\mathit{Fan_{in}} + \mathit{Fan_{out}}}$
+  - De 0 (estable) a 1 (inestable)
+- **SDP: las dependencias van de más inestabilidad a menos inestabilidad.**
+
+</Es>
+
+<div class="text-sm -mt-2 w-80">
+
+| | *Fan-in* | *Fan-out* | $I$ |
+|---|:-:|:-:|:-:|
+| Ca | 0 | 2 | 1 |
+| Cb | 0 | 1 | 1 |
+| Cc | 3 | 1 | 1/4 |
+| Cd | 1 | 0 | 0 |
+
+</div>
+
+</div>
+<div>
+<DragDiagram :width="400" :height="240" :box-width="60" :legend="false" :nodes="[
+  { id: 'q', en: 'q', es: 'q', x: 60, y: 55 },
+  { id: 'r', en: 'r', es: 'r', x: 140, y: 55 },
+  { id: 's', en: 's', es: 's', x: 320, y: 55 },
+  { id: 't', en: 't', es: 't', x: 60, y: 200 },
+  { id: 'u', en: 'u', es: 'u', x: 140, y: 200 },
+  { id: 'v', en: 'v', es: 'v', x: 320, y: 200 },
+]" :links="[
+  { from: 'q', to: 't' }, { from: 'r', to: 'u' }, { from: 's', to: 'u' }, { from: 'u', to: 'v' },
+]" :groups="[
+  { id: 'ca', en: 'Ca', es: 'Ca', nodes: ['q', 'r'] },
+  { id: 'cb', en: 'Cb', es: 'Cb', nodes: ['s'] },
+  { id: 'cc', en: 'Cc', es: 'Cc', nodes: ['t', 'u'] },
+  { id: 'cd', en: 'Cd', es: 'Cd', nodes: ['v'] },
+]" />
+
+</div>
+</div>
+
+<div class="absolute right-12 bottom-6 text-xs"><a href="http://wiki.c2.com/?StableDependenciesPrinciple">http://wiki.c2.com/?StableDependenciesPrinciple</a></div>
 
 ---
 
@@ -1366,10 +1480,34 @@ layout: section
 
 ---
 
-# <T en="Layers" es="Capas" />
+# <T en="Layers ≠ tiers" es="Capas ≠ niveles (tiers)" />
 
-<En><img src="/images/layers-tiers-en.png" class="mx-auto h-[25rem] -mt-6" /></En>
-<Es><img src="/images/layers-tiers-es.png" class="mx-auto h-[25rem] -mt-6" /></Es>
+<div class="grid grid-cols-[1fr_2.6fr] gap-4 text-sm">
+<div><T en="Layer: conceptual separation" es="Capa (layer): separación conceptual" /></div>
+<div><T en="Tier: physical separation" es="Nivel (tier): separación física" /></div>
+</div>
+
+<DragDiagram :width="940" :height="330" :box-width="140" :nodes="[
+  { id: 'lp', en: 'Presentation', es: 'Presentación', x: 110, y: 75 },
+  { id: 'lb', en: 'Business', es: 'Negocio', x: 110, y: 170 },
+  { id: 'lr', en: 'Persistence', es: 'Persistencia', x: 110, y: 265 },
+  { id: 'thin', en: 'Thin client', es: 'Cliente ligero', x: 370, y: 105, kind: 'device' },
+  { id: 'ria', en: 'Rich Internet Application (RIA)', es: 'Aplicación de Internet enriquecida (RIA)', x: 370, y: 235, w: 160, kind: 'device' },
+  { id: 'fw', en: 'Firewall', es: 'Cortafuegos (firewall)', x: 545, y: 170, w: 110 },
+  { id: 'bl', en: 'Business logic', es: 'Lógica de negocio', x: 700, y: 170, w: 130, kind: 'server' },
+  { id: 'ext', en: 'External applications', es: 'Aplicaciones externas', x: 860, y: 75, w: 130, kind: 'server' },
+  { id: 'leg', en: 'Legacy systems', es: 'Sistemas heredados', x: 860, y: 170, w: 130, kind: 'server' },
+  { id: 'db', en: 'Database', es: 'Base de datos', x: 860, y: 265, w: 130, kind: 'data' },
+]" :links="[
+  { from: 'lp', to: 'lb', both: true }, { from: 'lb', to: 'lr', both: true },
+  { from: 'thin', to: 'fw' }, { from: 'ria', to: 'fw' }, { from: 'fw', to: 'bl' },
+  { from: 'bl', to: 'ext' }, { from: 'bl', to: 'leg' }, { from: 'bl', to: 'db' },
+]" :groups="[
+  { id: 'layers', en: '3 layers', es: '3 capas', nodes: ['lp', 'lb', 'lr'] },
+  { id: 'tp', en: 'Presentation tier', es: 'Nivel de presentación', nodes: ['thin', 'ria'] },
+  { id: 'tb', en: 'Business tier', es: 'Nivel de negocio', nodes: ['bl'] },
+  { id: 'td', en: 'Data tier', es: 'Nivel de datos', nodes: ['ext', 'leg', 'db'] },
+]" />
 
 ---
 
@@ -1694,8 +1832,14 @@ layout: section
 
 - <T en="Structure" es="Estructura" />
 
-<En><img src="/images/aop-structure-en.png" class="mx-auto h-72" /></En>
-<Es><img src="/images/aop-structure-es.png" class="mx-auto h-72" /></Es>
+<DragDiagram class="mt-6" :width="860" :height="260" :box-width="170" :nodes="[
+  { id: 'core', en: 'Core application logic', es: 'Lógica principal de la aplicación', x: 110, y: 60, kind: 'code' },
+  { id: 'asp', en: 'Crosscutting concerns (aspects)', es: 'Características transversales (aspectos)', x: 110, y: 200, kind: 'code' },
+  { id: 'weaver', en: 'Aspect compiler (weaving)', es: 'Compilador de aspectos (tejido, weaving)', x: 430, y: 130, kind: 'tool' },
+  { id: 'app', en: 'Final application', es: 'Aplicación final', x: 740, y: 130, kind: 'result' },
+]" :links="[
+  { from: 'core', to: 'weaver' }, { from: 'asp', to: 'weaver' }, { from: 'weaver', to: 'app' },
+]" />
 
 ---
 
@@ -1871,8 +2015,30 @@ Domain driven design · Estilo hexagonal · Modelos centrados en datos · Domain
 
 # <T en="Technical vs domain partitioning" es="Particionado técnico vs por dominio" />
 
-<En><img src="/images/partitioning-en.png" class="mx-auto h-[25rem] -mt-4" /></En>
-<Es><img src="/images/partitioning-es.png" class="mx-auto h-[25rem] -mt-4" /></Es>
+<div class="grid grid-cols-2 gap-6 text-sm">
+<div><T en="Technical partitioning: organize the modules by technical capabilities" es="Particionado técnico: organizar los módulos según capacidades técnicas" /></div>
+<div><T en="Domain partitioning: organize the modules by domain" es="Particionado por dominio: organizar los módulos según el dominio" /></div>
+</div>
+
+<DragDiagram :width="940" :height="320" :box-width="130" :nodes="[
+  { id: 'pr', en: 'Presentation', es: 'Presentación', x: 200, y: 50 },
+  { id: 'bu', en: 'Business', es: 'Negocio', x: 200, y: 110 },
+  { id: 'pe', en: 'Persistence', es: 'Persistencia', x: 200, y: 170 },
+  { id: 'db1', en: 'Database', es: 'Base de datos', x: 200, y: 285, kind: 'data' },
+  { id: 'cat', en: 'Catalog checkout', es: 'Catálogo y compra', x: 560, y: 70 },
+  { id: 'ship', en: 'Ship to customer', es: 'Envío al cliente', x: 705, y: 70 },
+  { id: 'ana', en: 'Analytics', es: 'Analítica', x: 850, y: 70 },
+  { id: 'inv', en: 'Update inventory', es: 'Actualizar inventario', x: 560, y: 150 },
+  { id: 'rep', en: 'Reporting', es: 'Informes', x: 705, y: 150 },
+  { id: 'acc', en: 'Update accounts', es: 'Actualizar cuentas', x: 850, y: 150 },
+  { id: 'db2', en: 'Database', es: 'Base de datos', x: 705, y: 285, kind: 'data' },
+]" :links="[
+  { from: 'pr', to: 'bu', both: true }, { from: 'bu', to: 'pe', both: true },
+  { from: 'pe', to: 'db1', both: true }, { from: 'rep', to: 'db2', both: true },
+]" :groups="[
+  { id: 'tech', en: 'Technical partitioning', es: 'Particionado técnico', nodes: ['pr', 'bu', 'pe'] },
+  { id: 'dom', en: 'Domain partitioning', es: 'Particionado por dominio', nodes: ['cat', 'ship', 'ana', 'inv', 'rep', 'acc'] },
+]" />
 
 ---
 
@@ -2210,9 +2376,13 @@ Domain driven design · Estilo hexagonal · Modelos centrados en datos · Domain
 
 </Es>
 
-<En><img src="/images/ddd-spaces-en.png" class="absolute left-1/2 -translate-x-1/2 bottom-8 h-20" /></En>
-<Es><img src="/images/ddd-spaces-es.png" class="absolute left-1/2 -translate-x-1/2 bottom-8 h-20" /></Es>
-
+<div class="absolute left-1/2 -translate-x-1/2 bottom-6 w-[760px]">
+<DragDiagram :width="760" :height="80" :box-width="200" :nodes="[
+  { id: 'pb', en: 'Problem space: domain experts', es: 'Espacio del problema: expertos del dominio', x: 110, y: 30, w: 210, kind: 'human' },
+  { id: 'ul', en: 'Ubiquitous language', es: 'Lenguaje ubicuo', x: 380, y: 30, w: 170 },
+  { id: 'sl', en: 'Solution space: development team', es: 'Espacio de la solución: equipo de desarrollo', x: 650, y: 30, w: 210, kind: 'human' },
+]" :links="[{ from: 'pb', to: 'ul', both: true }, { from: 'ul', to: 'sl', both: true }]" />
+</div>
 ---
 
 # DDD - Domain driven design
@@ -2261,8 +2431,34 @@ Domain driven design · Estilo hexagonal · Modelos centrados en datos · Domain
 
 </Es>
 
-<En><img src="/images/hexagonal-en.png" class="absolute left-1/2 -translate-x-1/2 bottom-6 h-48" /></En>
-<Es><img src="/images/hexagonal-es.png" class="absolute left-1/2 -translate-x-1/2 bottom-6 h-48" /></Es>
+<div class="absolute right-8 bottom-6 w-[760px]">
+<DragDiagram :width="820" :height="225" :box-width="110" :nodes="[
+  { id: 'user', en: 'User', es: 'Usuario', x: 60, y: 65, kind: 'human' },
+  { id: 'test', en: 'Tests', es: 'Pruebas', x: 60, y: 180, kind: 'tool' },
+  { id: 'a1', en: 'Adapter', es: 'Adaptador', x: 205, y: 65, kind: 'interface' },
+  { id: 'a2', en: 'Adapter', es: 'Adaptador', x: 205, y: 180, kind: 'interface' },
+  { id: 'p1', en: 'Port', es: 'Puerto', x: 320, y: 122, w: 80, kind: 'interface' },
+  { id: 'dm', en: 'Domain model', es: 'Modelo de dominio', x: 420, y: 122, w: 100 },
+  { id: 'p2', en: 'Port', es: 'Puerto', x: 520, y: 122, w: 80, kind: 'interface' },
+  { id: 'a3', en: 'Adapter', es: 'Adaptador', x: 635, y: 65, kind: 'interface' },
+  { id: 'a4', en: 'Adapter', es: 'Adaptador', x: 635, y: 180, kind: 'interface' },
+  { id: 'db', en: 'Database', es: 'Base de datos', x: 765, y: 65, w: 100, kind: 'data' },
+  { id: 'ext', en: 'External service', es: 'Servicio externo', x: 765, y: 180, w: 100, kind: 'server' },
+]" :links="[
+  { from: 'user', to: 'a1', both: true }, { from: 'test', to: 'a2', both: true },
+  { from: 'a1', to: 'p1' }, { from: 'a2', to: 'p1' },
+  { from: 'p2', to: 'a3' }, { from: 'p2', to: 'a4' },
+  { from: 'a3', to: 'db', both: true }, { from: 'a4', to: 'ext', both: true },
+]" :groups="[
+  { id: 'app', en: 'Application', es: 'Aplicación', nodes: ['p1', 'dm', 'p2'] },
+  { id: 'hex', en: 'Adapters', es: 'Adaptadores', nodes: ['app', 'a1', 'a2', 'a3', 'a4'] },
+]" />
+</div>
+
+<div class="absolute right-12 top-28 text-xs leading-5 text-right">
+<a href="http://alistair.cockburn.us/Hexagonal+architecture">Hexagonal architecture (A. Cockburn)</a><br>
+<a href="http://blog.8thlight.com/uncle-bob/2012/08/13/the-clean-architecture.html">The clean architecture (R. C. Martin)</a>
+</div>
 
 ---
 
@@ -2285,8 +2481,34 @@ Domain driven design · Estilo hexagonal · Modelos centrados en datos · Domain
 
 </Es>
 
-<En><img src="/images/hexagonal-example-en.png" class="absolute right-12 bottom-6 h-80" /></En>
-<Es><img src="/images/hexagonal-example-es.png" class="absolute right-12 bottom-6 h-80" /></Es>
+<div class="absolute right-6 bottom-6 w-[760px]">
+<DragDiagram :width="820" :height="325" :box-width="110" :nodes="[
+  { id: 'user', en: 'User', es: 'Usuario', x: 60, y: 105, w: 100, kind: 'device' },
+  { id: 'extapp', en: 'External application', es: 'Aplicación externa', x: 60, y: 245, w: 100, kind: 'server' },
+  { id: 'ui', en: 'UI adapter', es: 'Adaptador UI', x: 190, y: 105, w: 105, kind: 'interface' },
+  { id: 'rest', en: 'REST adapter', es: 'Adaptador REST', x: 190, y: 245, w: 105, kind: 'interface' },
+  { id: 'api', en: 'API port', es: 'Puerto API', x: 300, y: 175, w: 90, kind: 'interface' },
+  { id: 'dm', en: 'Domain model', es: 'Modelo de dominio', x: 408, y: 175, w: 95 },
+  { id: 'logp', en: 'Logging port', es: 'Puerto de logs', x: 515, y: 120, w: 105, kind: 'interface' },
+  { id: 'datap', en: 'Data port', es: 'Puerto de datos', x: 515, y: 235, w: 105, kind: 'interface' },
+  { id: 'prad', en: 'Printer adapter', es: 'Adaptador impresora', x: 645, y: 65, kind: 'interface' },
+  { id: 'myad', en: 'MySQL adapter', es: 'Adaptador MySQL', x: 645, y: 140, kind: 'interface' },
+  { id: 'moad', en: 'MongoDB adapter', es: 'Adaptador MongoDB', x: 645, y: 210, kind: 'interface' },
+  { id: 'tead', en: 'Test DB adapter', es: 'Adaptador BD de pruebas', x: 645, y: 280, kind: 'interface' },
+  { id: 'printer', en: 'Printer', es: 'Impresora', x: 770, y: 65, w: 90, kind: 'device' },
+  { id: 'mysql', en: 'MySQL', es: 'MySQL', x: 770, y: 140, w: 90, kind: 'data' },
+  { id: 'mongo', en: 'MongoDB', es: 'MongoDB', x: 770, y: 210, w: 90, kind: 'data' },
+]" :links="[
+  { from: 'user', to: 'ui', both: true }, { from: 'extapp', to: 'rest', both: true },
+  { from: 'ui', to: 'api' }, { from: 'rest', to: 'api' },
+  { from: 'logp', to: 'prad' }, { from: 'prad', to: 'printer' },
+  { from: 'datap', to: 'myad' }, { from: 'datap', to: 'moad' }, { from: 'datap', to: 'tead' },
+  { from: 'myad', to: 'mysql', both: true }, { from: 'moad', to: 'mongo', both: true },
+]" :groups="[
+  { id: 'app', en: 'Application', es: 'Aplicación', nodes: ['api', 'dm', 'logp', 'datap'] },
+  { id: 'hex', en: 'Adapters', es: 'Adaptadores', nodes: ['app', 'ui', 'rest', 'prad', 'myad', 'moad', 'tead'] },
+]" />
+</div>
 
 ---
 

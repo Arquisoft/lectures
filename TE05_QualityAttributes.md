@@ -506,17 +506,37 @@ layout: section
 <En>
 
 - Mindmap representations can be useful to visualize QA scenarios
+  - They let you select and expand attributes on demand
 
 </En>
 <Es>
 
-- Las representaciones *mindmap* pueden ser útiles para visualizar atributos de calidad
+- Las representaciones *mindmap* pueden ser útiles para visualizar escenarios de calidad
   - Permiten seleccionar y ampliar atributos bajo demanda
 
 </Es>
 
-<En><img src="/images/qa-tree-en.png" class="w-full mt-8"></En>
-<Es><img src="/images/qa-tree-es.png" class="w-full mt-8"></Es>
+<DragDiagram :width="980" :height="352" :box-width="150" :legend="false" :nodes="[
+  { id: 'root', en: 'Sample quality attributes', es: 'Ejemplo de atributos de calidad', x: 90, y: 176, w: 160 },
+  { id: 'perf', en: 'Performance', es: 'Rendimiento', x: 290, y: 22 },
+  { id: 'sec', en: 'Security', es: 'Seguridad', x: 290, y: 66 },
+  { id: 'rel', en: 'Reliability', es: 'Fiabilidad', x: 290, y: 110 },
+  { id: 'ava', en: 'Availability', es: 'Disponibilidad', x: 290, y: 154 },
+  { id: 'sca', en: 'Scalability', es: 'Escalabilidad', x: 290, y: 198 },
+  { id: 'usa', en: 'Usability', es: 'Usabilidad', x: 290, y: 242 },
+  { id: 'int', en: 'Interoperability', es: 'Interoperabilidad', x: 290, y: 286 },
+  { id: 'con', en: 'Configurability', es: 'Configurabilidad', x: 290, y: 330 },
+  { id: 'lat', en: 'Latency', es: 'Latencia', x: 495, y: 22 },
+  { id: 'ac', en: 'Access control', es: 'Control de acceso', x: 495, y: 66 },
+  { id: 'ds', en: 'Data security', es: 'Seguridad de los datos', x: 495, y: 110 },
+  { id: 's1', en: 'Stimulus: 20 users access the system at the same time. Response: the system handles the requests and responds in an acceptable time. Response measure: less than 1 second.', es: 'Estímulo: 20 usuarios acceden al sistema a la vez. Respuesta: el sistema gestiona las peticiones y responde en un tiempo aceptable. Medida de respuesta: menos de 1 segundo.', x: 805, y: 48, w: 330 },
+]" :links="[
+  { from: 'root', to: 'perf', arrow: false, tree: true }, { from: 'root', to: 'sec', arrow: false, tree: true }, { from: 'root', to: 'rel', arrow: false, tree: true },
+  { from: 'root', to: 'ava', arrow: false, tree: true }, { from: 'root', to: 'sca', arrow: false, tree: true }, { from: 'root', to: 'usa', arrow: false, tree: true },
+  { from: 'root', to: 'int', arrow: false, tree: true }, { from: 'root', to: 'con', arrow: false, tree: true },
+  { from: 'perf', to: 'lat', arrow: false, tree: true }, { from: 'sec', to: 'ac', arrow: false, tree: true }, { from: 'sec', to: 'ds', arrow: false, tree: true },
+  { from: 'lat', to: 's1', arrow: false, tree: true },
+]" />
 
 ---
 
@@ -642,7 +662,7 @@ $$
 
 # <T en="Structural measures" es="Medidas estructurales" />
 
-<div class="grid grid-cols-[3fr_2fr] gap-4">
+<div class="grid grid-cols-[5fr_4fr] gap-4">
 <div>
 
 <En>
@@ -681,6 +701,8 @@ $$
 
 </Es>
 
+<div>
+
 ```java
 public static void main(String[] args) {
   int max = 10;
@@ -696,21 +718,33 @@ public static void main(String[] args) {
 ```
 
 </div>
-<div>
 
-```mermaid {scale: 0.42}
-flowchart TB
-  S(( )) --> A["int max = 10"] --> B["int next = 0"] --> W{"while (next < max)"}
-  W --> N["next++"] --> I{"if (next % 2 == 0)"}
-  I --> E["println(Even…)"] --> J(( ))
-  I --> O["println(Odd…)"] --> J
-  J --> W
-  W --> X((end))
-```
+<div class="-mt-6 text-sm">
 
 $$
 CC = 10 - 9 + 2 = 3
 $$
+
+</div>
+
+</div>
+<div>
+
+<DragDiagram :width="400" :height="400" :box-width="150" :nodes="[
+  { id: 'a', en: 'int max = 10', es: 'int max = 10', x: 160, y: 22, kind: 'code' },
+  { id: 'b', en: 'int next = 0', es: 'int next = 0', x: 160, y: 72, kind: 'code' },
+  { id: 'w', en: 'while (next < max)', es: 'while (next < max)', x: 160, y: 130, w: 190, kind: 'decision' },
+  { id: 'x', en: 'end', es: 'fin', x: 350, y: 130, w: 80, kind: 'start' },
+  { id: 'n', en: 'next++', es: 'next++', x: 160, y: 188, kind: 'code' },
+  { id: 'i', en: 'if (next % 2 == 0)', es: 'if (next % 2 == 0)', x: 160, y: 246, w: 190, kind: 'decision' },
+  { id: 'e', en: 'println(Even…)', es: 'println(Even…)', x: 160, y: 310, kind: 'code' },
+  { id: 'o', en: 'println(Odd…)', es: 'println(Odd…)', x: 325, y: 310, w: 140, kind: 'code' },
+  { id: 'j', en: 'join', es: 'unión', x: 160, y: 376, w: 80, kind: 'start' },
+]" :links="[
+  { from: 'a', to: 'b' }, { from: 'b', to: 'w' }, { from: 'w', to: 'n', en: 'true', es: 'cierto' }, { from: 'w', to: 'x', en: 'false', es: 'falso' },
+  { from: 'n', to: 'i' }, { from: 'i', to: 'e', en: 'true', es: 'cierto' }, { from: 'i', to: 'o', en: 'false', es: 'falso' },
+  { from: 'e', to: 'j' }, { from: 'o', to: 'j' }, { from: 'j', to: 'w', curve: -230 },
+]" />
 
 </div>
 </div>

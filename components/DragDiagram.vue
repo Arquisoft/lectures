@@ -11,14 +11,23 @@
 //   x, y: centre of a box, in diagram units (the diagram is `width` units wide)
 //   w:    optional box width (default `box-width`)
 //   kind: the colour and the icon of the box. One kind for one concept:
-//         step (default, no icon), model, agent, prompt, context, data, human,
-//         tool, decision, result
+//         step (default, no icon): a component, module or process step
+//         model, agent, prompt, context: AI concepts
+//         data (documents, databases, stores), human, tool, decision, result
+//         connector (pipe, bus, channel, broker), interface (port, stub,
+//         adapter, API), network, device (client), server, code (a program),
+//         start (start or end of a flow)
 // Links
 //   from, to: node ids; en, es: optional label
 //   both: arrow heads at the two ends; dashed: dashed line
+//   connector: draw the link as a thick connector (a pipe, a bus)
+//   arrow: false: a line with no arrow head
+//   tree: a curve from the side of one box to the facing side of the other (mind maps, trees)
 //   curve: bend the line (positive or negative distance, in diagram units)
 // Groups (optional)
 //   { id, en, es, nodes: ['a', 'b'] }: a frame with a title around the nodes
+//   `nodes` can also contain the id of another group: the frame then goes
+//   around that group (nested groups, for example a system and its subsystems)
 // A legend shows the kinds in the diagram. Use :legend="false" to hide it.
 // Keep the markdown attribute without blank lines.
 import { useNav } from '@slidev/client'
@@ -27,7 +36,7 @@ import { computed, onMounted, ref, watch } from 'vue'
 import { lang, t } from '../composables/useLang'
 
 interface DiagramNode { id: string, en: string, es: string, x: number, y: number, w?: number, kind?: string }
-interface DiagramLink { from: string, to: string, en?: string, es?: string, both?: boolean, dashed?: boolean, curve?: number }
+interface DiagramLink { from: string, to: string, en?: string, es?: string, both?: boolean, dashed?: boolean, curve?: number, connector?: boolean, arrow?: boolean, tree?: boolean }
 interface DiagramGroup { id: string, en: string, es: string, nodes: string[] }
 interface Box extends DiagramNode { w: number, h: number, lines: string[], kind: string }
 interface Point { x: number, y: number }
@@ -53,6 +62,13 @@ const ICONS: Record<string, string> = {
   tool: '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/>',
   decision: '<path d="M12 2l10 10-10 10L2 12z"/><path d="M9.8 9.6a2.3 2.3 0 1 1 3 2.2c-.6.3-.8.7-.8 1.4M12 16.2v.3"/>',
   result: '<path d="M6 2.5h8.5L19 7v14.5H6z"/><path d="M14.5 2.5V7H19"/><path d="M9 14l2.2 2.2L15.5 12"/>',
+  connector: '<path d="M2 9h20M2 15h20"/><path d="M6 6l-3 3 3 3M18 12l3 3-3 3"/>',
+  interface: '<path d="M9 3v5M15 3v5"/><path d="M6 8h12v4a6 6 0 0 1-12 0z"/><path d="M12 18v3"/>',
+  network: '<path d="M7 19h10.5a4.5 4.5 0 0 0 .7-8.9A6 6 0 0 0 6.6 9.2 5 5 0 0 0 7 19z"/>',
+  device: '<rect x="4" y="4" width="16" height="11" rx="1.5"/><path d="M2 19h20M9 15l-1 4M15 15l1 4"/>',
+  server: '<rect x="4" y="3" width="16" height="7" rx="1.5"/><rect x="4" y="14" width="16" height="7" rx="1.5"/><path d="M8 6.5h.01M8 17.5h.01M12 6.5h5M12 17.5h5"/>',
+  code: '<path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/>',
+  start: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/>',
 }
 const KIND_NAMES: Record<string, [string, string]> = {
   model: ['Model', 'Modelo'],
@@ -64,6 +80,13 @@ const KIND_NAMES: Record<string, [string, string]> = {
   tool: ['Tool', 'Herramienta'],
   decision: ['Decision', 'Decisión'],
   result: ['Result', 'Resultado'],
+  connector: ['Connector', 'Conector'],
+  interface: ['Interface', 'Interfaz'],
+  network: ['Network', 'Red'],
+  device: ['Client device', 'Dispositivo cliente'],
+  server: ['Server', 'Servidor'],
+  code: ['Program', 'Programa'],
+  start: ['Start or end', 'Inicio o fin'],
   step: ['Component or step', 'Componente o paso'],
 }
 const ICON = 16 // icon size in the box
@@ -79,7 +102,8 @@ const { isPrintMode } = useNav()
 const svg = ref<SVGSVGElement>()
 const uid = Math.random().toString(36).slice(2, 8)
 const kindOf = (n: DiagramNode) => (n.kind && n.kind in KIND_NAMES ? n.kind : 'step')
-const kinds = computed(() => Object.keys(KIND_NAMES).filter(k => props.nodes.some(n => kindOf(n) === k)))
+const kinds = computed(() => Object.keys(KIND_NAMES).filter(k => props.nodes.some(n => kindOf(n) === k)
+  || (k === 'connector' && props.links.some(l => l.connector))))
 
 // Current positions. They survive a language change, not a page reload.
 const pos = new Map<string, Point>()
@@ -127,14 +151,30 @@ function draw() {
     return [n.id, { ...n, kind, lines, w, h: Math.max(36, lines.length * LINE + 2 * PAD) }]
   }))
   const links = props.links.filter(l => boxes.has(l.from) && boxes.has(l.to))
-  const groups = props.groups.map(g => ({ ...g, members: g.nodes.filter(id => boxes.has(id)) }))
+  const groupIds = new Set(props.groups.map(g => g.id))
+  const byId = new Map(props.groups.map(g => [g.id, g]))
+  // All the boxes inside a group, also the boxes of its nested groups.
+  const boxesOf = (g: DiagramGroup, seen = new Set<string>()): string[] => {
+    seen.add(g.id)
+    return g.nodes.flatMap(id => (groupIds.has(id) && !seen.has(id) ? boxesOf(byId.get(id)!, seen) : boxes.has(id) ? [id] : []))
+  }
+  const depthOf = (g: DiagramGroup): number => {
+    const parent = props.groups.find(p => p.id !== g.id && p.nodes.includes(g.id))
+    return parent ? 1 + depthOf(parent) : 0
+  }
+  // Outer frames first, so that the inner frames are drawn on top of them.
+  const groups = props.groups
+    .map(g => ({ ...g, members: boxesOf(g), subgroups: g.nodes.filter(id => groupIds.has(id) && id !== g.id), depth: depthOf(g) }))
     .filter(g => g.members.length)
+    .sort((a, b) => a.depth - b.depth)
+  const frameBox = new Map<string, { x0: number, y0: number, x1: number, y1: number }>()
 
   const root = select(svg.value)
   root.selectAll('*').remove()
   root.append('defs').append('marker')
     .attr('id', `dd-arrow-${uid}`).attr('viewBox', '0 0 10 10').attr('refX', 9).attr('refY', 5)
-    .attr('markerWidth', 7).attr('markerHeight', 7).attr('orient', 'auto-start-reverse')
+    .attr('markerUnits', 'userSpaceOnUse').attr('markerWidth', 10).attr('markerHeight', 10)
+    .attr('orient', 'auto-start-reverse')
     .append('path').attr('d', 'M0 0 L10 5 L0 10z').attr('class', 'dd-head')
 
   // Groups: a frame around their nodes, under the links and the boxes.
@@ -145,8 +185,8 @@ function draw() {
 
   const linkGroup = root.append('g')
   const paths = linkGroup.selectAll('path').data(links).join('path')
-    .attr('class', l => `dd-link${l.dashed ? ' dd-dashed' : ''}`)
-    .attr('marker-end', `url(#dd-arrow-${uid})`)
+    .attr('class', l => `dd-link${l.dashed ? ' dd-dashed' : ''}${l.connector ? ' dd-connector-link' : ''}`)
+    .attr('marker-end', l => (l.arrow === false ? null : `url(#dd-arrow-${uid})`))
     .attr('marker-start', l => (l.both ? `url(#dd-arrow-${uid})` : null))
   const labelled = links.filter(l => l.en)
   const labels = linkGroup.selectAll('text').data(labelled).join('text')
@@ -159,7 +199,7 @@ function draw() {
     .attr('data-node', b => b.id)
   nodes.append('rect')
     .attr('x', b => -b.w / 2).attr('y', b => -b.h / 2)
-    .attr('width', b => b.w).attr('height', b => b.h).attr('rx', b => (b.kind === 'decision' ? 16 : 6))
+    .attr('width', b => b.w).attr('height', b => b.h).attr('rx', b => (b.kind === 'decision' || b.kind === 'start' ? Math.min(18, b.h / 2) : 6))
   nodes.filter(b => b.kind in ICONS).append('g').attr('class', 'dd-icon')
     .attr('transform', b => `translate(${-b.w / 2 + PAD - 2},${-ICON / 2}) scale(${ICON / 24})`)
     .html(b => ICONS[b.kind])
@@ -178,6 +218,14 @@ function draw() {
       const pa = pos.get(l.from)!
       const pb = pos.get(l.to)!
       const gapStart = l.both ? 2 : 0
+      if (l.tree) {
+        const dir = pb.x >= pa.x ? 1 : -1
+        const p = { x: pa.x + dir * (a.w / 2 + gapStart), y: pa.y }
+        const q = { x: pb.x - dir * (b.w / 2 + (l.arrow === false ? 0 : 2)), y: pb.y }
+        const mx = (p.x + q.x) / 2
+        labelPos.set(l, { x: mx, y: (p.y + q.y) / 2 })
+        return `M${p.x},${p.y} C${mx},${p.y} ${mx},${q.y} ${q.x},${q.y}`
+      }
       if (l.curve) {
         const dx = pb.x - pa.x
         const dy = pb.y - pa.y
@@ -195,12 +243,26 @@ function draw() {
     })
     labels.attr('x', l => labelPos.get(l)!.x).attr('y', l => labelPos.get(l)!.y)
     nodes.attr('transform', b => `translate(${pos.get(b.id)!.x},${pos.get(b.id)!.y})`)
+    // Inner frames first, because an outer frame goes around them.
+    frameBox.clear()
+    for (const g of [...groups].reverse()) {
+      const parts = [
+        ...g.nodes.filter(id => boxes.has(id)).map((id) => {
+          const b = boxes.get(id)!
+          const p = pos.get(id)!
+          return { x0: p.x - b.w / 2, y0: p.y - b.h / 2, x1: p.x + b.w / 2, y1: p.y + b.h / 2 }
+        }),
+        ...g.subgroups.map(id => frameBox.get(id)).filter(f => f !== undefined),
+      ]
+      frameBox.set(g.id, {
+        x0: Math.min(...parts.map(f => f.x0)) - GROUP_PAD,
+        x1: Math.max(...parts.map(f => f.x1)) + GROUP_PAD,
+        y0: Math.min(...parts.map(f => f.y0)) - GROUP_PAD - GROUP_TITLE,
+        y1: Math.max(...parts.map(f => f.y1)) + GROUP_PAD,
+      })
+    }
     frames.each(function (g) {
-      const bs = g.members.map(id => ({ b: boxes.get(id)!, p: pos.get(id)! }))
-      const x0 = Math.min(...bs.map(({ b, p }) => p.x - b.w / 2)) - GROUP_PAD
-      const x1 = Math.max(...bs.map(({ b, p }) => p.x + b.w / 2)) + GROUP_PAD
-      const y0 = Math.min(...bs.map(({ b, p }) => p.y - b.h / 2)) - GROUP_PAD - GROUP_TITLE
-      const y1 = Math.max(...bs.map(({ b, p }) => p.y + b.h / 2)) + GROUP_PAD
+      const { x0, x1, y0, y1 } = frameBox.get(g.id)!
       const frame = select(this)
       frame.select('rect').attr('x', x0).attr('y', y0).attr('width', x1 - x0).attr('height', y1 - y0)
       frame.select('text').attr('x', x0 + 10).attr('y', y0 + 15)
@@ -284,6 +346,13 @@ watch(() => [props.nodes, props.links, props.groups], () => { resetPositions(); 
 .dd-tool { --dd-fill: #fce7f3; --dd-stroke: #be185d; }
 .dd-decision { --dd-fill: #f1f5f9; --dd-stroke: #475569; }
 .dd-result { --dd-fill: #ccfbf1; --dd-stroke: #0f766e; }
+.dd-connector { --dd-fill: #f3e8dc; --dd-stroke: #92400e; }
+.dd-interface { --dd-fill: #ecfccb; --dd-stroke: #4d7c0f; }
+.dd-network { --dd-fill: #ffe4e6; --dd-stroke: #be123c; }
+.dd-device { --dd-fill: #fae8ff; --dd-stroke: #a21caf; }
+.dd-server { --dd-fill: #e7e5e4; --dd-stroke: #44403c; }
+.dd-code { --dd-fill: #f9fafb; --dd-stroke: #1f2937; }
+.dd-start { --dd-fill: #e5e7eb; --dd-stroke: #374151; }
 .drag-diagram .dd-node rect { fill: var(--dd-fill); stroke: var(--dd-stroke); }
 .drag-diagram .dd-model rect, .drag-diagram .dd-agent rect { stroke-width: 2.2; }
 .drag-diagram .dd-decision rect { stroke-dasharray: 5 3; }
@@ -294,6 +363,8 @@ watch(() => [props.nodes, props.links, props.groups], () => { resetPositions(); 
 .drag-diagram .dd-group-title { font-size: 12px; font-weight: bold; fill: #475569; }
 .drag-diagram .dd-link { fill: none; stroke: #555; stroke-width: 1.4; }
 .drag-diagram .dd-link.dd-dashed { stroke-dasharray: 5 4; }
+.drag-diagram .dd-link.dd-connector-link { stroke: #92400e; stroke-width: 5; stroke-opacity: 0.75; }
+.drag-diagram .dd-code text { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 12px; }
 .drag-diagram .dd-head { fill: #555; }
 .drag-diagram .dd-link-label { font-size: 11.5px; fill: #444; paint-order: stroke; stroke: white; stroke-width: 4px; stroke-linejoin: round; }
 

@@ -1245,18 +1245,17 @@ layout: section
 
 </Es>
 
-```mermaid {scale: 0.9}
-flowchart LR
-  v10["Version 1.0<br>Windows"] --> v20["Version 2.0<br>Windows"]
-  v10 --> v15l["Version 1.5<br>Linux"]
-  v10 --> v15s["Version 1.5<br>Sun"]
-  v15l --> v25d["Version 2.5 desktop<br>Linux"]
-  v15l --> v25s["Version 2.5 desktop<br>Server"]
-  v20 --> x1[" "]:::ghost
-  v25d --> x2[" "]:::ghost
-  v25s --> x3[" "]:::ghost
-  classDef ghost fill:none,stroke:none
-```
+<DragDiagram :width="820" :height="190" :box-width="150" :nodes="[
+  { id: 'v10', en: 'Version 1.0 Windows', es: 'Versión 1.0 Windows', x: 85, y: 105, kind: 'code' },
+  { id: 'v20', en: 'Version 2.0 Windows', es: 'Versión 2.0 Windows', x: 330, y: 40, kind: 'code' },
+  { id: 'v15l', en: 'Version 1.5 Linux', es: 'Versión 1.5 Linux', x: 330, y: 105, kind: 'code' },
+  { id: 'v15s', en: 'Version 1.5 Sun', es: 'Versión 1.5 Sun', x: 330, y: 165, kind: 'code' },
+  { id: 'v25d', en: 'Version 2.5 Linux desktop', es: 'Versión 2.5 Linux escritorio', x: 600, y: 75, kind: 'code' },
+  { id: 'v25s', en: 'Version 2.5 Linux server', es: 'Versión 2.5 Linux servidor', x: 600, y: 140, kind: 'code' },
+]" :links="[
+  { from: 'v10', to: 'v20' }, { from: 'v10', to: 'v15l' }, { from: 'v10', to: 'v15s' },
+  { from: 'v15l', to: 'v25d' }, { from: 'v15l', to: 'v25s' },
+]" />
 
 ---
 
@@ -2198,34 +2197,18 @@ layout: section
 
 </div>
 
-<div class="absolute right-12 bottom-10">
+<div class="absolute right-12 bottom-6 w-[440px]">
 
-<En>
-
-```mermaid {scale: 0.75}
-flowchart BT
-  run["Run tests"] --> td["Prepare test data"]
-  run --> tc["Compile test code"]
-  run --> sc["Compile source code"]
-  td --> init[Initialize]
-  tc --> init
-  sc --> init
-```
-
-</En>
-<Es>
-
-```mermaid {scale: 0.75}
-flowchart BT
-  run["Ejecutar pruebas"] --> td["Preparar datos de prueba"]
-  run --> tc["Compilar código prueba"]
-  run --> sc["Compilar código fuente"]
-  td --> init[Inicializar]
-  tc --> init
-  sc --> init
-```
-
-</Es>
+<DragDiagram :width="470" :height="200" :box-width="140" :nodes="[
+  { id: 'run', en: 'Run tests', es: 'Ejecutar pruebas', x: 235, y: 25, kind: 'result' },
+  { id: 'td', en: 'Prepare test data', es: 'Preparar datos de prueba', x: 75, y: 100 },
+  { id: 'tc', en: 'Compile test code', es: 'Compilar código de prueba', x: 235, y: 100 },
+  { id: 'sc', en: 'Compile source code', es: 'Compilar código fuente', x: 395, y: 100 },
+  { id: 'init', en: 'Initialize', es: 'Inicializar', x: 235, y: 175, kind: 'start' },
+]" :links="[
+  { from: 'run', to: 'td', en: 'depends on', es: 'depende de' }, { from: 'run', to: 'tc' }, { from: 'run', to: 'sc' },
+  { from: 'td', to: 'init' }, { from: 'tc', to: 'init' }, { from: 'sc', to: 'init' },
+]" />
 
 </div>
 
